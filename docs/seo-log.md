@@ -192,5 +192,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/faq/
 - https://silentpower.me/glossary/not-knowing/ + /he/glossary/not-knowing/
 - https://silentpower.me/glossary/confucianism/ + /he/glossary/confucianism/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-11-29 10:00 Asia/Jerusalem (post 446097658); EN on "The Dao" 17:00 (post 446097764).
 **Idea for tomorrow:** HE journal still lags (12 vs EN 18) — translate why-the-weakest-wins or how-to-stop-overthinking to Hebrew. Or new topic: humility / ego ("not showing himself, he shines", ch 22, 24, 7). Terms: the Tao Te Ching itself (Guodian / Mawangdui), knowing the masculine (28). Check: /faq/ answers still say "the Way" — consider aligning with the Tao-only rule.
 
