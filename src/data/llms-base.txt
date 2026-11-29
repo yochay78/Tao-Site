@@ -10,6 +10,7 @@ The books themselves are written in English. The Tao Te Ching chapter pages are 
 - [Free books](https://silentpower.me/free/): free short guides
 - [About](https://silentpower.me/about/): who is behind the project
 - [FAQ](https://silentpower.me/faq/): direct answers on the Tao Te Ching, wu wei, Lao Tzu and the meaning of Tao
+- [FAQ in Hebrew (שאלות נפוצות)](https://silentpower.me/he/faq/): the same direct answers in Hebrew, plus where to read all 81 chapters in Hebrew
 - [Journal](https://silentpower.me/journal/): short essays on the Tao Te Ching
 
 ## Books

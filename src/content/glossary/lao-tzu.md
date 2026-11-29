@@ -6,7 +6,7 @@ description: "Who was Lao Tzu (Laozi)? What tradition says about the author of t
 short: "Lao Tzu (Laozi, \"the Old Master\") is the traditional author of the Tao Te Ching. Tradition places him in ancient China around the time of Confucius, but historians debate whether he was one person or a name attached to a collected text."
 order: 7
 chapters: [1, 20, 70]
-related: ["tao", "zhuangzi"]
+related: ["tao", "zhuangzi", "confucianism"]
 journal: ["tao-te-ching-for-beginners"]
 faq:
   - q: "Was Lao Tzu a real person?"
@@ -17,7 +17,7 @@ faq:
     a: "Tradition says he kept the archives at the Zhou court. Tired of the times, he left for the west, and a gatekeeper at the border pass asked him to write down his teaching. He wrote the Tao Te Ching and was never seen again."
   - q: "Is it Lao Tzu or Laozi?"
     a: "Both are the same name. Lao Tzu is the older Wade-Giles spelling; Laozi is the modern pinyin spelling."
-updated: 2026-11-20
+updated: 2026-11-29
 ---
 **What tradition says**
 

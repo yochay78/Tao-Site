@@ -15,6 +15,7 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - EN+HE: tao-te-ching-on-fear (67, 73, 13, 33, 16; fear, courage, anxiety) — 2026-11-26
 - EN+HE: patience-tao (15, 73, 41, 24, 64, 8; patience, waiting, timing; FAQ on the misattributed "Nature does not hurry" line) — 2026-11-27
 - EN+HE: tao-te-ching-on-grief (23, 16, 33, 5, 76; grief, loss, death, impermanence; Zhuangzi wife story; FAQ on the "all things change, nothing to hold on to" paraphrase of ch 74) — 2026-11-28
+- EN+HE: tao-te-ching-on-generosity (81, 77, 67, 7, 10, 8; giving, generosity, not hoarding, giving without burnout) — 2026-11-29
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -30,8 +31,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi).
-- Next terms (ideas): Taoism vs Confucianism, the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), knowing the masculine, keeping the feminine (28), the sage-ruler / small country (80), the gate of all mysteries / xuan (1, 6), non-knowing (71).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), knowing the masculine, keeping the feminine (28), the sage-ruler / small country (80), the gate of all mysteries / xuan (1, 6), non-knowing (71).
 
 ---
 
@@ -179,3 +180,17 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/knowing-when-to-stop/ + /he/glossary/knowing-when-to-stop/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-11-28 10:00 Asia/Jerusalem (post 445146112); EN on "The Dao" 17:00 (post 445146209).
 **Idea for tomorrow:** HE journal still lags (11 vs EN 17) — translate why-the-weakest-wins to Hebrew. Or new topic: gratitude / contentment in hard times, or "the sage does not hoard" (ch 81, giving). Terms: knowing the masculine, keeping the feminine (28); xuan / the gate of mysteries (1, 6). Consider a Hebrew FAQ page (/he/faq/).
+
+## 2026-11-29
+**Audit:** home, /journal/, /glossary/, /tao/81/, /tao/28/, /he/, /faq/, /shop/, /he/shop/, /books/, yesterday's EN+HE article, sitemap, robots, llms.txt all 200. Gap: /he/faq/ did not exist (404) — Hebrew had no FAQ page / FAQPage hub, and the EN /faq/ had no hreflang pair. (/he/books/ is 404 but nothing links to it.) Search: "the more you give, the more you have" (ch 81) and Tao Te Ching on generosity / giving are common questions.
+**Changed:**
+- New /he/faq/ (src/pages/he/faq.astro): 10 Hebrew Q/A (incl. "is the Tao Te Ching in Hebrew?" → /he/tao/), FAQPage (inLanguage he) + BreadcrumbList JSON-LD, links to HE glossary terms, journal, free guide. Paired with /faq/ (alt) → hreflang en/he/x-default on both. HE footer now links "שאלות נפוצות". llms-base.txt lists the HE FAQ. "Tao" meaning explained as literal "נתיב" (no הדרך).
+- Glossary: new terms not-knowing and confucianism (EN + HE). lao-tzu ↔ confucianism, emptiness ↔ not-knowing related; the-nameless, three-treasures, dark-virtue, heaven, water (EN + HE) list today's article; updated: 2026-11-29.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-generosity/
+- https://silentpower.me/he/journal/tao-te-ching-on-generosity/
+- https://silentpower.me/he/faq/
+- https://silentpower.me/glossary/not-knowing/ + /he/glossary/not-knowing/
+- https://silentpower.me/glossary/confucianism/ + /he/glossary/confucianism/
+**Idea for tomorrow:** HE journal still lags (12 vs EN 18) — translate why-the-weakest-wins or how-to-stop-overthinking to Hebrew. Or new topic: humility / ego ("not showing himself, he shines", ch 22, 24, 7). Terms: the Tao Te Ching itself (Guodian / Mawangdui), knowing the masculine (28). Check: /faq/ answers still say "the Way" — consider aligning with the Tao-only rule.
+
