@@ -31,8 +31,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism).
-- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), knowing the masculine, keeping the feminine (28), the sage-ruler / small country (80), the gate of all mysteries / xuan (1, 6), non-knowing (71).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), knowing the masculine, keeping the feminine (28), the gate of all mysteries / xuan (1, 6), non-knowing (71).
 
 ---
 
@@ -195,3 +195,18 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-11-29 10:00 Asia/Jerusalem (post 446097658); EN on "The Dao" 17:00 (post 446097764).
 **Idea for tomorrow:** HE journal still lags (12 vs EN 18) — translate why-the-weakest-wins or how-to-stop-overthinking to Hebrew. Or new topic: humility / ego ("not showing himself, he shines", ch 22, 24, 7). Terms: the Tao Te Ching itself (Guodian / Mawangdui), knowing the masculine (28). Check: /faq/ answers still say "the Way" — consider aligning with the Tao-only rule.
 
+
+## 2026-11-30
+**Audit:** home, /journal/, /glossary/, /tao/22/, /tao/66/, /he/, /he/faq/, /faq/, yesterday's EN+HE article, /glossary/not-knowing/, sitemap, robots, llms.txt all 200. Yesterday's article has Article + BreadcrumbList + FAQPage, hreflang en/he/x-default (OK). Gap: /faq/ still said Tao = "the Way" and quoted ch 1 as "the eternal Tao" (site's own translation: "is not the lasting Tao"). HE journal lagged EN (12 vs 18). Search: Tao Te Ching on humility / ego is a common study-guide theme (chapters 22, 24, 66).
+**Changed:**
+- /faq/: Tao explained as literally "path" (no "the Way"); ch 1 quoted in the site's own wording.
+- New Hebrew translation of why-the-weakest-wins (/he/journal/why-the-weakest-wins/, cta frictionless-he) → hreflang pair with the EN article. HE journal now 14 vs EN 19.
+- Glossary: new terms staying-low and small-country (EN + HE). water + not-contending related ↔ staying-low; pu + knowing-when-to-stop related ↔ small-country; water, not-contending, three-treasures, the-nameless (EN + HE) list today's article; softness (EN) lists why-the-weakest-wins; updated: 2026-11-30.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-humility/
+- https://silentpower.me/he/journal/tao-te-ching-on-humility/
+- https://silentpower.me/he/journal/why-the-weakest-wins/
+- https://silentpower.me/glossary/staying-low/ + /he/glossary/staying-low/
+- https://silentpower.me/glossary/small-country/ + /he/glossary/small-country/
+**Facebook (Metricool):** see next commit.
+**Idea for tomorrow:** translate how-to-stop-overthinking (and silence-and-stillness-tao) to Hebrew. New topic idea: comparison / envy ("know what is enough", ch 33 "who knows others is wise, who knows himself is enlightened", 44, 46). Terms: knowing the masculine, keeping the feminine (28); the Tao Te Ching manuscripts (Guodian / Mawangdui).

@@ -17,7 +17,7 @@ faq:
     a: "It says a person is soft and weak at birth and hard and stiff at death, and the same is true of plants and trees. So the hard and stiff are followers of death, and the soft and weak are followers of life. \"A strong tree is cut down.\""
   - q: "How can I practice softness in daily life?"
     a: "Notice where you harden: the jaw, the shoulders, the voice, a fixed opinion. Let one of them soften for a moment. Chapter 10 asks: \"Can you breathe soft as a newborn child?\" Start there."
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 **The quality of living things**
 

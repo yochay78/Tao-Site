@@ -7,7 +7,7 @@ short: "The sage (聖人, shengren) is the Tao Te Ching's picture of a person wh
 order: 9
 chapters: [2, 7, 22, 49, 63, 64, 78]
 related: ["tao", "wu-wei", "lao-tzu", "te"]
-journal: ["tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "those-who-know-do-not-speak", "knowing-yourself-tao", "tao-te-ching-on-generosity"]
+journal: ["tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "those-who-know-do-not-speak", "knowing-yourself-tao", "tao-te-ching-on-generosity", "tao-te-ching-on-humility"]
 faq:
   - q: "What does shengren mean?"
     a: "Shengren (聖人) is usually translated \"the sage\" or \"the wise person.\" In the Tao Te Ching it names the ideal person who lives in harmony with the Tao, and it appears in many chapters."
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 2 says the Nameless acts without striving and teaches without words, works and does not cling, and does not stay when the work is done. Chapter 7 says he steps back and ends up ahead."
   - q: "Is the sage the same as Lao Tzu?"
     a: "Not in the text. The sage is an ideal the book describes, not a named person. Tradition attributes the book to Lao Tzu, but the sage is a picture of a way of living that anyone can move toward."
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 **A person, not a title**
 

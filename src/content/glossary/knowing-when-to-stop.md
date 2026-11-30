@@ -6,7 +6,7 @@ description: "What does the Tao Te Ching mean by \"know when to stop\" (zhi zhi)
 short: "Knowing when to stop (知止, zhi zhi) is the Tao Te Ching's teaching that every action has a natural limit, and going past it brings harm. Chapter 44 says: \"Know what is enough and you are not shamed. Know when to stop and you are not in danger. So you can last long.\""
 order: 24
 chapters: [9, 32, 44, 46]
-related: ["wu-wei", "three-treasures", "pu", "heaven", "softness"]
+related: ["wu-wei", "three-treasures", "pu", "heaven", "softness", "small-country"]
 journal: ["knowing-when-enough-is-enough", "simple-living-tao"]
 faq:
   - q: "What does \"know when to stop\" mean in the Tao Te Ching?"
@@ -17,7 +17,7 @@ faq:
     a: "It closes chapter 9: \"When the work is done, step back. Such is the way of heaven.\" Seasons do not hold on to their moment. When something is finished, the Tao Te Ching advises letting it go instead of clinging to it or to the credit for it."
   - q: "Is knowing when to stop the same as knowing what is enough?"
     a: "They are close twins. Chapter 44 puts them side by side: knowing what is enough protects you from shame, and knowing when to stop protects you from danger. Chapter 46 adds: \"to know that enough is enough is always enough.\""
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 **A teaching about limits**
 
