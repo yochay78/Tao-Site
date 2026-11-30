@@ -208,5 +208,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/why-the-weakest-wins/
 - https://silentpower.me/glossary/staying-low/ + /he/glossary/staying-low/
 - https://silentpower.me/glossary/small-country/ + /he/glossary/small-country/
-**Facebook (Metricool):** see next commit.
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-11-30 10:00 Asia/Jerusalem (post 447184889); EN on "The Dao" 17:00 (post 447185104).
 **Idea for tomorrow:** translate how-to-stop-overthinking (and silence-and-stillness-tao) to Hebrew. New topic idea: comparison / envy ("know what is enough", ch 33 "who knows others is wise, who knows himself is enlightened", 44, 46). Terms: knowing the masculine, keeping the feminine (28); the Tao Te Ching manuscripts (Guodian / Mawangdui).
