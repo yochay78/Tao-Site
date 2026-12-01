@@ -7,7 +7,7 @@ short: "מים הם הדימוי האהוב על הטאו טה צ'ינג לטא�
 order: 10
 chapters: [8, 32, 43, 66, 78]
 related: ["wu-wei", "tao", "the-nameless", "yin-and-yang", "the-valley", "softness", "not-contending", "staying-low"]
-journal: ["tao-te-ching-on-leadership", "tao-te-ching-on-anger", "tao-te-ching-on-generosity", "tao-te-ching-on-humility"]
+journal: ["tao-te-ching-on-leadership", "tao-te-ching-on-anger", "tao-te-ching-on-generosity", "tao-te-ching-on-humility", "tao-te-ching-on-love"]
 faq:
   - q: "מה פירוש ״הטוב העליון דומה למים״?"
     a: "זו השורה הראשונה של פרק 8. המים משרתים את רבבות הדברים ואינם מתחרים, והם מתיישבים במקום שאחרים מסרבים ללכת אליו. הטוב הגבוה ביותר הוא כזה: מועיל, צנוע, ובלי צורך לנצח."
@@ -17,7 +17,7 @@ faq:
     a: "פרק 78 אומר שהחלש מנצח את החזק והרך מנצח את הקשה. מים לא נלחמים בסלע. הם ממשיכים לזרום סביבו, ועם הזמן שוחקים אותו. כל העולם יודע זאת, אומר הפרק, ובכל זאת איש אינו יכול לקיים זאת."
   - q: "איך אפשר להיות כמו מים?"
     a: "שים לב איפה אתה דוחף נגד משהו שלא זז. שאל איך היה נראה לעקוף, לחכות, או להנמיך את עצמך במקום. פרק 8 מסתיים כך: אל תילחם, ואיש לא יוכל להאשים אותך."
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 **המורה האהוב של הספר**
 

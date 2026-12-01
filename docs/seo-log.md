@@ -16,6 +16,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - EN+HE: patience-tao (15, 73, 41, 24, 64, 8; patience, waiting, timing; FAQ on the misattributed "Nature does not hurry" line) — 2026-11-27
 - EN+HE: tao-te-ching-on-grief (23, 16, 33, 5, 76; grief, loss, death, impermanence; Zhuangzi wife story; FAQ on the "all things change, nothing to hold on to" paraphrase of ch 74) — 2026-11-28
 - EN+HE: tao-te-ching-on-generosity (81, 77, 67, 7, 10, 8; giving, generosity, not hoarding, giving without burnout) — 2026-11-29
+- EN+HE: tao-te-ching-on-humility (22, 24, 7, 66, 39, 9) — 2026-11-30
+- EN+HE: tao-te-ching-on-love (67, 10, 51, 44, 49, 79, 8; love, relationships, not possessing, not keeping score; FAQ on the misattributed "deeply loved… gives you courage" line) — 2026-12-01
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -31,8 +33,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80).
-- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), knowing the masculine, keeping the feminine (28), the gate of all mysteries / xuan (1, 6), non-knowing (71).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the gate of all mysteries / xuan (1, 6), the infant / newborn (10, 20, 28, 55), sincerity / trust (xin; 17, 49, 81).
 
 ---
 
@@ -210,3 +212,17 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/small-country/ + /he/glossary/small-country/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-11-30 10:00 Asia/Jerusalem (post 447184889); EN on "The Dao" 17:00 (post 447185104).
 **Idea for tomorrow:** translate how-to-stop-overthinking (and silence-and-stillness-tao) to Hebrew. New topic idea: comparison / envy ("know what is enough", ch 33 "who knows others is wise, who knows himself is enlightened", 44, 46). Terms: knowing the masculine, keeping the feminine (28); the Tao Te Ching manuscripts (Guodian / Mawangdui).
+
+## 2026-12-01
+**Audit:** home, /journal/, /glossary/, /tao/28/, /tao/10/, /he/, /he/journal/, /es/, /fr/, /books/, /shop/, yesterday's EN+HE article, /glossary/staying-low/, sitemap, robots, llms.txt, llms-full.txt all 200. Full crawl of the build: 0 broken internal links; 1 h1 per page. Gaps: 226 pages had <title> over 65 chars because " | Silent Power" was appended to already long titles (keyword part cut off in search results); no og:site_name anywhere; og:locale was en_US on es/fr/it/hi/fil pages. Search: "Lao Tzu love quotes" / Tao Te Ching on love and relationships is a common query; the "being deeply loved by someone gives you strength…" quote is widely shared under Lao Tzu's name but is not in the text.
+**Changed:**
+- Base layout: titles longer than 55 chars no longer get the " | Silent Power" suffix; added og:site_name; og:locale per language (es_ES, fr_FR, it_IT, hi_IN, tl_PH, he_IL, en_US).
+- Glossary: new terms compassion (ci) and knowing-the-masculine (ch 28) (EN + HE). three-treasures + dark-virtue ↔ compassion; the-valley + yin-and-yang → knowing-the-masculine; three-treasures, dark-virtue, water (EN + HE) list today's article; updated: 2026-12-01.
+- Note: if the build shows "Duplicate id" glob-loader warnings after editing files, delete .astro/ and node_modules/.astro (stale content cache) and rebuild — clean build has none.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-love/
+- https://silentpower.me/he/journal/tao-te-ching-on-love/
+- https://silentpower.me/glossary/compassion/ + /he/glossary/compassion/
+- https://silentpower.me/glossary/knowing-the-masculine/ + /he/glossary/knowing-the-masculine/
+**Idea for tomorrow:** HE journal 15 vs EN 20 — translate how-to-stop-overthinking to Hebrew. New topic idea: comparison / envy, or loneliness and solitude (ch 20 "I alone am…", 13). Terms: the infant (10, 20, 55), xin / trust (17, 49, 81). Consider JSON-LD on es/fr/it/hi/fil shop/free/about pages (they have none).
+

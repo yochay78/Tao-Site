@@ -6,7 +6,7 @@ description: "What does the valley mean in the Tao Te Ching? \"The valley spirit
 short: "The valley is the Tao Te Ching's image of openness and receptive power. It is low and empty, so everything flows into it. Chapter 6 says \"the valley spirit never dies,\" and chapter 28 says to know the male, keep to the female, and be the valley of the world."
 order: 12
 chapters: [6, 15, 28, 39, 41, 61, 66]
-related: ["water", "yin-and-yang", "tao", "pu", "emptiness"]
+related: ["water", "yin-and-yang", "tao", "pu", "emptiness", "knowing-the-masculine"]
 journal: ["why-the-weakest-wins", "tao-te-ching-on-leadership"]
 faq:
   - q: "What does \"the valley spirit never dies\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "In the Tao Te Ching the valley, the female and the mother all stand for receiving rather than forcing. Chapter 61 says the female overcomes the male by stillness, by lying low. This is the yin side of yin and yang, not a statement about men and women."
   - q: "How can I be like a valley?"
     a: "Leave some space instead of filling every silence and every hour. Listen more than you push. Chapter 15 describes the ones of old who walked the Tao as \"open, like a valley.\""
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 **Low, empty, alive**
 
