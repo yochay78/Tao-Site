@@ -224,5 +224,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-love/
 - https://silentpower.me/glossary/compassion/ + /he/glossary/compassion/
 - https://silentpower.me/glossary/knowing-the-masculine/ + /he/glossary/knowing-the-masculine/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-01 10:00 Asia/Jerusalem (post 448855449); EN on "The Dao" 17:00 (post 448855473).
 **Idea for tomorrow:** HE journal 15 vs EN 20 — translate how-to-stop-overthinking to Hebrew. New topic idea: comparison / envy, or loneliness and solitude (ch 20 "I alone am…", 13). Terms: the infant (10, 20, 55), xin / trust (17, 49, 81). Consider JSON-LD on es/fr/it/hi/fil shop/free/about pages (they have none).
 
