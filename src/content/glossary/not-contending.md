@@ -7,7 +7,7 @@ short: "Not contending (不爭, bu zheng) means not competing, not fighting for 
 order: 18
 chapters: [3, 8, 22, 66, 68, 73, 81]
 related: ["softness", "water", "wu-wei", "the-nameless", "te", "staying-low"]
-journal: ["tao-te-ching-on-anger", "tao-te-ching-on-leadership", "why-the-weakest-wins", "tao-te-ching-on-humility"]
+journal: ["tao-te-ching-on-anger", "tao-te-ching-on-leadership", "why-the-weakest-wins", "tao-te-ching-on-humility", "tao-te-ching-on-comparison"]
 faq:
   - q: "What does \"not contending\" mean in Taoism?"
     a: "It means not competing, not fighting to win or to be first. It is not passivity. The sage still acts, but without the need to beat anyone. Chapter 81 closes the whole book with it: the Tao of the Nameless \"acts and does not compete.\""
@@ -17,7 +17,7 @@ faq:
     a: "It is from chapter 68, which calls this \"the virtue of not contending.\" A fighter who gets angry is easy to provoke and easy to move. Real strength stays calm, so the fight does not take you over."
   - q: "Is not contending the same as giving up?"
     a: "No. Chapter 73 says the way of heaven \"does not strive, yet wins.\" Not contending means you stop wasting strength on rivalry and arguments, and act from a steady place instead."
-updated: 2026-11-30
+updated: 2026-12-02
 ---
 **The last word of the book**
 

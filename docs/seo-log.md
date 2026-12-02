@@ -33,7 +33,7 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49).
 - Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the gate of all mysteries / xuan (1, 6), the infant / newborn (10, 20, 28, 55), sincerity / trust (xin; 17, 49, 81).
 
 ---
@@ -226,4 +226,16 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/knowing-the-masculine/ + /he/glossary/knowing-the-masculine/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-01 10:00 Asia/Jerusalem (post 448855449); EN on "The Dao" 17:00 (post 448855473).
 **Idea for tomorrow:** HE journal 15 vs EN 20 — translate how-to-stop-overthinking to Hebrew. New topic idea: comparison / envy, or loneliness and solitude (ch 20 "I alone am…", 13). Terms: the infant (10, 20, 55), xin / trust (17, 49, 81). Consider JSON-LD on es/fr/it/hi/fil shop/free/about pages (they have none).
+
+## 2026-12-02
+**Audit:** home, /journal/, /glossary/, /tao/20/, /he/, /es/, /fr/shop/, /es/free/, /it/about/, /hi/, /fil/, yesterday's EN+HE article, /glossary/compassion/, sitemap, robots, llms.txt all 200. Gap: es/fr/it/hi/fil shop, free and about pages (15 pages) had no JSON-LD at all (home pages of those languages already had WebSite). HE glossary water/not-contending did not list the HE why-the-weakest-wins. Search: "When you are content to be simply yourself and don't compare or compete, everyone will respect you" is widely shared as Lao Tzu; it is a free modern rendering (close to the end of ch 8), not a literal translation.
+**Changed:**
+- [lang]/shop, [lang]/free: CollectionPage (inLanguage, isPartOf website, about Book, mainEntity ItemList → /<lang>/shop/<slug>/) + BreadcrumbList. [lang]/about: AboutPage (mainEntity Organization #org) + BreadcrumbList. Product data untouched.
+- Glossary: new terms the-infant and trust (EN + HE). softness ↔ the-infant, compassion ↔ trust related; water, not-contending, the-mother (EN + HE) list today's article; HE water + not-contending now list why-the-weakest-wins; updated: 2026-12-02.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-comparison/
+- https://silentpower.me/he/journal/tao-te-ching-on-comparison/
+- https://silentpower.me/glossary/the-infant/ + /he/glossary/the-infant/
+- https://silentpower.me/glossary/trust/ + /he/glossary/trust/
+**Idea for tomorrow:** HE journal 16 vs EN 21 — translate how-to-stop-overthinking to Hebrew. New topic idea: loneliness and solitude (ch 20 "I alone…", 13), or work / burnout (ch 9 "retire when the work is done", 24). Terms: the gate of mysteries (xuan men, 1, 6), the sage's "no mind of his own" (49). Localized shop/free/about titles are generic ("Libros | Silent Power") — consider keyword titles in i18n.
 

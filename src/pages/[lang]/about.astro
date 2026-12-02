@@ -5,8 +5,15 @@ import { i18n } from '../../data/i18n';
 export function getStaticPaths() { return Object.keys(i18n).map(lang => ({ params: { lang } })); }
 const { lang } = Astro.params as { lang: string };
 const L = i18n[lang]; const A = L.about;
+const url = `https://silentpower.me/${lang}/about/`;
+const ld = [
+  { '@context':'https://schema.org','@type':'AboutPage', '@id': url + '#page', url, name: A.title, description: A.desc, inLanguage: L.htmlLang,
+    isPartOf: { '@type':'WebSite', name:'Silent Power', url:'https://silentpower.me/' },
+    mainEntity: { '@type':'Organization', '@id':'https://silentpower.me/#org', name:'Silent Power', url:'https://silentpower.me/' } },
+  { '@context':'https://schema.org','@type':'BreadcrumbList', itemListElement: [{ '@type':'ListItem', position:1, name:'Silent Power', item:`https://silentpower.me/${lang}/` },{ '@type':'ListItem', position:2, name: A.label, item: url }] },
+];
 ---
-<Base lang={lang} alt="/about/" title={A.title} description={A.desc}>
+<Base lang={lang} alt="/about/" title={A.title} description={A.desc} jsonLd={ld}>
 <section><div class="wrap narrow prose"><div class="label">{A.label}</div><h1>Silent Power</h1>
 <p>{A.p[0]}</p><p>{A.p[1]}</p>
 <p>{A.p[2]} <a href={`mailto:${site.email}`}>{site.email}</a></p>
