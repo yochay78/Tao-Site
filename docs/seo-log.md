@@ -237,5 +237,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-comparison/
 - https://silentpower.me/glossary/the-infant/ + /he/glossary/the-infant/
 - https://silentpower.me/glossary/trust/ + /he/glossary/trust/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-02 10:00 Asia/Jerusalem (post 450467808); EN on "The Dao" 17:00 (post 450467816).
 **Idea for tomorrow:** HE journal 16 vs EN 21 — translate how-to-stop-overthinking to Hebrew. New topic idea: loneliness and solitude (ch 20 "I alone…", 13), or work / burnout (ch 9 "retire when the work is done", 24). Terms: the gate of mysteries (xuan men, 1, 6), the sage's "no mind of his own" (49). Localized shop/free/about titles are generic ("Libros | Silent Power") — consider keyword titles in i18n.
 
