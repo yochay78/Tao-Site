@@ -75,7 +75,9 @@ function addLastmod(item) {
 const site = process.env.SITE_URL || 'https://silent-power.onrender.com';
 export default defineConfig({
   site,
-  integrations: [sitemap({ filter: taoFilter, serialize: addLastmod, i18n: { defaultLocale: 'en', locales: { en: 'en', he: 'he', es: 'es', fr: 'fr', it: 'it', hi: 'hi', fil: 'fil' } } })],
+  // No i18n option: a plain sitemap (loc + lastmod only). Google could not read the version
+  // with xhtml:link alternates; language alternates are still declared in each page's <head>.
+  integrations: [sitemap({ filter: taoFilter, serialize: addLastmod })],
   redirects: {
     ...shortRedirects,
     '/books': '/shop/',
