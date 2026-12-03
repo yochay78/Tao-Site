@@ -252,5 +252,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-burnout/
 - https://silentpower.me/glossary/stepping-back/ + /he/glossary/stepping-back/
 - https://silentpower.me/glossary/the-mystery/ + /he/glossary/the-mystery/
-**Facebook (Metricool):** see line below (added after scheduling).
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-03 10:00 Asia/Jerusalem (post 452013056); EN on "The Dao" 17:00 (post 452013204).
 **Idea for tomorrow:** HE journal 17 vs EN 22 — translate how-to-stop-overthinking to Hebrew (high search volume). New topic idea: loneliness and solitude (ch 20, 13), or decision-making / uncertainty (ch 15 "who can wait in the mud", 64). Terms: the sage has no fixed mind (49), deep sameness (xuan tong, 56).
