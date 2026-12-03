@@ -6,7 +6,7 @@ description: "What is \"dark virtue\" (xuan de) in the Tao Te Ching? What chapte
 short: "Dark virtue (玄德, xuan de), also translated \"deep\" or \"mysterious\" virtue, is the Tao Te Ching's name for the highest kind of goodness: giving life and help without owning, controlling or taking credit. Chapter 10 defines it: \"to make and not to own, to give and not to hold, to lead and not to rule.\""
 order: 23
 chapters: [10, 51, 65]
-related: ["te", "the-mother", "wu-wei", "the-nameless", "not-contending", "compassion"]
+related: ["te", "the-mother", "wu-wei", "the-nameless", "not-contending", "compassion", "the-mystery"]
 journal: ["tao-te-ching-on-leadership", "tao-te-ching-on-generosity", "tao-te-ching-on-love"]
 faq:
   - q: "What does \"dark virtue\" mean in the Tao Te Ching?"
@@ -17,7 +17,7 @@ faq:
     a: "It is the deepest form of te. Te is the power or virtue that comes from living in harmony with the Tao. Dark virtue is te at its most complete: it gives and nourishes like the Tao itself, and claims nothing for itself."
   - q: "Where does dark virtue appear in the Tao Te Ching?"
     a: "In chapter 10 (\"This is the dark virtue\"), chapter 51 (the Tao \"gives birth and does not possess... This is called deep virtue\") and chapter 65 (\"Deep virtue is far and deep. It turns things back, until they reach the great harmony\")."
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 **The quietest kind of goodness**
 

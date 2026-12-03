@@ -18,6 +18,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - EN+HE: tao-te-ching-on-generosity (81, 77, 67, 7, 10, 8; giving, generosity, not hoarding, giving without burnout) — 2026-11-29
 - EN+HE: tao-te-ching-on-humility (22, 24, 7, 66, 39, 9) — 2026-11-30
 - EN+HE: tao-te-ching-on-love (67, 10, 51, 44, 49, 79, 8; love, relationships, not possessing, not keeping score; FAQ on the misattributed "deeply loved… gives you courage" line) — 2026-12-01
+- EN+HE: tao-te-ching-on-comparison (2, 3, 24, 22, 20, 33, 8) — 2026-12-02
+- EN+HE: tao-te-ching-on-burnout (9, 2, 15, 44, 29, 63, 16; burnout, overwork, rest, "when the work is done, step back") — 2026-12-03
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -33,8 +35,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49).
-- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the gate of all mysteries / xuan (1, 6), the infant / newborn (10, 20, 28, 55), sincerity / trust (xin; 17, 49, 81).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the sage has no fixed mind (49), the great and the small / beginning small (63, 64), useful / useless (11, 22), sincere words (xin yan, 81), deep sameness (xuan tong, 56).
 
 ---
 
@@ -240,3 +242,15 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-02 10:00 Asia/Jerusalem (post 450467808); EN on "The Dao" 17:00 (post 450467816).
 **Idea for tomorrow:** HE journal 16 vs EN 21 — translate how-to-stop-overthinking to Hebrew. New topic idea: loneliness and solitude (ch 20 "I alone…", 13), or work / burnout (ch 9 "retire when the work is done", 24). Terms: the gate of mysteries (xuan men, 1, 6), the sage's "no mind of his own" (49). Localized shop/free/about titles are generic ("Libros | Silent Power") — consider keyword titles in i18n.
 
+## 2026-12-03
+**Audit:** home, /journal/, /glossary/, /tao/9/, /he/, /es/shop/, yesterday's article, sitemap-index, robots, llms.txt all 200; live canonical = silentpower.me (local builds show onrender.com only because SITE_URL is set on Render — expected). Gap: es/fr/it/hi/fil shop/free/about <title>s were one generic word ("Libros | Silent Power", "Tungkol | Silent Power") with no keyword. Search: Tao Te Ching on work, burnout and "do your work, then step back" (ch 9) is a common, active theme.
+**Changed:**
+- i18n (es/fr/it/hi/fil): shop / free / about titles now carry "Tao Te Ching" (fr: "Tao Te King") + brand, e.g. "Libros sobre el Tao Te Ching", "Guide gratuit du Tao Te King". h1s and products untouched.
+- Glossary: new terms stepping-back and the-mystery (EN + HE). knowing-when-to-stop ↔ stepping-back; dark-virtue + the-mother → the-mystery; emptiness, knowing-when-to-stop, wu-wei, returning (EN + HE) list today's article; updated: 2026-12-03.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-burnout/
+- https://silentpower.me/he/journal/tao-te-ching-on-burnout/
+- https://silentpower.me/glossary/stepping-back/ + /he/glossary/stepping-back/
+- https://silentpower.me/glossary/the-mystery/ + /he/glossary/the-mystery/
+**Facebook (Metricool):** see line below (added after scheduling).
+**Idea for tomorrow:** HE journal 17 vs EN 22 — translate how-to-stop-overthinking to Hebrew (high search volume). New topic idea: loneliness and solitude (ch 20, 13), or decision-making / uncertainty (ch 15 "who can wait in the mud", 64). Terms: the sage has no fixed mind (49), deep sameness (xuan tong, 56).
