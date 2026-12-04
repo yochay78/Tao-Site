@@ -269,4 +269,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/how-to-stop-overthinking/
 - https://silentpower.me/glossary/deep-sameness/ + /he/glossary/deep-sameness/
 - https://silentpower.me/glossary/standing-alone/ + /he/glossary/standing-alone/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-04 10:00 Asia/Jerusalem (post 453595998); EN on "The Dao" 17:00 (post 453596163).
 **Idea for tomorrow:** translate silence-and-stillness-tao to Hebrew. New topic idea: decision-making / uncertainty (ch 15 "who can wait in the mud until the water clears", 64, 71). Terms: the sage has no fixed mind (49), the empty bowl (4). /he/ home has only WebSite JSON-LD (EN home also has Person) — consider adding.
