@@ -6,7 +6,7 @@ description: "What does \"staying low\" mean in the Tao Te Ching? Why chapter 66
 short: "Staying low is the Tao Te Ching's image of humility: like water, which flows to the lowest place and so receives everything. Chapter 66 says rivers and seas are kings of the hundred valleys \"because they are good at staying low,\" and chapter 39 says \"the high has the low as base.\""
 order: 27
 chapters: [66, 39, 61, 8, 22, 7]
-related: ["water", "the-valley", "not-contending", "softness", "the-nameless"]
+related: ["water", "the-valley", "not-contending", "softness", "the-nameless", "deep-sameness"]
 journal: ["tao-te-ching-on-humility", "tao-te-ching-on-leadership", "why-the-weakest-wins"]
 faq:
   - q: "What does \"staying low\" mean in the Tao Te Ching?"
@@ -17,7 +17,7 @@ faq:
     a: "It is from chapter 39: \"The noble has the humble as root. The high has the low as base.\" Anything tall rests on what is beneath it. A leader, a reputation or a life that forgets its humble base will not stand for long."
   - q: "How can I practice staying low?"
     a: "Chapter 66 gives the method for anyone who leads: \"speak as if beneath them,\" \"walk as if behind them.\" In daily life: listen more than you speak, let others take credit, and when the work is done, step back, as chapter 9 says."
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 **The power of the lowest place**
 

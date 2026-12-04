@@ -20,6 +20,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - EN+HE: tao-te-ching-on-love (67, 10, 51, 44, 49, 79, 8; love, relationships, not possessing, not keeping score; FAQ on the misattributed "deeply loved… gives you courage" line) — 2026-12-01
 - EN+HE: tao-te-ching-on-comparison (2, 3, 24, 22, 20, 33, 8) — 2026-12-02
 - EN+HE: tao-te-ching-on-burnout (9, 2, 15, 44, 29, 63, 16; burnout, overwork, rest, "when the work is done, step back") — 2026-12-03
+- EN+HE: tao-te-ching-on-loneliness (20, 25, 42, 47, 56, 16; loneliness vs solitude, "I alone drift", belonging, "join the dust") — 2026-12-04
+- HE: how-to-stop-overthinking translated (2026-12-04)
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -35,8 +37,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41).
-- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the sage has no fixed mind (49), the great and the small / beginning small (63, 64), useful / useless (11, 22), sincere words (xin yan, 81), deep sameness (xuan tong, 56).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41). deep-sameness (xuan tong, ch 56/4/22/49), standing-alone (du li, ch 25/20/42/16).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), the sage has no fixed mind (49), the great and the small / beginning small (63, 64), useful / useless (11, 22), sincere words (xin yan, 81), muddy water / waiting for clarity (15), the empty bowl (4).
 
 ---
 
@@ -254,3 +256,17 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/the-mystery/ + /he/glossary/the-mystery/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-03 10:00 Asia/Jerusalem (post 452013056); EN on "The Dao" 17:00 (post 452013204).
 **Idea for tomorrow:** HE journal 17 vs EN 22 — translate how-to-stop-overthinking to Hebrew (high search volume). New topic idea: loneliness and solitude (ch 20, 13), or decision-making / uncertainty (ch 15 "who can wait in the mud", 64). Terms: the sage has no fixed mind (49), deep sameness (xuan tong, 56).
+
+## 2026-12-04
+**Audit:** home, /journal/, /glossary/, /tao/20/, /he/, sitemap-index, robots, llms.txt, yesterday's article, /he/glossary/the-mystery/ all 200. /tao/20/ has canonical, hreflang en/he/x-default, Article + FAQPage + Breadcrumb + VideoObject. Gaps: Hebrew home <title> was "Silent Power | Tao Te Ching" (English, no Hebrew keyword for "טאו טה צ'ינג") and a generic description; how-to-stop-overthinking (high-volume topic) still had no Hebrew version. Search: Tao Te Ching on loneliness / solitude, chapter 20 "I alone…" is a common reading.
+**Changed:**
+- /he/ home: title "טאו טה צ'ינג בעברית: כל 81 הפרקים, מאמרים ומילון | Silent Power" + keyword description (content untouched).
+- New Hebrew translation of how-to-stop-overthinking (/he/journal/how-to-stop-overthinking/, cta effortless-he, FAQ) → hreflang pair. HE journal now 19 vs EN 23.
+- Glossary: new terms deep-sameness and standing-alone (EN + HE). the-mystery + staying-low ↔ deep-sameness; the-mother → standing-alone; the-mother, emptiness, returning (EN + HE) list today's article; updated: 2026-12-04.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-loneliness/
+- https://silentpower.me/he/journal/tao-te-ching-on-loneliness/
+- https://silentpower.me/he/journal/how-to-stop-overthinking/
+- https://silentpower.me/glossary/deep-sameness/ + /he/glossary/deep-sameness/
+- https://silentpower.me/glossary/standing-alone/ + /he/glossary/standing-alone/
+**Idea for tomorrow:** translate silence-and-stillness-tao to Hebrew. New topic idea: decision-making / uncertainty (ch 15 "who can wait in the mud until the water clears", 64, 71). Terms: the sage has no fixed mind (49), the empty bowl (4). /he/ home has only WebSite JSON-LD (EN home also has Person) — consider adding.

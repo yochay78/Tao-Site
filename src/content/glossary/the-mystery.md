@@ -6,7 +6,7 @@ description: "What does xuan, \"dark\" or \"mysterious,\" mean in the Tao Te Chi
 short: "Xuan (玄) means dark, deep or mysterious, and the Tao Te Ching uses it for the side of the Tao that cannot be seen or named. Chapter 1 ends: \"Darkness within darkness, the gate to everything wonderful.\" In this book, dark does not mean bad. It means too deep to be grasped."
 order: 34
 chapters: [1, 6, 10, 15, 41]
-related: ["tao", "the-mother", "the-valley", "dark-virtue", "emptiness", "not-knowing"]
+related: ["tao", "the-mother", "the-valley", "dark-virtue", "emptiness", "not-knowing", "deep-sameness"]
 journal: ["those-who-know-do-not-speak", "tao-te-ching-on-burnout"]
 faq:
   - q: "What does xuan mean in the Tao Te Ching?"
@@ -17,7 +17,7 @@ faq:
     a: "No. In the Tao Te Ching, dark means hidden, deep and unknowable, not evil. The source is \"the dark mother\" (chapter 6), and the highest virtue is \"the dark virtue\" (chapter 10). Chapter 41 even says: \"The bright Tao seems dark.\""
   - q: "How does xuan relate to the dark virtue?"
     a: "Dark virtue (玄德 xuan de) is the same word applied to how one lives: giving and nourishing without owning or ruling. It is goodness that does not show itself. See our entry on dark virtue."
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 **A dark word**
 

@@ -7,7 +7,7 @@ short: "Emptiness in the Tao Te Ching is the open space that makes things useful
 order: 13
 chapters: [4, 5, 11, 16, 22, 40, 45]
 related: ["returning", "the-valley", "tao", "wu-wei", "pu", "not-knowing"]
-journal: ["silence-and-stillness-tao", "how-to-stop-overthinking", "starting-over-tao", "tao-te-ching-on-burnout"]
+journal: ["silence-and-stillness-tao", "how-to-stop-overthinking", "starting-over-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-loneliness"]
 faq:
   - q: "What does emptiness mean in Taoism?"
     a: "It does not mean a sad lack. It means open space: the room inside a pot, the hollow of a wheel's hub, a mind that is not crowded. In the Tao Te Ching that space is what lets things be used, filled and renewed."
@@ -17,7 +17,7 @@ faq:
     a: "It is the opening of chapter 16: \"Reach the utmost emptiness. Hold fast to stillness.\" It describes a quiet, uncluttered attention in which you watch things rise and fall and return to their root, without grabbing at them."
   - q: "Is Taoist emptiness the same as Buddhist emptiness?"
     a: "They are related ideas but not the same. Buddhist emptiness (sunyata) is mainly about things lacking a fixed self. In the Tao Te Ching, emptiness is more practical and natural: the open, receptive space that gives things their use, like a valley or a bowl. Scholars still debate how much the two traditions shaped each other later on."
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 **Nothing gives the use**
 

@@ -6,8 +6,8 @@ description: "What does \"the Mother\" mean in the Tao Te Ching? The named as \"
 short: "The Mother is one of the Tao Te Ching's main images for the Tao: the source that gives birth to everything and keeps nourishing it. Chapter 52 says: \"Know the mother, and you know the children. Know the children, and return to the mother.\""
 order: 15
 chapters: [1, 6, 20, 25, 52, 59, 10]
-related: ["tao", "the-valley", "returning", "emptiness", "the-mystery"]
-journal: ["starting-over-tao", "tao-te-ching-on-comparison"]
+related: ["tao", "the-valley", "returning", "emptiness", "the-mystery", "standing-alone"]
+journal: ["starting-over-tao", "tao-te-ching-on-comparison", "tao-te-ching-on-loneliness"]
 faq:
   - q: "What does \"the Mother\" mean in the Tao Te Ching?"
     a: "It is an image for the Tao as the source of everything. A mother gives birth, feeds and holds, without owning or controlling. Chapter 25 describes something formless that was born before heaven and earth and says: \"It may be the mother of all under heaven.\""
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 6 says: \"The valley spirit never dies. Call it the dark mother.\" Its gate \"is the root of heaven and earth.\" It is the hidden, endlessly giving side of the Tao, the same open, receptive power as the valley."
   - q: "Is the Mother a goddess in Taoism?"
     a: "Not in the Tao Te Ching itself. The book uses the mother as an image, not as a person to worship. Later Taoist religion developed many deities, but in this text the Mother is a way of pointing at the Tao, which chapter 1 says cannot really be named."
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 **Mother of myriad things**
 
