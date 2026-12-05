@@ -11,10 +11,8 @@ const featured = products.filter(p => p.data.featured);
 const free = ['stop-pushing','mind-wont-slow-down'].map(get);
 const audio = ['sound-of-the-tao','root-audio'].map(get);
 const articles = (await getCollection('journal')).sort((a,b)=>+b.data.date-+a.data.date).slice(0,3);
-const ld = [{ '@context':'https://schema.org','@type':'WebSite',name:'Silent Power',url:Astro.site?.href },
-  { '@context':'https://schema.org','@type':'Person',name:site.author,url:Astro.site?.href,sameAs:[site.youtubeChannel,site.instagram,site.tiktok,site.facebook] }];
 ---
-<Base alt="/he/" title="Silent Power" description="There is a secret in the oldest book on strength. Taoist books, free reading, music and videos from Silent Power." jsonLd={ld}>
+<Base alt="/he/" title="Tao Te Ching Explained: 81 Chapters in Plain English" description="Lao Tzu's Tao Te Ching in plain English: all 81 chapters with simple explanations, practical journal articles, a Taoism glossary, books, music and a free guide.">
 <section class="hero"><div class="wrap">
   <div class="label">3,000 years old. Still unspoken.</div>
   <h1 style="margin-top:.3em">There is a <em>secret</em><br>in the oldest<br>book on strength.</h1>

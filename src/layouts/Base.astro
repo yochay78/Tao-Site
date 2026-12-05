@@ -31,7 +31,8 @@ const sameAs = [site.youtubeChannel, site.instagram, site.tiktok, site.facebook,
 const org = { '@context':'https://schema.org','@type':'Organization', '@id':'https://silentpower.me/#org', name: site.name, alternateName: 'Silent Power | Tao Te Ching', url: 'https://silentpower.me/', logo: 'https://silentpower.me/og.png', description: 'Silent Power explains the Tao Te Ching, Lao Tzu and wu wei chapter by chapter, without the comfort: videos, books, free guides and music.', founder: { '@id':'https://silentpower.me/#person' }, knowsAbout: ['Tao Te Ching','Lao Tzu','Taoism','Wu wei'], sameAs };
 const person = { '@context':'https://schema.org','@type':'Person', '@id':'https://silentpower.me/#person', name: site.author, url: 'https://silentpower.me/about/', jobTitle: 'Author and creator', worksFor: { '@id':'https://silentpower.me/#org' }, sameAs };
 const webs = { '@context':'https://schema.org','@type':'WebSite', '@id':'https://silentpower.me/#website', url: 'https://silentpower.me/', name: 'Silent Power | Tao Te Ching', publisher: { '@id':'https://silentpower.me/#org' }, inLanguage: 'en' };
-const ld = [...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []), ...(path === '/' ? [org, person, webs] : [])];
+const websHe = { '@context':'https://schema.org','@type':'WebSite', '@id':'https://silentpower.me/he/#website', url: 'https://silentpower.me/he/', name: 'Silent Power | טאו טה צ\'ינג בעברית', publisher: { '@id':'https://silentpower.me/#org' }, inLanguage: 'he' };
+const ld = [...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []), ...(path === '/' ? [org, person, webs] : path === '/he/' ? [org, person, websHe] : [])];
 ---
 <!doctype html>
 <html lang={T ? T.htmlLang : lang} dir={he ? 'rtl' : 'ltr'}>
