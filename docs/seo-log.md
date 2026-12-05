@@ -283,5 +283,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-decision-making/
 - https://silentpower.me/glossary/beginning-small/ + /he/glossary/beginning-small/
 - https://silentpower.me/glossary/no-fixed-mind/ + /he/glossary/no-fixed-mind/
-**Facebook (Metricool):** FB_PLACEHOLDER
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-05 10:00 Asia/Jerusalem (post 455059467); EN on "The Dao" 17:00 (post 455059556).
 **Idea for tomorrow:** translate silence-and-stillness-tao (and letting-go-of-control-tao) to Hebrew — HE journal 20 vs EN 24. New topic idea: change / impermanence and fear of change (ch 23, 16, 76), or self-discipline / mastering yourself (ch 33). Terms: clarity / seeing the small (ming), contentment (zhi zu).
