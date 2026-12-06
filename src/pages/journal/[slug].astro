@@ -16,9 +16,9 @@ const ctaTitle = target.data.title + (target.data.priceLabel === 'Free' ? ' (fre
 const ctaHref = `/shop/${target.id}/`;
 const heIds = new Set((await getCollection('journalHe')).map(x => x.id));
 const alt = heIds.has(p.id) ? `/he/journal/${p.id}/` : undefined;
-const ld = articleLd({ title: d.title, description: d.description, date: d.date, url: `https://silentpower.me/journal/${p.id}/`, lang: 'en', section: d.chapter, faq: d.faq });
 const chs = chapterNums(d.chapter);
 const terms = (await getCollection('glossary')).filter(t => t.data.journal.includes(p.id)).sort((a, b) => a.data.order - b.data.order);
+const ld = articleLd({ title: d.title, description: d.description, date: d.date, url: `https://silentpower.me/journal/${p.id}/`, lang: 'en', section: d.chapter, faq: d.faq, terms: terms.map(t => ({ id: t.id, term: t.data.term })), chapters: chs, alt });
 const dateLabel = d.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={d.title} description={d.description} type="article" jsonLd={ld} alt={alt} published={d.date}>

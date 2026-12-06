@@ -1,6 +1,6 @@
 // Structured data for journal articles (EN + HE): Article + BreadcrumbList (+ FAQPage when the article has a faq).
 const SITE = 'https://silentpower.me';
-export function articleLd(o: { title: string; description: string; date: Date; url: string; lang: 'en' | 'he'; section?: string; faq?: { q: string; a: string }[] }) {
+export function articleLd(o: { title: string; description: string; date: Date; url: string; lang: 'en' | 'he'; section?: string; faq?: { q: string; a: string }[]; terms?: { id: string; term: string }[]; chapters?: number[]; alt?: string }) {
   const he = o.lang === 'he';
   const home = he ? `${SITE}/he/` : `${SITE}/`;
   const index = he ? `${SITE}/he/journal/` : `${SITE}/journal/`;
@@ -13,6 +13,15 @@ export function articleLd(o: { title: string; description: string; date: Date; u
       image: `${SITE}/og.png`,
       ...(o.section ? { articleSection: o.section } : {}),
       about: [{ '@type': 'Book', name: 'Tao Te Ching', author: { '@type': 'Person', name: 'Laozi' } }],
+      isPartOf: { '@id': he ? `${SITE}/he/#website` : `${SITE}/#website` },
+      // Entity links for search + AI engines: glossary terms (DefinedTerm @ids) and the chapters discussed.
+      ...((o.terms?.length || o.chapters?.length) ? { mentions: [
+        ...(o.terms ?? []).map(t => ({ '@type': 'DefinedTerm', '@id': `${SITE}${he ? '/he' : ''}/glossary/${t.id}/#term`, name: t.term, url: `${SITE}${he ? '/he' : ''}/glossary/${t.id}/` })),
+        ...(o.chapters ?? []).map(n => ({ '@type': 'CreativeWork', name: he ? `טאו טה צ'ינג, פרק ${n}` : `Tao Te Ching, chapter ${n}`, url: `${SITE}${he ? '/he' : ''}/tao/${n}/` })),
+      ] } : {}),
+      ...(o.alt ? (he
+        ? { translationOfWork: { '@type': 'Article', inLanguage: 'en', url: `${SITE}${o.alt}` } }
+        : { workTranslation: { '@type': 'Article', inLanguage: 'he', url: `${SITE}${o.alt}` } }) : {}),
       author: { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Yod Mem', url: `${SITE}/about/` },
       publisher: { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Silent Power', logo: { '@type': 'ImageObject', url: `${SITE}/og.png` } },
     },
