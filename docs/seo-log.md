@@ -298,3 +298,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/silence-and-stillness-tao/
 - https://silentpower.me/glossary/constancy/ + /he/glossary/constancy/
 - https://silentpower.me/glossary/clarity/ + /he/glossary/clarity/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-06 10:00 Asia/Jerusalem (post 456057976); EN on "The Dao" 17:00 (post 456057840). Note: in the FB text script, strip markdown links BEFORE removing parenthetical cross-references (a link inside the parentheses breaks the regex otherwise).
+**Idea for tomorrow:** translate letting-go-of-control-tao to Hebrew (HE 22 vs EN 25). New topic idea: self-discipline / mastering yourself (ch 33 "Mastering yourself takes true power", 52, 64), or gratitude / contentment. Terms: contentment (zhi zu, 33/44/46), useful / useless (11, 22), sincere words (xin yan, 81).
