@@ -6,8 +6,8 @@ description: "What does \"do the great while it is small\" mean in the Tao Te Ch
 short: "Beginning small is the Tao Te Ching's teaching that every great or difficult thing starts as something small and easy, so that is the moment to act. Chapter 63: \"Plan the difficult while it is easy. Do the great while it is small.\""
 order: 37
 chapters: [63, 64, 52]
-related: ["wu-wei", "softness", "the-nameless", "knowing-when-to-stop", "not-knowing", "water", "clarity"]
-journal: ["tao-te-ching-on-decision-making", "journey-of-a-thousand-miles", "tao-te-ching-on-burnout"]
+related: ["wu-wei", "softness", "the-nameless", "knowing-when-to-stop", "not-knowing", "water", "clarity", "restraint", "self-mastery"]
+journal: ["tao-te-ching-on-decision-making", "journey-of-a-thousand-miles", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline"]
 faq:
   - q: "What does \"do the great while it is small\" mean?"
     a: "It comes from chapter 63: \"Plan the difficult while it is easy. Do the great while it is small. The hardest things in the world begin as easy. The greatest things begin as small.\" It means meeting every task and every problem early, at its small and easy stage, instead of waiting until it is big and heavy."
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 64 says: \"What has not yet shown is easy to plan for… Act before it exists. Set things in order before disorder.\" It is about prevention: noticing a problem while it is still soft and small, so a light touch is enough."
   - q: "Does beginning small mean thinking small?"
     a: "No. Chapter 63 says the sage \"never does the great, and so he achieves greatness.\" Great results come from many small, well-timed actions, not from one huge forced effort. The same chapter also warns that \"taking things lightly brings much difficulty,\" so small does not mean careless."
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 **The line**
 

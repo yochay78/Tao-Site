@@ -23,8 +23,15 @@ const h1 = note ? `Tao Te Ching Chapter ${n}: ${note.title}` : '';
 const prev = notes[n - 1] ? { n: n - 1, t: notes[n - 1].title } : null;
 const next = notes[n + 1] ? { n: n + 1, t: notes[n + 1].title } : null;
 const alt = notesHe[n] ? `/he/tao/${n}/` : undefined;
+const terms = (await getCollection('glossary')).filter(t => t.data.chapters.includes(n)).sort((a, b) => a.data.order - b.data.order);
+const related = (await getCollection('journal')).filter(e => chapterNums(e.data.chapter).includes(n)).sort((a, b) => +b.data.date - +a.data.date);
+// Entity links for search + AI engines: glossary terms (DefinedTerm @ids) and journal articles about this chapter.
+const mentions = [
+  ...terms.map(t => ({ '@type':'DefinedTerm', '@id':`https://silentpower.me/glossary/${t.id}/#term`, name: t.data.term, url:`https://silentpower.me/glossary/${t.id}/` })),
+  ...related.map(e => ({ '@type':'Article', name: e.data.title, url:`https://silentpower.me/journal/${e.id}/` })),
+];
 const ld = note ? [
-  { '@context':'https://schema.org','@type':'Article', headline: h1, description: note.description, inLanguage:'en', url, mainEntityOfPage: url, datePublished:'2026-11-04', dateModified:'2026-11-11', author:{ '@id':'https://silentpower.me/#person' }, publisher:{ '@id':'https://silentpower.me/#org' }, about:{ '@type':'CreativeWork', name:`Tao Te Ching, chapter ${n}`, isPartOf:{ '@type':'Book', name:'Tao Te Ching', author:{ '@type':'Person', name:'Lao Tzu' }, sameAs:'https://en.wikipedia.org/wiki/Tao_Te_Ching' } }, speakable:{ '@type':'SpeakableSpecification', cssSelector:['h1','.lede'] }, ...(alt ? { workTranslation: { '@type':'Article', inLanguage:'he', url:`https://silentpower.me/he/tao/${n}/` } } : {}) },
+  { '@context':'https://schema.org','@type':'Article', headline: h1, description: note.description, inLanguage:'en', url, mainEntityOfPage: url, datePublished:'2026-11-04', dateModified:'2026-11-11', author:{ '@id':'https://silentpower.me/#person' }, publisher:{ '@id':'https://silentpower.me/#org' }, about:{ '@type':'CreativeWork', name:`Tao Te Ching, chapter ${n}`, isPartOf:{ '@type':'Book', name:'Tao Te Ching', author:{ '@type':'Person', name:'Lao Tzu' }, sameAs:'https://en.wikipedia.org/wiki/Tao_Te_Ching' } }, speakable:{ '@type':'SpeakableSpecification', cssSelector:['h1','.lede'] }, isPartOf:{ '@id':'https://silentpower.me/#website' }, ...(mentions.length ? { mentions } : {}), ...(alt ? { workTranslation: { '@type':'Article', inLanguage:'he', url:`https://silentpower.me/he/tao/${n}/` } } : {}) },
   { '@context':'https://schema.org','@type':'FAQPage', inLanguage:'en', mainEntity: note.faq.map(([q,a]) => ({ '@type':'Question', name:q, acceptedAnswer:{ '@type':'Answer', text:a } })) },
   { '@context':'https://schema.org','@type':'BreadcrumbList', itemListElement:[
     { '@type':'ListItem', position:1, name:'Silent Power', item:'https://silentpower.me/' },
@@ -32,8 +39,6 @@ const ld = note ? [
     { '@type':'ListItem', position:3, name:`Chapter ${n}`, item:url } ] },
   ...(vid ? [{ '@context':'https://schema.org','@type':'VideoObject', name: vid.title, description: `${vid.title}. A short video on Tao Te Ching chapter ${n} from the Silent Power channel.`, thumbnailUrl:`https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg`, uploadDate: (note.video?.uploaded ?? '2026-11-04'), ...(note.video ? { duration: note.video.duration } : {}), embedUrl:`https://www.youtube-nocookie.com/embed/${vid.id}`, contentUrl:`https://www.youtube.com/watch?v=${vid.id}` }] : []),
 ] : undefined;
-const terms = (await getCollection('glossary')).filter(t => t.data.chapters.includes(n)).sort((a, b) => a.data.order - b.data.order);
-const related = (await getCollection('journal')).filter(e => chapterNums(e.data.chapter).includes(n)).sort((a, b) => +b.data.date - +a.data.date);
 const watchTitle = vid?.title ?? (note ? note.title : '');
 ---
 {note ? (
