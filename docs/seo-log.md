@@ -22,6 +22,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - EN+HE: tao-te-ching-on-burnout (9, 2, 15, 44, 29, 63, 16; burnout, overwork, rest, "when the work is done, step back") — 2026-12-03
 - EN+HE: tao-te-ching-on-loneliness (20, 25, 42, 47, 56, 16; loneliness vs solitude, "I alone drift", belonging, "join the dust") — 2026-12-04
 - HE: how-to-stop-overthinking translated (2026-12-04)
+- EN+HE: tao-te-ching-on-self-discipline (33, 59, 63, 64, 24, 12, 52; self-discipline, self-mastery, restraint, habits) — 2026-12-07
+- HE: letting-go-of-control-tao translated (2026-12-07)
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -37,7 +39,7 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41). deep-sameness (xuan tong, ch 56/4/22/49), standing-alone (du li, ch 25/20/42/16), beginning-small (wei da yu qi xi, ch 63/64/52), no-fixed-mind (wu chang xin, ch 49/16/27/63), constancy (chang, ch 16/55/52/1), clarity (ming, ch 16/33/52/55/27/36).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41). deep-sameness (xuan tong, ch 56/4/22/49), standing-alone (du li, ch 25/20/42/16), beginning-small (wei da yu qi xi, ch 63/64/52), no-fixed-mind (wu chang xin, ch 49/16/27/63), constancy (chang, ch 16/55/52/1), clarity (ming, ch 16/33/52/55/27/36), self-mastery (zi sheng, ch 33/24/52/64), restraint (se, ch 59/67/44/29).
 - Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), useful / useless (11, 22), sincere words (xin yan, 81), muddy water / waiting for clarity (15), the empty bowl (4), contentment / knowing enough (zhi zu, 33, 44, 46).
 
 ---
@@ -300,3 +302,17 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/clarity/ + /he/glossary/clarity/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-06 10:00 Asia/Jerusalem (post 456057976); EN on "The Dao" 17:00 (post 456057840). Note: in the FB text script, strip markdown links BEFORE removing parenthetical cross-references (a link inside the parentheses breaks the regex otherwise).
 **Idea for tomorrow:** translate letting-go-of-control-tao to Hebrew (HE 22 vs EN 25). New topic idea: self-discipline / mastering yourself (ch 33 "Mastering yourself takes true power", 52, 64), or gratitude / contentment. Terms: contentment (zhi zu, 33/44/46), useful / useless (11, 22), sincere words (xin yan, 81).
+
+## 2026-12-07
+**Audit:** home, /journal/, /glossary/, /he/, /tao/33/, /he/tao/59/, sitemap-index, robots, llms.txt, yesterday's EN article, /glossary/clarity/ all 200; journal/glossary/tao index pages have CollectionPage + ItemList/DefinedTermSet + Breadcrumb, single h1, hreflang OK. Gaps: chapter pages' Article JSON-LD (162 pages) had no entity links (no `mentions` of the glossary terms / journal articles shown on the page, no `isPartOf` website), and HE chapter pages wrongly used `workTranslation` (they are translations of the EN pages → `translationOfWork`). /he/journal/letting-go-of-control-tao/ was 404 (no Hebrew version). Search: Tao Te Ching on self-discipline / "mastering yourself is true power" (ch 33) is a common question.
+**Changed:**
+- tao/[n].astro + he/tao/[n].astro: Article now has `isPartOf` #website (EN / HE) and `mentions` = DefinedTerm @ids of the chapter's glossary terms + the journal articles that discuss the chapter. HE chapter pages: `workTranslation` → `translationOfWork` (EN pages keep `workTranslation`).
+- New Hebrew translation of letting-go-of-control-tao (/he/journal/letting-go-of-control-tao/, cta frictionless-he, FAQ, quotes ch 29/64/11 from the site's HE text) → hreflang pair. HE journal now 24 vs EN 26.
+- Glossary: new terms self-mastery (zi sheng, ch 33) and restraint (se, ch 59) (EN + HE). clarity, beginning-small, wu-wei → self-mastery; beginning-small, knowing-when-to-stop, three-treasures → restraint; clarity, beginning-small, softness, wu-wei, knowing-when-to-stop (EN + HE) list today's article; HE wu-wei + ziran now list letting-go-of-control-tao; updated: 2026-12-07.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-self-discipline/
+- https://silentpower.me/he/journal/tao-te-ching-on-self-discipline/
+- https://silentpower.me/he/journal/letting-go-of-control-tao/
+- https://silentpower.me/glossary/self-mastery/ + /he/glossary/self-mastery/
+- https://silentpower.me/glossary/restraint/ + /he/glossary/restraint/
+**Idea for tomorrow:** translate stop-trying-to-be-so-effortful (wu wei) to Hebrew (HE 24 vs EN 26). New topic idea: gratitude / contentment in hard times, or the Tao Te Ching on success and ambition (ch 9, 24, 44, 22). Terms: useful / useless (11, 22), sincere words (xin yan, 81), muddy water (15).
