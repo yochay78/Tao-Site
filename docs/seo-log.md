@@ -315,4 +315,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/letting-go-of-control-tao/
 - https://silentpower.me/glossary/self-mastery/ + /he/glossary/self-mastery/
 - https://silentpower.me/glossary/restraint/ + /he/glossary/restraint/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-07 10:00 Asia/Jerusalem (post 457203143); EN on "The Dao" 17:00 (post 457203156).
 **Idea for tomorrow:** translate stop-trying-to-be-so-effortful (wu wei) to Hebrew (HE 24 vs EN 26). New topic idea: gratitude / contentment in hard times, or the Tao Te Ching on success and ambition (ch 9, 24, 44, 22). Terms: useful / useless (11, 22), sincere words (xin yan, 81), muddy water (15).
