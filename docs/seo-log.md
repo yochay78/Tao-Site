@@ -24,6 +24,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - HE: how-to-stop-overthinking translated (2026-12-04)
 - EN+HE: tao-te-ching-on-self-discipline (33, 59, 63, 64, 24, 12, 52; self-discipline, self-mastery, restraint, habits) — 2026-12-07
 - HE: letting-go-of-control-tao translated (2026-12-07)
+- EN+HE: tao-te-ching-on-happiness (58, 12, 46, 33, 80, 13, 20; happiness, chasing pleasure, "maybe" / farmer-and-horse story (Huainanzi), FAQ on the "Be content with what you have; rejoice in the way things are" paraphrase) — 2026-12-08
+- HE: stop-trying-to-be-so-effortful (wu wei) translated (2026-12-08)
 
 ## How the Hebrew journal works
 - Hebrew articles live in `src/content/journal-he/*.md` (collection `journalHe`, cta = Hebrew product slug: effortless-he / frictionless-he).
@@ -39,8 +41,8 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - Frontmatter: term, aka (Chinese · other spellings), title, description, short (1–2 sentence direct answer, shown as lede + used in llms.txt + DefinedTerm), order, chapters [numbers], related [glossary slugs], journal [journal slugs], faq [{q,a}], updated (date).
 - Pages: /glossary/, /glossary/<slug>/, /he/glossary/, /he/glossary/<slug>/ (DefinedTermSet / DefinedTerm + FAQPage + Breadcrumb JSON-LD). Chapter pages auto-list "Key terms in this chapter" / "מושגים בפרק הזה" from `chapters`. llms.txt + llms-full.txt include the glossary automatically. Links: footer (EN+HE) and home pages.
 - DAILY: add 1–2 new terms (EN + HE) alongside the journal article. Quote only from src/data (site translation). Historical facts only if well established; say "tradition says" / "scholars debate" where relevant.
-- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41). deep-sameness (xuan tong, ch 56/4/22/49), standing-alone (du li, ch 25/20/42/16), beginning-small (wei da yu qi xi, ch 63/64/52), no-fixed-mind (wu chang xin, ch 49/16/27/63), constancy (chang, ch 16/55/52/1), clarity (ming, ch 16/33/52/55/27/36), self-mastery (zi sheng, ch 33/24/52/64), restraint (se, ch 59/67/44/29).
-- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), useful / useless (11, 22), sincere words (xin yan, 81), muddy water / waiting for clarity (15), the empty bowl (4), contentment / knowing enough (zhi zu, 33, 44, 46).
+- Terms done: tao, te, wu-wei, pu (uncarved block), ziran, yin-and-yang, lao-tzu, zhuangzi, the-nameless (the sage), water, three-treasures, the-valley (feminine), emptiness (wu/xu), returning (fu/fan), the-mother (mu), qi (breath), softness (rou), not-contending (bu zheng), heaven (tian), the-one (yi), straw-dogs (chu gou), myriad-things (wanwu), dark-virtue (xuan de), knowing-when-to-stop (zhi zhi), not-knowing (zhi bu zhi), confucianism (Taoism vs Confucianism), staying-low (shan xia, humility), small-country (xiao guo gua min, ch 80), compassion (ci, ch 67), knowing-the-masculine (ch 28), the-infant (chizi / ying'er, ch 55), trust (xin, ch 17/49), stepping-back (gong sui shen tui, ch 9/2/7/17/77), the-mystery (xuan, ch 1/6/10/15/41). deep-sameness (xuan tong, ch 56/4/22/49), standing-alone (du li, ch 25/20/42/16), beginning-small (wei da yu qi xi, ch 63/64/52), no-fixed-mind (wu chang xin, ch 49/16/27/63), constancy (chang, ch 16/55/52/1), clarity (ming, ch 16/33/52/55/27/36), self-mastery (zi sheng, ch 33/24/52/64), restraint (se, ch 59/67/44/29), fortune-and-misfortune (huo fu, ch 58/2/13/22), contentment (zhi zu, ch 33/44/46/12/80).
+- Next terms (ideas): the Tao Te Ching itself (manuscripts: Guodian, Mawangdui), useful / useless (11, 22), sincere words (xin yan, 81), muddy water / waiting for clarity (15), the empty bowl (4).
 
 ---
 
@@ -317,3 +319,19 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/restraint/ + /he/glossary/restraint/
 **Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-07 10:00 Asia/Jerusalem (post 457203143); EN on "The Dao" 17:00 (post 457203156).
 **Idea for tomorrow:** translate stop-trying-to-be-so-effortful (wu wei) to Hebrew (HE 24 vs EN 26). New topic idea: gratitude / contentment in hard times, or the Tao Te Ching on success and ambition (ch 9, 24, 44, 22). Terms: useful / useless (11, 22), sincere words (xin yan, 81), muddy water (15).
+
+## 2026-12-08
+**Audit:** home, /journal/, /glossary/, /he/, /tao/58/, /he/tao/13/, sitemap-index, robots, llms.txt, yesterday's EN article, /he/glossary/restraint/ all 200; /tao/58/ has canonical, hreflang en/he/x-default, Article + FAQPage + Breadcrumb + Book, single h1. Gaps: the site had no RSS feed (no feed for readers, aggregators or AI/news crawlers to pick up new essays); /he/journal/stop-trying-to-be-so-effortful/ and /he/journal/tao-te-ching-for-beginners/ were 404. Search: "what does the Tao Te Ching say about happiness" is a common question; "Be content with what you have; rejoice in the way things are…" is widely shared as Lao Tzu (it is a loose modern paraphrase of ch 44).
+**Changed:**
+- New RSS 2.0 feeds: /journal/rss.xml (EN) and /he/journal/rss.xml (HE), built from the collections by src/data/rss.ts (no new dependency). Base layout adds <link rel="alternate" type="application/rss+xml"> on EN and HE pages; llms.txt lists both feeds.
+- New Hebrew translation of stop-trying-to-be-so-effortful (/he/journal/stop-trying-to-be-so-effortful/, cta effortless-he, FAQ, quotes ch 2/37/48 from the site's HE text) → hreflang pair. HE glossary wu-wei + zhuangzi list it. HE journal now 26 vs EN 27 (only tao-te-ching-for-beginners missing).
+- Glossary: new terms fortune-and-misfortune (huo fu, ch 58) and contentment (zhi zu) (EN + HE). knowing-when-to-stop, restraint, pu → contentment; yin-and-yang, returning → fortune-and-misfortune; knowing-when-to-stop, yin-and-yang, pu (EN + HE) list today's article; updated: 2026-12-08.
+**Published:**
+- https://silentpower.me/journal/tao-te-ching-on-happiness/
+- https://silentpower.me/he/journal/tao-te-ching-on-happiness/
+- https://silentpower.me/he/journal/stop-trying-to-be-so-effortful/
+- https://silentpower.me/glossary/fortune-and-misfortune/ + /he/glossary/fortune-and-misfortune/
+- https://silentpower.me/glossary/contentment/ + /he/glossary/contentment/
+- https://silentpower.me/journal/rss.xml + https://silentpower.me/he/journal/rss.xml
+**Idea for tomorrow:** translate tao-te-ching-for-beginners to Hebrew (last missing HE pair). New topic idea: success and ambition (ch 9, 24, 44, 22) or the Tao Te Ching on death / mortality (ch 50, 33, 16, 74). Terms: useful / useless (11, 22), sincere words (xin yan, 81), muddy water (15). Consider per-article og:image (all pages share /og.png).
+

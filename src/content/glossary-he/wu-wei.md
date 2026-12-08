@@ -7,7 +7,7 @@ short: "וו־ויי פירושו ״אי עשייה״ או ״פעולה בלי �
 order: 3
 chapters: [2, 37, 48, 63, 64]
 related: ["tao", "ziran", "te", "beginning-small", "self-mastery"]
-journal: ["tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "simple-living-tao", "patience-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "letting-go-of-control-tao"]
+journal: ["stop-trying-to-be-so-effortful", "tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "simple-living-tao", "patience-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "letting-go-of-control-tao"]
 faq:
   - q: "מה הפירוש המילולי של וו־ויי?"
     a: "וו פירושו ״בלי״ או ״אין״, וויי פירושו ״עשייה״ או ״פעולה״. אז המשמעות המילולית היא אי עשייה, אבל בטאו טה צ'ינג זה מתאר פעולה בלי מאמץ, לא חוסר מעש."

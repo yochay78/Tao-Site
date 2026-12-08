@@ -8,10 +8,10 @@ export const GET = async () => {
   const byDate = (x: any, y: any) => +y.data.date - +x.data.date;
   const jEn = (await getCollection('journal')).sort(byDate);
   const jHe = (await getCollection('journalHe')).sort(byDate);
-  let out = base.trimEnd() + '\n\n## Journal essays\n';
+  let out = base.trimEnd() + '\n\n## Journal essays\n- [RSS feed](https://silentpower.me/journal/rss.xml): every new essay\n';
   for (const j of jEn) out += `- [${j.data.title}](https://silentpower.me/journal/${j.id}/): ${j.data.description}\n`;
   if (jHe.length) {
-    out += '\n## יומן (עברית)\n';
+    out += '\n## יומן (עברית)\n- [RSS](https://silentpower.me/he/journal/rss.xml)\n';
     for (const j of jHe) out += `- [${j.data.title}](https://silentpower.me/he/journal/${j.id}/): ${j.data.description}\n`;
   }
   const gEn = (await getCollection('glossary')).sort((a, b) => a.data.order - b.data.order);

@@ -6,7 +6,7 @@ description: "What does returning mean in the Tao Te Ching? \"Returning is the m
 short: "Returning is how the Tao moves: everything grows, reaches its fullness and goes back to its root. Chapter 40 opens with \"Returning is the movement of the Tao,\" and chapter 16 says \"Returning to the root is stillness.\""
 order: 14
 chapters: [16, 25, 28, 40, 52, 14, 34]
-related: ["emptiness", "tao", "pu", "ziran", "the-valley", "constancy"]
+related: ["emptiness", "tao", "pu", "ziran", "the-valley", "constancy", "fortune-and-misfortune"]
 journal: ["starting-over-tao", "how-to-stop-overthinking", "silence-and-stillness-tao", "tao-te-ching-on-fear", "tao-te-ching-on-grief", "tao-te-ching-on-burnout", "tao-te-ching-on-loneliness", "tao-te-ching-on-change"]
 faq:
   - q: "What does \"returning is the movement of the Tao\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "They are two Chinese words for this idea. Fu (復) means to return or come back, and is used in chapter 16 for watching things return. Fan (反) can mean both \"return\" and \"reverse,\" and is the word in chapter 40. Many scholars read that line as saying the Tao moves both by going back and by turning things into their opposite."
   - q: "How can returning help me in daily life?"
     a: "When you feel lost, overwhelmed or forced to start over, returning means you don't have to push forward harder. First go back: to stillness, to the breath, to what you truly care about. Chapter 52 says: \"Know the children, and return to the mother.\""
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 **The movement of the Tao**
 
