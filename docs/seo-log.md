@@ -333,5 +333,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/glossary/fortune-and-misfortune/ + /he/glossary/fortune-and-misfortune/
 - https://silentpower.me/glossary/contentment/ + /he/glossary/contentment/
 - https://silentpower.me/journal/rss.xml + https://silentpower.me/he/journal/rss.xml
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-08 10:00 Asia/Jerusalem (post 458838399); EN on "The Dao" 17:00 (post 458838413).
 **Idea for tomorrow:** translate tao-te-ching-for-beginners to Hebrew (last missing HE pair). New topic idea: success and ambition (ch 9, 24, 44, 22) or the Tao Te Ching on death / mortality (ch 50, 33, 16, 74). Terms: useful / useless (11, 22), sincere words (xin yan, 81), muddy water (15). Consider per-article og:image (all pages share /og.png).
 
