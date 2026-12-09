@@ -349,3 +349,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-for-beginners/
 - https://silentpower.me/glossary/standing-on-tiptoe/ + /he/glossary/standing-on-tiptoe/
 - https://silentpower.me/glossary/bend-and-be-whole/ + /he/glossary/bend-and-be-whole/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-09 10:00 Asia/Jerusalem (post 460321447); EN on "The Dao" 17:00 (post 460321461).
+**Idea for tomorrow:** all EN journal articles now have HE pairs — keep publishing both. New topic idea: the Tao Te Ching on death / mortality (ch 50, 33 "die but do not perish", 16, 76, 74), or on parenting / raising children (ch 10, 17, 51 "produce but do not possess"). Terms: useful / useless (11), sincere words (xin yan, 81), muddy water (15). Consider per-term share images for the glossary too (extend scripts/og-journal.mjs).
