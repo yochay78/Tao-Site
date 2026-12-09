@@ -7,7 +7,7 @@ short: "הטאו הוא המקור חסר השם והזרימה הטבעית ש�
 order: 1
 chapters: [1, 25, 32, 42, 51]
 related: ["te", "wu-wei", "ziran", "pu"]
-journal: ["those-who-know-do-not-speak"]
+journal: ["tao-te-ching-for-beginners", "those-who-know-do-not-speak"]
 faq:
   - q: "מה פירוש המילה טאו?"
     a: "הסימן הסיני 道 (טאו, נכתב גם דאו) פירושו שביל או דרך, וגם לומר. בטאו טה צ'ינג הוא מצביע על המקור של כל הדברים ועל האופן שבו הם נעים כשאיש לא כופה עליהם."

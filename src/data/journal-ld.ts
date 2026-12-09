@@ -1,6 +1,6 @@
 // Structured data for journal articles (EN + HE): Article + BreadcrumbList (+ FAQPage when the article has a faq).
 const SITE = 'https://silentpower.me';
-export function articleLd(o: { title: string; description: string; date: Date; url: string; lang: 'en' | 'he'; section?: string; faq?: { q: string; a: string }[]; terms?: { id: string; term: string }[]; chapters?: number[]; alt?: string }) {
+export function articleLd(o: { title: string; description: string; date: Date; url: string; lang: 'en' | 'he'; section?: string; faq?: { q: string; a: string }[]; terms?: { id: string; term: string }[]; chapters?: number[]; alt?: string; image?: string }) {
   const he = o.lang === 'he';
   const home = he ? `${SITE}/he/` : `${SITE}/`;
   const index = he ? `${SITE}/he/journal/` : `${SITE}/journal/`;
@@ -10,7 +10,7 @@ export function articleLd(o: { title: string; description: string; date: Date; u
       headline: o.title, description: o.description,
       datePublished: o.date.toISOString(), dateModified: o.date.toISOString(),
       inLanguage: o.lang, url: o.url, mainEntityOfPage: { '@type': 'WebPage', '@id': o.url },
-      image: `${SITE}/og.png`,
+      image: `${SITE}${o.image ?? '/og.png'}`,
       ...(o.section ? { articleSection: o.section } : {}),
       about: [{ '@type': 'Book', name: 'Tao Te Ching', author: { '@type': 'Person', name: 'Laozi' } }],
       isPartOf: { '@id': he ? `${SITE}/he/#website` : `${SITE}/#website` },

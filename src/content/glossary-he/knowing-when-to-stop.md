@@ -7,7 +7,7 @@ short: "לדעת מתי לעצור (知止, גְ'ה גְ'ה) היא התורה �
 order: 24
 chapters: [9, 32, 44, 46]
 related: ["wu-wei", "three-treasures", "pu", "heaven", "softness", "small-country", "stepping-back", "restraint", "contentment"]
-journal: ["knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline", "tao-te-ching-on-happiness"]
+journal: ["knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline", "tao-te-ching-on-happiness", "tao-te-ching-on-success"]
 faq:
   - q: "מה פירוש ״דע מתי לעצור״ בטאו טה צ'ינג?"
     a: "הכוונה היא לחוש את הגבול הטבעי של דבר ולא לדחוף מעבר לו. פרק 44 אומר: ״דע מתי לעצור ולא תהיה בסכנה. כך תוכל להחזיק מעמד זמן רב.״ ופרק 32 אומר אותו דבר: ״בידיעת מתי לעצור, תימנע מסכנה.״"
@@ -17,7 +17,7 @@ faq:
     a: "כך מסתיים פרק 9: ״כשהמלאכה נגמרה, נסוגים. זו דרך השמים.״ העונות לא נאחזות ברגע שלהן. כשמשהו הושלם, הטאו טה צ'ינג מייעץ לשחרר אותו, במקום להיאחז בו או בקרדיט עליו."
   - q: "האם לדעת מתי לעצור זה כמו לדעת מה מספיק?"
     a: "אלה תאומים קרובים. פרק 44 שם אותם זה לצד זה: לדעת מה מספיק שומר מבושה, ולדעת מתי לעצור שומר מסכנה. פרק 46 מוסיף: ״לדעת שדי הוא די זה תמיד די.״"
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 **תורה על גבולות**
 
