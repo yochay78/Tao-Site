@@ -6,7 +6,7 @@ description: "מה פירוש מִינְג, ״בהירות״ או ״אור״, ב
 short: "בהירות (明, מִינְג) בטאו טה צ'ינג היא אור פנימי שקט: לראות דברים כפי שהם, במיוחד את הקטן והנסתר. פרק 52 אומר ״לראות את הקטן נקרא צלילות,״ ופרק 33 ״מי שמכיר אחרים חכם. מי שמכיר את עצמו מואר.״"
 order: 40
 chapters: [16, 33, 52, 55, 27, 36]
-related: ["constancy", "emptiness", "beginning-small", "not-knowing", "the-mystery", "softness", "self-mastery"]
+related: ["constancy", "emptiness", "beginning-small", "not-knowing", "the-mystery", "softness", "self-mastery", "muddy-water"]
 journal: ["knowing-yourself-tao", "tao-te-ching-on-change", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline"]
 faq:
   - q: "מה פירוש ״מִינְג״ בטאו טה צ'ינג?"
@@ -17,7 +17,7 @@ faq:
     a: "פרק 36 מתאר איך דברים מתהפכים: ״מה שמיועד להיחלש חייב קודם להתחזק… זה נקרא האור העדין.״ זו התובנה שרואה תפנית מתקרבת כשהיא עוד קטנה, לפני שהיא גלויה."
   - q: "איך מגיעים לבהירות לפי הטאו טה צ'ינג?"
     a: "דרך דממה ולא דרך מאמץ. פרק 16 נפתח ב״הגע אל הריקות העליונה. אחוז בדממה,״ ורק אחר כך מגיע לבהירות. פרק 52 מוסיף: ״השתמש באור, ושוב אל הבהירות שבפנים.״ ראש שקט רואה יותר."
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 **אור מסוג שקט**
 

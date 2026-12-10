@@ -34,7 +34,7 @@ export function glossarySetLd(lang: 'en' | 'he', items: { id: string; term: stri
   ];
 }
 
-export function glossaryTermLd(o: { lang: 'en' | 'he'; id: string; term: string; aka?: string; title: string; description: string; short: string; updated: Date; faq?: { q: string; a: string }[] }) {
+export function glossaryTermLd(o: { lang: 'en' | 'he'; id: string; term: string; aka?: string; title: string; description: string; short: string; updated: Date; faq?: { q: string; a: string }[]; image?: string }) {
   const he = o.lang === 'he';
   const base = glossaryBase(o.lang);
   const url = `${base}${o.id}/`;
@@ -48,6 +48,7 @@ export function glossaryTermLd(o: { lang: 'en' | 'he'; id: string; term: string;
     {
       '@context': 'https://schema.org', '@type': 'WebPage', name: o.title, description: o.description, url, inLanguage: o.lang,
       dateModified: o.updated.toISOString(), mainEntity: { '@id': `${url}#term` },
+      ...(o.image ? { primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE}${o.image}`, width: 1200, height: 630 } } : {}),
       publisher: { '@id': `${SITE}/#org` }, author: { '@id': `${SITE}/#person` },
     },
     {

@@ -7,7 +7,7 @@ short: "Trust (信, xin) in the Tao Te Ching means being reliable and true, and 
 order: 32
 chapters: [17, 23, 49, 63, 81, 21, 8]
 related: ["te", "the-nameless", "compassion", "wu-wei", "dark-virtue", "no-fixed-mind"]
-journal: ["tao-te-ching-on-leadership", "tao-te-ching-on-love", "those-who-know-do-not-speak"]
+journal: ["tao-te-ching-on-leadership", "tao-te-ching-on-love", "those-who-know-do-not-speak", "tao-te-ching-on-parenting"]
 faq:
   - q: "What does xin (trust) mean in the Tao Te Ching?"
     a: "Xin (信) means trust, sincerity and good faith: words and deeds that match. The Tao Te Ching uses it both for being trustworthy and for trusting others. Even the Tao has it: chapter 21 says its essence \"is real, and in it is trust.\""
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 49: \"To the trusting I am trusting. To the not trusting I am also trusting. That is the trust of virtue.\" The sage's trust comes from his own character, not from a test the other person must pass. This is not naivety; it is choosing not to let others decide who you are."
   - q: "How does the Tao Te Ching connect trust and words?"
     a: "Chapter 63 warns: \"Easy promises bring little trust.\" Chapter 81 opens: \"True words are not beautiful. Beautiful words are not true.\" And chapter 8 says simply: \"Speak true.\" Trust grows from few, honest words that are kept."
-updated: 2026-12-05
+updated: 2026-12-10
 ---
 **A small word with a big job**
 

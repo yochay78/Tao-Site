@@ -6,7 +6,7 @@ description: "What is wu wei? A plain definition of the Taoist idea of effortles
 short: "Wu wei means \"non-doing\" or \"effortless action\": acting without forcing, doing what the moment asks and then stopping. Chapter 37 says the Tao does nothing, and yet nothing is left undone."
 order: 3
 chapters: [2, 37, 48, 63, 64]
-related: ["tao", "ziran", "te", "beginning-small", "self-mastery"]
+related: ["tao", "ziran", "te", "beginning-small", "self-mastery", "teaching-without-words"]
 journal: ["stop-trying-to-be-so-effortful", "letting-go-of-control-tao", "tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "simple-living-tao", "patience-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline"]
 faq:
   - q: "What does wu wei literally mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 63 gives one: do the great while it is small, and plan the difficult while it is easy. Dealing with a problem early, gently, before it needs force, is wu wei."
   - q: "How do I practice wu wei?"
     a: "When you notice yourself pushing, ask what would happen if you pushed half as hard. Notice which effort is actually moving things, and let go of the rest."
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 **Not doing, or not forcing?**
 

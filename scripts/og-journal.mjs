@@ -1,7 +1,8 @@
-// Generates per-article social share images (1200x630 PNG) for the EN and HE journal:
-//   public/og/journal/<slug>.png  and  public/og/he/journal/<slug>.png
-// The journal pages use these as og:image / twitter:image / Article.image when the file exists
-// (otherwise they fall back to /og.png). Not part of `npm run build`: run it after adding articles.
+// Generates social share images (1200x630 PNG) for the EN and HE journal and the Taoism glossary:
+//   public/og/journal/<slug>.png, public/og/he/journal/<slug>.png,
+//   public/og/glossary/<slug>.png, public/og/he/glossary/<slug>.png
+// The journal / glossary pages use these as og:image / twitter:image (+ Article.image) when the file
+// exists (otherwise they fall back to /og.png). Not part of `npm run build`: run it after adding content.
 //
 // Usage: FONT_DIR=<dir with @fontsource packages> node scripts/og-journal.mjs [--force]
 //   FONT_DIR must contain @fontsource/{cormorant-garamond,inter,frank-ruhl-libre,heebo}
@@ -54,7 +55,14 @@ h1{font-size:${size}px;line-height:1.08;font-weight:700;max-width:${he ? 960 : 9
 const sets = [
   { dir: 'src/content/journal', out: 'public/og/journal', he: false },
   { dir: 'src/content/journal-he', out: 'public/og/he/journal', he: true },
+  { dir: 'src/content/glossary', out: 'public/og/glossary', he: false, glossary: true },
+  { dir: 'src/content/glossary-he', out: 'public/og/he/glossary', he: true, glossary: true },
 ];
+// Glossary cards: the term as the title, "Taoism Glossary · <Chinese>" as the label.
+const glossaryCard = (src, he) => {
+  const zh = field(src, 'aka').split('·')[0].trim();
+  return { title: field(src, 'term'), chapter: (he ? 'מילון הטאו' : 'Taoism Glossary') + (zh ? ` · ${zh}` : '') };
+};
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 let made = 0;
@@ -65,7 +73,8 @@ for (const s of sets) {
     const dest = join(ROOT, s.out, `${slug}.png`);
     if (existsSync(dest) && !force) continue;
     const src = readFileSync(join(ROOT, s.dir, f), 'utf8');
-    await page.setContent(html({ title: field(src, 'title'), chapter: field(src, 'chapter'), he: s.he }), { waitUntil: 'load' });
+    const card = s.glossary ? glossaryCard(src, s.he) : { title: field(src, 'title'), chapter: field(src, 'chapter') };
+    await page.setContent(html({ ...card, he: s.he }), { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: dest, type: 'png' });
     made++;
