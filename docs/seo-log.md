@@ -362,5 +362,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-parenting/
 - https://silentpower.me/glossary/teaching-without-words/ + /he/glossary/teaching-without-words/
 - https://silentpower.me/glossary/muddy-water/ + /he/glossary/muddy-water/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-10 10:00 Asia/Jerusalem (post 461876714); EN on "The Dao" 17:00 (post 461876840).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on work / doing your job well without stress (ch 8 "Work with skill", 63, 64, 2), or on criticism / what others think (ch 13 "favor and disgrace", 20). Terms: useful / useless (11), sincere words (xin yan, 81), favor and disgrace (ch 13). Consider per-chapter share images for /tao/N/ (162 pages still on /og.png).
 
