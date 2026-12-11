@@ -6,8 +6,8 @@ description: "מה פירוש הסתפקות (גְ'ה דְזוּ) בטאו טה 
 short: "הסתפקות (知足, גְ'ה דְזוּ, ״לדעת די״) היא התורה של הטאו טה צ'ינג שעושר אמיתי הוא להכיר בכך שמה שיש לך מספיק. פרק 33 אומר ״לדעת שיש לך די זה עושר,״ ופרק 46 אומר ״לדעת שדי הוא די זה תמיד די.״"
 order: 44
 chapters: [33, 44, 46, 12, 80]
-related: ["knowing-when-to-stop", "restraint", "fortune-and-misfortune", "pu", "small-country", "three-treasures"]
-journal: ["tao-te-ching-on-happiness", "knowing-when-enough-is-enough", "simple-living-tao"]
+related: ["knowing-when-to-stop", "restraint", "fortune-and-misfortune", "pu", "small-country", "three-treasures", "favor-and-disgrace"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-happiness", "knowing-when-enough-is-enough", "simple-living-tao"]
 faq:
   - q: "מה פירוש ״לדעת שיש לך די זה עושר״?"
     a: "זה מפרק 33. בדרך כלל מודדים עושר לפי מה שיש לך. לאו דזה מודד אותו לפי השאלה אם אתה מרגיש שיש לך די. מי שיש לו מעט ויודע שזה מספיק עשיר יותר ממי שיש לו הרבה ותמיד רוצה עוד."
@@ -17,7 +17,7 @@ faq:
     a: "הוא אומר: ״אין אסון גדול מלא לדעת מספיק. אין פגם גדול מלרצות עוד. לכן לדעת שדי הוא די זה תמיד די.״ הרצון האינסופי לעוד נחשב לשורש הצרות, של בני אדם ושל מדינות."
   - q: "האם הסתפקות פירושה לוותר על מטרות?"
     a: "לא. הסתפקות היא לא סירוב לפעול. היא לפעול בלי התחושה חסרת המנוחה שהחיים מתחילים רק אחרי הדבר הבא. אפשר לעבוד ולבנות ובאותו זמן להרגיש שהיום הזה כבר מספיק."
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 **לדעת די**
 

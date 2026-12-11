@@ -1,7 +1,8 @@
-// Generates social share images (1200x630 PNG) for the EN and HE journal and the Taoism glossary:
+// Generates social share images (1200x630 PNG) for the EN and HE journal, the Taoism glossary and the 81 chapters:
 //   public/og/journal/<slug>.png, public/og/he/journal/<slug>.png,
-//   public/og/glossary/<slug>.png, public/og/he/glossary/<slug>.png
-// The journal / glossary pages use these as og:image / twitter:image (+ Article.image) when the file
+//   public/og/glossary/<slug>.png, public/og/he/glossary/<slug>.png,
+//   public/og/tao/<n>.png, public/og/he/tao/<n>.png
+// The journal / glossary / chapter pages use these as og:image / twitter:image (+ Article.image) when the file
 // exists (otherwise they fall back to /og.png). Not part of `npm run build`: run it after adding content.
 //
 // Usage: FONT_DIR=<dir with @fontsource packages> node scripts/og-journal.mjs [--force]
@@ -63,6 +64,18 @@ const glossaryCard = (src, he) => {
   const zh = field(src, 'aka').split('·')[0].trim();
   return { title: field(src, 'term'), chapter: (he ? 'מילון הטאו' : 'Taoism Glossary') + (zh ? ` · ${zh}` : '') };
 };
+// Chapter cards: the chapter's note title, "Tao Te Ching · Chapter N" as the label.
+// Titles are read from the notes files with a regex (they are TS modules loaded by Vite at build time).
+const noteTitles = (files) => {
+  const re = /^(\d+): \{\s*\n\s*title: (['"`])((?:\\.|(?!\2).)*)\2,/gm, m = {};
+  for (const f of files) for (const x of readFileSync(join(ROOT, f), 'utf8').matchAll(re)) m[x[1]] = x[3].replace(/\\(.)/g, '$1');
+  return m;
+};
+const notesIn = d => readdirSync(join(ROOT, d)).filter(f => f.endsWith('.ts')).map(f => `${d}/${f}`);
+const chapterSets = [
+  { titles: noteTitles(['src/data/tao-notes.ts', ...notesIn('src/data/notes-en')]), out: 'public/og/tao', he: false },
+  { titles: noteTitles(notesIn('src/data/notes-he')), out: 'public/og/he/tao', he: true },
+];
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 let made = 0;
@@ -75,6 +88,18 @@ for (const s of sets) {
     const src = readFileSync(join(ROOT, s.dir, f), 'utf8');
     const card = s.glossary ? glossaryCard(src, s.he) : { title: field(src, 'title'), chapter: field(src, 'chapter') };
     await page.setContent(html({ ...card, he: s.he }), { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.screenshot({ path: dest, type: 'png' });
+    made++;
+  }
+}
+for (const s of chapterSets) {
+  mkdirSync(join(ROOT, s.out), { recursive: true });
+  for (const [n, title] of Object.entries(s.titles)) {
+    const dest = join(ROOT, s.out, `${n}.png`);
+    if (existsSync(dest) && !force) continue;
+    const chapter = s.he ? `טאו טה צ'ינג · פרק ${n} מתוך 81` : `Tao Te Ching · Chapter ${n} of 81`;
+    await page.setContent(html({ title, chapter, he: s.he }), { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: dest, type: 'png' });
     made++;

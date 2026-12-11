@@ -6,8 +6,8 @@ description: "מה פירוש ״אי התחרות״ בטאו טה צ'ינג? ל�
 short: "אי התחרות (不爭, בּוּ ג'נג) פירושו לא להתחרות ולא להילחם על מקום. הספר מסתיים ברעיון הזה (פרק 81: החכם פועל ואינו מתחרה), ופרק 22 אומר: ״מפני שאינו מתחרה, אין מי שיתחרה בו.״"
 order: 18
 chapters: [3, 8, 22, 66, 68, 73, 81]
-related: ["softness", "water", "wu-wei", "the-nameless", "te", "staying-low", "bend-and-be-whole"]
-journal: ["tao-te-ching-on-anger", "tao-te-ching-on-leadership", "why-the-weakest-wins", "tao-te-ching-on-humility", "tao-te-ching-on-comparison", "tao-te-ching-on-success"]
+related: ["softness", "water", "wu-wei", "the-nameless", "te", "staying-low", "bend-and-be-whole", "sincere-words"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-anger", "tao-te-ching-on-leadership", "why-the-weakest-wins", "tao-te-ching-on-humility", "tao-te-ching-on-comparison", "tao-te-ching-on-success"]
 faq:
   - q: "מה פירוש ״אי התחרות״ בטאואיזם?"
     a: "הכוונה היא לא להתחרות, לא להילחם כדי לנצח או להיות ראשון. זו לא פסיביות. החכם עדיין פועל, אבל בלי צורך לגבור על מישהו. השורה האחרונה של הספר, בפרק 81, אומרת שהחכם פועל ואינו מתחרה."
@@ -17,7 +17,7 @@ faq:
     a: "זה מפרק 68, שקורא לזה ״מעלת האי התחרות״. לוחם שכועס קל להתגרות בו וקל להזיז אותו. כוח אמיתי נשאר רגוע, כך שהריב לא משתלט עליך."
   - q: "האם אי התחרות פירושו לוותר?"
     a: "לא. פרק 73 אומר ש״דרך השמים אינה נאבקת, ובכל זאת מנצחת.״ אי התחרות פירושו להפסיק לבזבז כוח על יריבות ועל ויכוחים, ולפעול ממקום יציב."
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 **המילה האחרונה של הספר**
 

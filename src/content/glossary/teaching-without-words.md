@@ -6,7 +6,7 @@ description: "What does \"teaching without words\" (bu yan zhi jiao) mean in the
 short: "Teaching without words (不言之教, bu yan zhi jiao) is the Tao Te Ching's name for teaching by example rather than by instruction. Chapter 2 says the sage \"acts without striving and teaches without words,\" and chapter 43 adds that \"teaching without words and benefit without action are rarely matched in the world.\""
 order: 47
 chapters: [2, 43, 56, 17, 5]
-related: ["wu-wei", "the-nameless", "not-knowing", "trust", "dark-virtue", "muddy-water"]
+related: ["wu-wei", "the-nameless", "not-knowing", "trust", "dark-virtue", "muddy-water", "sincere-words"]
 journal: ["tao-te-ching-on-parenting", "those-who-know-do-not-speak", "silence-and-stillness-tao"]
 faq:
   - q: "What does \"teaching without words\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "No. The Tao Te Ching itself is made of words. The point is the order: example first, words second. Words that match how you live are heard; words that contradict it are not."
   - q: "How does teaching without words apply to parenting?"
     a: "Children copy what they see far more than what they are told. A parent who stays calm teaches calm; a parent who shouts \"calm down\" teaches shouting. It is the most natural way to teach, which is why chapter 43 says it is \"rarely matched.\""
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 **Acting without striving, teaching without words**
 

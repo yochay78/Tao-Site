@@ -6,8 +6,8 @@ description: "What does self-mastery mean in the Tao Te Ching? A plain reading o
 short: "Self-mastery (自勝, zi sheng) in the Tao Te Ching is governing your own reactions and wants rather than other people. Chapter 33 says \"Mastering others takes strength. Mastering yourself takes true power.\" It grows from self-knowledge, not from force."
 order: 41
 chapters: [33, 24, 52, 64]
-related: ["restraint", "clarity", "softness", "wu-wei", "beginning-small", "knowing-when-to-stop"]
-journal: ["tao-te-ching-on-self-discipline", "knowing-yourself-tao"]
+related: ["restraint", "clarity", "softness", "wu-wei", "beginning-small", "knowing-when-to-stop", "favor-and-disgrace"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-self-discipline", "knowing-yourself-tao"]
 faq:
   - q: "What does \"Mastering yourself takes true power\" mean?"
     a: "It is from chapter 33: \"Mastering others takes strength. Mastering yourself takes true power.\" Controlling other people needs only force. Governing your own anger, habits and wants is harder, so it is the deeper kind of power."
@@ -17,7 +17,7 @@ faq:
     a: "Wu wei means not forcing. Chapter 24 warns: \"He who stands on tiptoe cannot stand firm.\" Self-mastery in the Tao is the kind that does not need to stand on tiptoe: steady, natural and lasting."
   - q: "Where does self-mastery begin, according to Lao Tzu?"
     a: "With self-knowledge. In chapter 33 the line \"Knowing yourself is light\" comes just before \"Mastering yourself takes true power.\" You cannot guide a habit you have never really looked at."
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 **The harder victory**
 

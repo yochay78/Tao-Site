@@ -6,8 +6,8 @@ description: "What does contentment (zhi zu) mean in the Tao Te Ching? A plain r
 short: "Contentment (知足, zhi zu, \"knowing enough\") is the Tao Te Ching's teaching that real wealth is recognizing that what you have is enough. Chapter 33 says \"Knowing you have enough is wealth,\" and chapter 46 says \"to know that enough is enough is always enough.\""
 order: 44
 chapters: [33, 44, 46, 12, 80]
-related: ["knowing-when-to-stop", "restraint", "fortune-and-misfortune", "pu", "small-country", "three-treasures"]
-journal: ["tao-te-ching-on-happiness", "knowing-when-enough-is-enough", "simple-living-tao"]
+related: ["knowing-when-to-stop", "restraint", "fortune-and-misfortune", "pu", "small-country", "three-treasures", "favor-and-disgrace"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-happiness", "knowing-when-enough-is-enough", "simple-living-tao"]
 faq:
   - q: "What does \"Knowing you have enough is wealth\" mean?"
     a: "It is from chapter 33. Wealth is usually measured by what you own. Lao Tzu measures it by whether you feel you have enough. Someone with little who knows it is enough is richer than someone with much who always wants more."
@@ -17,7 +17,7 @@ faq:
     a: "It says: \"No disaster is greater than not knowing enough. No fault is greater than wanting more. So to know that enough is enough is always enough.\" The endless wish for more is treated as the root of trouble, for people and for countries."
   - q: "Is contentment the same as giving up on goals?"
     a: "No. Contentment is not refusing to act. It is acting without the restless feeling that life only starts once you get the next thing. You can work and build while already feeling that today is enough."
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 **Knowing enough**
 

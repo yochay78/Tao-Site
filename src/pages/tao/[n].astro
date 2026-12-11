@@ -1,4 +1,5 @@
 ---
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import VideoCard from '../../components/VideoCard.astro';
 import SocialVideo from '../../components/SocialVideo.astro';
@@ -30,8 +31,10 @@ const mentions = [
   ...terms.map(t => ({ '@type':'DefinedTerm', '@id':`https://silentpower.me/glossary/${t.id}/#term`, name: t.data.term, url:`https://silentpower.me/glossary/${t.id}/` })),
   ...related.map(e => ({ '@type':'Article', name: e.data.title, url:`https://silentpower.me/journal/${e.id}/` })),
 ];
+// Per-chapter share image (scripts/og-journal.mjs); falls back to /og.png in Base.
+const ogImage = existsSync(`public/og/tao/${n}.png`) ? `/og/tao/${n}.png` : undefined;
 const ld = note ? [
-  { '@context':'https://schema.org','@type':'Article', headline: h1, description: note.description, inLanguage:'en', url, mainEntityOfPage: url, datePublished:'2026-11-04', dateModified:'2026-11-11', author:{ '@id':'https://silentpower.me/#person' }, publisher:{ '@id':'https://silentpower.me/#org' }, about:{ '@type':'CreativeWork', name:`Tao Te Ching, chapter ${n}`, isPartOf:{ '@type':'Book', name:'Tao Te Ching', author:{ '@type':'Person', name:'Lao Tzu' }, sameAs:'https://en.wikipedia.org/wiki/Tao_Te_Ching' } }, speakable:{ '@type':'SpeakableSpecification', cssSelector:['h1','.lede'] }, isPartOf:{ '@id':'https://silentpower.me/#website' }, ...(mentions.length ? { mentions } : {}), ...(alt ? { workTranslation: { '@type':'Article', inLanguage:'he', url:`https://silentpower.me/he/tao/${n}/` } } : {}) },
+  { '@context':'https://schema.org','@type':'Article', headline: h1, description: note.description, inLanguage:'en', url, ...(ogImage ? { image: { '@type':'ImageObject', url:`https://silentpower.me${ogImage}`, width:1200, height:630 } } : {}), mainEntityOfPage: url, datePublished:'2026-11-04', dateModified:'2026-11-11', author:{ '@id':'https://silentpower.me/#person' }, publisher:{ '@id':'https://silentpower.me/#org' }, about:{ '@type':'CreativeWork', name:`Tao Te Ching, chapter ${n}`, isPartOf:{ '@type':'Book', name:'Tao Te Ching', author:{ '@type':'Person', name:'Lao Tzu' }, sameAs:'https://en.wikipedia.org/wiki/Tao_Te_Ching' } }, speakable:{ '@type':'SpeakableSpecification', cssSelector:['h1','.lede'] }, isPartOf:{ '@id':'https://silentpower.me/#website' }, ...(mentions.length ? { mentions } : {}), ...(alt ? { workTranslation: { '@type':'Article', inLanguage:'he', url:`https://silentpower.me/he/tao/${n}/` } } : {}) },
   { '@context':'https://schema.org','@type':'FAQPage', inLanguage:'en', mainEntity: note.faq.map(([q,a]) => ({ '@type':'Question', name:q, acceptedAnswer:{ '@type':'Answer', text:a } })) },
   { '@context':'https://schema.org','@type':'BreadcrumbList', itemListElement:[
     { '@type':'ListItem', position:1, name:'Silent Power', item:'https://silentpower.me/' },
@@ -42,7 +45,7 @@ const ld = note ? [
 const watchTitle = vid?.title ?? (note ? note.title : '');
 ---
 {note ? (
-<Base title={h1} description={note.description} type="article" jsonLd={ld} alt={alt}>
+<Base title={h1} description={note.description} type="article" ogImage={ogImage} jsonLd={ld} alt={alt}>
 <TaoSlides n={n} lang="en" />
 <article><section><div class="wrap narrow prose">
 <div class="label">Tao Te Ching · Chapter {n} of {TOTAL}</div>
