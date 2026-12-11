@@ -378,3 +378,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-what-others-think/
 - https://silentpower.me/glossary/favor-and-disgrace/ + /he/glossary/favor-and-disgrace/
 - https://silentpower.me/glossary/sincere-words/ + /he/glossary/sincere-words/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-11 10:00 Asia/Jerusalem (post 463428062); EN on "The Dao" 17:00 (post 463428209).
+**Idea for tomorrow:** new topic idea: the Tao Te Ching on work / doing your job well without stress (ch 8 "Work with skill", 63, 64, 2, 9), or on forgiveness (ch 79 "settle a great grievance", 49, 63 "repay injury with virtue"). Terms: useful / useless (11), the empty bowl (4), the soft overcomes the hard (78). Consider per-chapter og images for es/fr/it/hi/fil chapter pages, or a /tao/ index ItemList JSON-LD check.
