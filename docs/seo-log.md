@@ -391,3 +391,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-forgiveness/
 - https://silentpower.me/glossary/left-half-of-the-tally/ + /he/glossary/left-half-of-the-tally/
 - https://silentpower.me/glossary/repay-hatred-with-virtue/ + /he/glossary/repay-hatred-with-virtue/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-12 10:00 Asia/Jerusalem (post 464845117); EN on "The Dao" 17:00 (post 464845174).
+**Idea for tomorrow:** new topic idea: the Tao Te Ching on work / doing your job well without stress (ch 8 "Work with skill", 63, 64, 2, 9), or on war and violence / conflict (ch 30, 31, 68, 69 — chapters 30, 31, 69 have no glossary term or article yet). Terms: weapons are ill-omened (31/30), the great image (35), governing like frying a small fish (60). Consider trimming the longest meta descriptions (several journal/glossary descriptions run 250–330 chars; Google cuts at ~155).
