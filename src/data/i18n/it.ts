@@ -5,7 +5,7 @@ export const it: Lang = {
   footTag: 'La via di Lao Tzu · di', fShop: 'Libri', fFree: 'Gratis', fAbout: 'Chi sono', fPrivacy: 'Privacy', fTerms: 'Termini', fContact: 'Contatti',
   menuOpen: 'Apri il menu',
   home: {
-    title: 'Silent Power', desc: 'C’è un segreto nel libro più antico sulla forza. Libri taoisti e letture gratuite sul Tao Te Ching.',
+    title: 'Tao Te Ching: libri taoisti e letture gratuite', desc: 'C’è un segreto nel libro più antico sulla forza. Libri taoisti e letture gratuite sul Tao Te Ching.',
     label: 'Ha 2.500 anni. Eppure non è mai stato detto.', h1: 'C’è un <em>segreto</em><br>nel libro più antico<br>sulla forza.',
     sub: 'Non si tratta di spingere più forte.<br>Nascosto in piena vista.', btnBook: 'Scopri il libro', btnFree: 'Inizia gratis',
     freeLabel: 'Un primo assaggio', freeH2: 'Comincia con una guida gratuita', freeLede: 'Dieci minuti di lettura. Tre esperimenti da dieci secondi.', bookLabel: 'Il libro',

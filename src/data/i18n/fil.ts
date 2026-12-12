@@ -5,7 +5,7 @@ export const fil: Lang = {
   footTag: 'Ang Daan ni Lao Tzu · ni', fShop: 'Mga Aklat', fFree: 'Libre', fAbout: 'Tungkol', fPrivacy: 'Privacy', fTerms: 'Mga Tuntunin', fContact: 'Makipag-ugnayan',
   menuOpen: 'Buksan ang menu',
   home: {
-    title: 'Silent Power', desc: 'May sikreto sa pinakamatandang aklat tungkol sa lakas. Mga aklat tungkol sa Taoismo at libreng babasahin tungkol sa Tao Te Ching.',
+    title: 'Tao Te Ching: mga aklat at libreng babasahin', desc: 'May sikreto sa pinakamatandang aklat tungkol sa lakas. Mga aklat tungkol sa Taoismo at libreng babasahin tungkol sa Tao Te Ching.',
     label: '2,500 taong gulang na. Pero hindi pa rin nasasabi.', h1: 'May <em>sikreto</em><br>sa pinakamatandang aklat<br>tungkol sa lakas.',
     sub: 'Hindi tungkol sa mas malakas na pagtulak.<br>Nakatago sa harap ng lahat.', btnBook: 'Tingnan ang aklat', btnFree: 'Magsimula nang Libre',
     freeLabel: 'Unang tikim', freeH2: 'Magsimula sa libreng gabay', freeLede: 'Sampung minutong pagbabasa. Tatlong eksperimentong tig-sampung segundo.', bookLabel: 'Ang aklat',

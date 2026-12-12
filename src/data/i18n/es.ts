@@ -5,7 +5,7 @@ export const es: Lang = {
   footTag: 'El camino de Lao Tse · por', fShop: 'Libros', fFree: 'Gratis', fAbout: 'Acerca de', fPrivacy: 'Privacidad', fTerms: 'Términos', fContact: 'Contacto',
   menuOpen: 'Abrir menú',
   home: {
-    title: 'Silent Power', desc: 'Hay un secreto en el libro más antiguo sobre la fuerza. Libros taoístas y lectura gratuita sobre el Tao Te Ching.',
+    title: 'Tao Te Ching: libros taoístas y lectura gratuita', desc: 'Hay un secreto en el libro más antiguo sobre la fuerza. Libros taoístas y lectura gratuita sobre el Tao Te Ching.',
     label: 'Tiene 2.500 años. Y aún no se ha dicho.', h1: 'Hay un <em>secreto</em><br>en el libro más antiguo<br>sobre la fuerza.',
     sub: 'No se trata de empujar más fuerte.<br>Oculto a plena vista.', btnBook: 'Ver el libro', btnFree: 'Empezar gratis',
     freeLabel: 'Una primera probada', freeH2: 'Empieza con una guía gratuita', freeLede: 'Diez minutos de lectura. Tres experimentos de diez segundos.', bookLabel: 'El libro',

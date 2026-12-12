@@ -6,8 +6,8 @@ description: "What does \"the sage has no mind of his own\" mean in Tao Te Ching
 short: "No fixed mind (無常心 wu chang xin) is the Tao Te Ching's picture of a sage who holds no rigid views of his own and so can meet everyone openly. Chapter 49: \"The Nameless has no mind of his own. He takes the people's mind as his.\""
 order: 38
 chapters: [49, 16, 27, 63]
-related: ["the-nameless", "trust", "compassion", "emptiness", "not-knowing", "deep-sameness"]
-journal: ["tao-te-ching-on-decision-making", "tao-te-ching-on-leadership", "tao-te-ching-on-anger"]
+related: ["the-nameless", "trust", "compassion", "emptiness", "not-knowing", "deep-sameness", "repay-hatred-with-virtue"]
+journal: ["tao-te-ching-on-decision-making", "tao-te-ching-on-leadership", "tao-te-ching-on-anger", "tao-te-ching-on-forgiveness"]
 faq:
   - q: "What does \"the sage has no mind of his own\" mean?"
     a: "It is the first line of chapter 49: \"The Nameless has no mind of his own. He takes the people's mind as his.\" It does not mean the sage has no thoughts. It means he does not cling to a fixed set of opinions and demands, so he can listen and respond to what people actually need."
@@ -17,7 +17,7 @@ faq:
     a: "No. It is closer to an open, uncluttered mind, like the emptiness the Tao Te Ching praises everywhere. Chapter 16 says: \"Knowing constancy, you are open. Open, you are just.\" Openness here is a strength, not a lack of character."
   - q: "What is the Chinese phrase for \"no fixed mind\"?"
     a: "The received text reads 無常心 (wu chang xin), literally \"no constant mind.\" Some older manuscripts word the line a little differently, and scholars debate the exact nuance, but all readings point to a sage who is not locked into his own point of view."
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 **The line**
 

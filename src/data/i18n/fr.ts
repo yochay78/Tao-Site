@@ -5,7 +5,7 @@ export const fr: Lang = {
   footTag: 'La voie de Lao Tseu · par', fShop: 'Livres', fFree: 'Gratuit', fAbout: 'À propos', fPrivacy: 'Confidentialité', fTerms: 'Conditions', fContact: 'Contact',
   menuOpen: 'Ouvrir le menu',
   home: {
-    title: 'Silent Power', desc: 'Il y a un secret dans le plus ancien livre sur la force. Livres taoïstes et lectures gratuites autour du Tao Te King.',
+    title: 'Tao Te King : livres taoïstes et lecture gratuite', desc: 'Il y a un secret dans le plus ancien livre sur la force. Livres taoïstes et lectures gratuites autour du Tao Te King.',
     label: 'Vieux de 2 500 ans. Et pourtant jamais dit.', h1: 'Il y a un <em>secret</em><br>dans le plus ancien livre<br>sur la force.',
     sub: 'Il ne s’agit pas de pousser plus fort.<br>Caché à la vue de tous.', btnBook: 'Voir le livre', btnFree: 'Commencer gratuitement',
     freeLabel: 'Une première approche', freeH2: 'Commencez par un guide gratuit', freeLede: 'Dix minutes de lecture. Trois expériences de dix secondes.', bookLabel: 'Le livre',
