@@ -406,4 +406,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-work/
 - https://silentpower.me/glossary/cooking-a-small-fish/ + /he/glossary/cooking-a-small-fish/
 - https://silentpower.me/glossary/heavy-root/ + /he/glossary/heavy-root/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-13 10:00 Asia/Jerusalem (post 465890581); EN on "The Dao" 17:00 (post 465890592).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on war, violence and conflict (ch 30, 31, 68, 69 — 30/31/69 still have no term), or on death and "followers of life" (ch 50, 74, 75). Terms: weapons are ill-omened (31/30), the great image (35), cultivate it in yourself (54). Consider shortening the frontmatter descriptions by hand for the top-traffic pages (the trimmer is a safety net).
