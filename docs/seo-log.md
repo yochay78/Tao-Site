@@ -419,4 +419,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-war/
 - https://silentpower.me/glossary/weapons-are-ill-omened/ + /he/glossary/weapons-are-ill-omened/
 - https://silentpower.me/glossary/the-one-who-grieves-wins/ + /he/glossary/the-one-who-grieves-wins/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-14 10:00 Asia/Jerusalem (post 467099348); EN on "The Dao" 17:00 (post 467099510).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on death and "followers of life" (ch 50, 74, 75, 33 "die but do not perish") — check overlap with tao-te-ching-on-grief first; or on simplicity of speech / gossip (ch 23 "few words", 56). Terms: followers of life (50), the great image (35), cultivate it in yourself (54). Consider adding the related-articles links to glossary pages too (terms → other terms' articles).
