@@ -6,8 +6,8 @@ description: "What does restraint (se) mean in the Tao Te Ching? A plain reading
 short: "Restraint (嗇, se) in the Tao Te Ching means sparing your energy and catching yourself early instead of spending yourself on everything. Chapter 59 says \"nothing is better than restraint\" and \"Restraint begins with returning early.\""
 order: 42
 chapters: [59, 67, 44, 29]
-related: ["self-mastery", "three-treasures", "knowing-when-to-stop", "beginning-small", "the-mother", "pu", "contentment", "cooking-a-small-fish"]
-journal: ["tao-te-ching-on-self-discipline", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-work"]
+related: ["self-mastery", "three-treasures", "knowing-when-to-stop", "beginning-small", "the-mother", "pu", "contentment", "cooking-a-small-fish", "deep-roots"]
+journal: ["tao-te-ching-on-aging", "tao-te-ching-on-self-discipline", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-work"]
 faq:
   - q: "What does chapter 59 of the Tao Te Ching say about restraint?"
     a: "It opens: \"In ruling people and serving heaven, nothing is better than restraint. Restraint begins with returning early.\" It ends with an image of \"deep roots and firm stem, the way of long life and lasting sight.\""
@@ -17,7 +17,7 @@ faq:
     a: "It means catching yourself early, before a small want or reaction has grown. It is easier to turn back at the first step than at the fortieth. Chapter 59 calls this \"gathering virtue.\""
   - q: "Is restraint the same as thrift in the three treasures?"
     a: "They are close relatives. Chapter 67 lists thrift as the second treasure: \"Thrifty, so I can be generous.\" Both describe not wasting yourself, so that you have something to give. The Chinese words differ (jian in chapter 67, se in chapter 59)."
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 **A farmer's word**
 

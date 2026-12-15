@@ -6,8 +6,8 @@ description: "Why does the Tao Te Ching keep returning to the image of the newbo
 short: "The infant (赤子 chizi, 嬰兒 ying'er) is one of the Tao Te Ching's main images for a life close to the Tao. Chapter 55 says: \"One who holds deep virtue is like a newborn child.\" Its bones are weak and its sinews soft, \"yet its grip is firm\": whole, open, and not forcing anything."
 order: 31
 chapters: [55, 10, 20, 28, 49]
-related: ["softness", "pu", "returning", "the-mother", "te"]
-journal: ["tao-te-ching-on-comparison", "why-the-weakest-wins", "starting-over-tao"]
+related: ["softness", "pu", "returning", "the-mother", "te", "followers-of-life"]
+journal: ["tao-te-ching-on-aging", "tao-te-ching-on-comparison", "why-the-weakest-wins", "starting-over-tao"]
 faq:
   - q: "What does the infant mean in the Tao Te Ching?"
     a: "The newborn child is Lao Tzu's picture of someone whose life force is whole and unforced. Chapter 55: \"One who holds deep virtue is like a newborn child.\" It is soft, yet strong; it cries all day and \"does not grow hoarse,\" because \"its harmony is at its fullest.\""
@@ -17,7 +17,7 @@ faq:
     a: "No. The infant stands for wholeness, not immaturity. It does not hold opinions about itself, does not compare, and does not force its breath. Chapter 55 warns the opposite way: \"To force life is ill-omened. To drive the breath by will is to be violent.\""
   - q: "What does \"return to the infant\" mean in chapter 28?"
     a: "Chapter 28 says that if you \"know the male, keep to the female\" and become \"the valley of the world,\" the lasting virtue stays with you \"and you return to the infant.\" It is a return to the original, uncarved state, close to the image of the uncarved block (pu) in the same chapter."
-updated: 2026-12-02
+updated: 2026-12-15
 ---
 **The newborn as a teacher**
 

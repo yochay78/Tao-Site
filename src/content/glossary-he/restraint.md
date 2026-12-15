@@ -6,8 +6,8 @@ description: "מה פירוש ריסון (סֶה) בטאו טה צ'ינג? קר�
 short: "ריסון (嗇, סֶה) בטאו טה צ'ינג פירושו לחסוך באנרגיה שלך ולתפוס את עצמך מוקדם, במקום לבזבז את עצמך על הכול. פרק 59 אומר ״אין דבר טוב מריסון״ ו״ריסון מתחיל בשיבה מוקדמת.״"
 order: 42
 chapters: [59, 67, 44, 29]
-related: ["self-mastery", "three-treasures", "knowing-when-to-stop", "beginning-small", "the-mother", "pu", "contentment", "cooking-a-small-fish"]
-journal: ["tao-te-ching-on-self-discipline", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-work"]
+related: ["self-mastery", "three-treasures", "knowing-when-to-stop", "beginning-small", "the-mother", "pu", "contentment", "cooking-a-small-fish", "deep-roots"]
+journal: ["tao-te-ching-on-aging", "tao-te-ching-on-self-discipline", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-work"]
 faq:
   - q: "מה פרק 59 בטאו טה צ'ינג אומר על ריסון?"
     a: "הוא נפתח: ״בשליטה באנשים ובשירות השמים, אין דבר טוב מריסון. ריסון מתחיל בשיבה מוקדמת.״ והוא מסתיים בתמונה של ״שורשים עמוקים וגזע איתן, דרך החיים הארוכים והראייה המתמשכת.״"
@@ -17,7 +17,7 @@ faq:
     a: "לתפוס את עצמך מוקדם, לפני שרצון או תגובה קטנים גדלו. קל יותר לחזור בצעד הראשון מאשר בצעד הארבעים. פרק 59 קורא לזה ״איסוף מעלה.״"
   - q: "האם ריסון הוא אותו דבר כמו חסכנות בשלושת האוצרות?"
     a: "הם קרובי משפחה. פרק 67 מונה את החסכנות כאוצר השני: ״חסכן, ולכן אני יכול להיות נדיב.״ שניהם מתארים לא לבזבז את עצמך, כדי שיהיה לך מה לתת. המילים בסינית שונות (ג'יֵן בפרק 67, סֶה בפרק 59)."
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 **מילה של איכר**
 
