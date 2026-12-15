@@ -434,4 +434,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-aging/
 - https://silentpower.me/glossary/followers-of-life/ + /he/glossary/followers-of-life/
 - https://silentpower.me/glossary/deep-roots/ + /he/glossary/deep-roots/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-15 10:00 Asia/Jerusalem (post 468882811); EN on "The Dao" 17:00 (post 468882974).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on money and wealth / greed (ch 9 "fill a hall with gold and jade", 53 "the great road", 44, 33, 81) — check overlap with knowing-when-enough-is-enough; or on speech and gossip (ch 23, 5, 56). Terms: the great road (53), cultivate it in yourself (54), the great image (35). Consider a glossary index ItemList JSON-LD check, or per-language og images for es/fr chapter pages.
