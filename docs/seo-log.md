@@ -449,4 +449,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-money/
 - https://silentpower.me/glossary/the-great-road/ + /he/glossary/the-great-road/
 - https://silentpower.me/glossary/rare-treasures/ + /he/glossary/rare-treasures/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-16 10:00 Asia/Jerusalem (post 470591965); EN on "The Dao" 17:00 (post 470591980).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on speech, gossip and talking too much (ch 23 "to speak little is natural", 5 "many words, soon exhausted", 56, 81) — check overlap with those-who-know-do-not-speak; or on desire / wanting (ch 1, 3, 37, 46). Terms: the great image (35), cultivate it in yourself (54), the master executioner (74), useful/useless (11). Consider a visible "Updated" date on glossary pages (they already have `updated`).
