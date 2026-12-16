@@ -14,7 +14,7 @@ const full = title === site.name ? `${site.name} | Tao Te Ching` : title.length 
 const ogLocale = ({ he: 'he_IL', es: 'es_ES', fr: 'fr_FR', it: 'it_IT', hi: 'hi_IN', fil: 'tl_PH' } as Record<string,string>)[lang] ?? 'en_US';
 const path = Astro.url.pathname;
 const noindex = import.meta.env.PUBLIC_NOINDEX === 'true';
-const links = T ? [[T.navShop,`/${lang}/shop/`],[T.navAbout,`/${lang}/about/`]] : he ? [['ספרים','/he/shop/'],['טאו טה צ\'ינג','/he/tao/'],['יומן','/he/journal/'],['אודות','/he/about/']] : [['Books & Audio','/shop/'],['Watch','/watch/'],['Tao Te Ching','/tao/'],['Journal','/journal/'],['About','/about/']];
+const links = T ? [[T.navShop,`/${lang}/shop/`],[T.navAbout,`/${lang}/about/`]] : he ? [['ספרים','/he/shop/'],['טאו טה צ\'ינג','/he/tao/'],['יומן','/he/journal/'],['מילון','/he/glossary/'],['אודות','/he/about/']] : [['Books & Audio','/shop/'],['Watch','/watch/'],['Tao Te Ching','/tao/'],['Journal','/journal/'],['Glossary','/glossary/'],['About','/about/']];
 const homeHref = T ? `/${lang}/` : he ? '/he/' : '/';
 const ctaText = T ? T.cta : he ? 'להתחיל בחינם' : 'Start for Free';
 const ctaHref = T ? `/${lang}/free/` : he ? '/he/free/' : '/free/';

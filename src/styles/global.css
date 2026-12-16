@@ -96,7 +96,7 @@ nav{display:flex;align-items:center}
 .rtl .brand span{margin-right:0}
 .rtl .label{letter-spacing:.08em}
 @media(max-width:860px){.pgrid{grid-template-columns:1fr;gap:28px}.pimg.tall{max-width:300px;margin:0 auto}}
-@media(max-width:760px){
+@media(max-width:1100px){
   .menu-btn{display:flex}
   nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px 16px 18px}
   nav.open{display:flex}
@@ -117,12 +117,12 @@ html[dir=rtl] .nav-cta{margin-right:24px;margin-left:0}
 html[dir=rtl] .brand span{margin-right:0;margin-left:.6em}
 html[dir=rtl] .hero h1{font-size:clamp(2.4rem,7vw,5.4rem)}
 html[dir=rtl] .covers .c1{transform:rotate(4deg)}html[dir=rtl] .covers .c3{transform:rotate(-3deg)}
-@media(max-width:760px){html[dir=rtl] nav a{margin:0}html[dir=rtl] .nav-cta{margin:14px 0 0}}
+@media(max-width:1100px){html[dir=rtl] nav a{margin:0}html[dir=rtl] .nav-cta{margin:14px 0 0}}
 .langsw{border:1px solid var(--line,#3a342a);border-radius:6px;padding:4px 9px;font-size:.8rem;opacity:.85}
 html[dir=rtl] footer a{margin-right:0;margin-left:16px}
 footer.site .wrap>div{min-width:0;max-width:100%}
 .langsw{margin-inline-start:14px}
-@media(max-width:760px){.langsw{align-self:flex-start;margin:12px 0 0}}
+@media(max-width:1100px){.langsw{align-self:flex-start;margin:12px 0 0}}
 
 .langrow{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:18px;margin-top:6px;border-top:1px solid var(--line,#3a342a);font-size:.88rem;opacity:.85}
 .langrow a{margin:0!important}

@@ -30,7 +30,7 @@ const dateLabel = d.date.toLocaleDateString('en-US', { year: 'numeric', month: '
 <Base title={d.title} description={d.description} type="article" ogImage={ogImage} jsonLd={ld} alt={alt} published={d.date}>
 <article><section><div class="wrap narrow prose">
 <div class="label">{d.chapter}</div><h1 style="font-size:clamp(2rem,5vw,3.2rem)">{d.title}</h1>
-<p class="sans" style="opacity:.7;margin-top:-8px"><time datetime={d.date.toISOString().slice(0,10)}>{dateLabel}</time></p>
+<p class="sans" style="opacity:.7;margin-top:-8px"><time datetime={d.date.toISOString().slice(0,10)}>{dateLabel}</time> · by <a href="/about/" rel="author">Yod Mem</a></p>
 <Content />
 {d.faq?.length && <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Common questions</h2>{d.faq.map(f => <><h3>{f.q}</h3><p>{f.a}</p></>)}</section>}
 {terms.length > 0 && <p class="sans">Key terms in this article: {terms.map((t,i) => <>{i>0 && ' · '}<a href={`/glossary/${t.id}/`}>{t.data.term}</a></>)}</p>}
