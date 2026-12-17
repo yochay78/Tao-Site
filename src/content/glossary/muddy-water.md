@@ -6,8 +6,8 @@ description: "What does muddy water mean in the Tao Te Ching? A plain reading of
 short: "Muddy water is chapter 15's image for a troubled, unclear moment. The text asks: \"Who can wait in the mud until the water clears? Who can stay still until the moment moves him?\" Clarity comes from letting things settle, not from stirring harder."
 order: 48
 chapters: [15, 16, 45, 37]
-related: ["clarity", "emptiness", "pu", "the-valley", "wu-wei", "teaching-without-words", "heavy-root"]
-journal: ["tao-te-ching-on-parenting", "patience-tao", "how-to-stop-overthinking", "tao-te-ching-on-decision-making"]
+related: ["clarity", "emptiness", "pu", "the-valley", "wu-wei", "teaching-without-words", "heavy-root", "free-of-desire"]
+journal: ["tao-te-ching-on-desire", "tao-te-ching-on-parenting", "patience-tao", "how-to-stop-overthinking", "tao-te-ching-on-decision-making"]
 faq:
   - q: "What does \"Who can wait in the mud until the water clears?\" mean?"
     a: "It comes from chapter 15. When water is stirred, it turns muddy; when it is left still, the mud sinks and the water clears by itself. In the same way, a confused situation or an upset mind often becomes clear when you stop stirring it and wait."
@@ -17,7 +17,7 @@ faq:
     a: "No. The next line says: \"Who can stay still until the moment moves him?\" The waiting has an end. When the water clears, you act, at the right time and with clear sight. It is patience, not passivity."
   - q: "How can I use the muddy water image in daily life?"
     a: "When you feel upset, confused or pressured to decide, treat it as stirred water. Pause, breathe, and give it time before acting or replying. Many hard conversations, decisions and family moments go better after the water has settled."
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 **The ones of old**
 
