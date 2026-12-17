@@ -464,3 +464,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-desire/
 - https://silentpower.me/glossary/free-of-desire/ + /he/glossary/free-of-desire/
 - https://silentpower.me/glossary/the-great-image/ + /he/glossary/the-great-image/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-17 10:00 Asia/Jerusalem (post 472269976); EN on "The Dao" 17:00 (post 472269991).
+**Idea for tomorrow:** new topic idea: the Tao Te Ching on speech, gossip and talking too much (ch 23 "to speak little is natural", 5, 56, 81) — check overlap with those-who-know-do-not-speak; or on nature / being in nature (ch 25 "follows what is natural", 8, 32, 16). Terms: cultivate it in yourself (54), the master executioner (74), useful/useless (11), the empty bowl (4). Consider showing the glossary `updated` date in the /glossary/ index cards or a "recently added terms" list on /glossary/.
