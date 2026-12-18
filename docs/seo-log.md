@@ -479,4 +479,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-nature/
 - https://silentpower.me/glossary/the-whirlwind/ + /he/glossary/the-whirlwind/
 - https://silentpower.me/glossary/cultivate-virtue/ + /he/glossary/cultivate-virtue/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-18 10:00 Asia/Jerusalem (post 473937794); EN on "The Dao" 17:00 (post 473937805).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on speech, gossip and talking too much (ch 23 "Few words are natural", 5 "Words wear out", 56, 81) — check overlap with those-who-know-do-not-speak; or on trust (ch 17, 23, 49, 63). Terms: the master executioner (74), people who no longer fear power (72), useful/useless (11), the empty bowl (4). Tip: check every quote against src/data with a script before publishing.
