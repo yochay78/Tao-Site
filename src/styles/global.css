@@ -157,3 +157,5 @@ html[dir=rtl] .slide .tl,.taoview[dir=rtl] .slide .tl{font-family:'Frank Ruhl Li
 .chnav{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 .chlist{columns:2;column-gap:32px;margin-top:24px;padding:0;list-style:none}.chlist li{break-inside:avoid;padding:5px 0}
 @media (max-width:640px){.chlist{columns:1}}
+/* Quoted chapter verses (*line* on consecutive lines in journal/glossary markdown) keep their line breaks */
+p:has(> em:first-child + em){white-space:pre-line}

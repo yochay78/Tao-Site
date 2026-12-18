@@ -6,7 +6,7 @@ description: "What does \"deep roots and firm stem\" mean in Tao Te Ching chapte
 short: "\"Deep roots and firm stem\" (shen gen gu di) is how chapter 59 describes a life built on restraint: not spending yourself, returning early, gathering virtue. The chapter calls it \"the way of long life and lasting sight.\""
 order: 58
 chapters: [59, 16, 44, 26, 15]
-related: ["restraint", "heavy-root", "returning", "the-mother", "followers-of-life", "knowing-when-to-stop"]
+related: ["restraint", "heavy-root", "returning", "the-mother", "followers-of-life", "knowing-when-to-stop", "cultivate-virtue"]
 journal: ["tao-te-ching-on-aging", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline"]
 faq:
   - q: "What does \"deep roots and firm stem\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Partly. \"Long life and lasting sight\" (chang sheng jiu shi) became an important phrase in later Taoist longevity traditions. In the Tao Te Ching it is about ruling and living by restraint, and readers apply it to health, work and old age alike."
   - q: "How is this related to chapter 16?"
     a: "Chapter 16 says all things \"flourish, and each goes back to its root,\" and \"Returning to the root is stillness.\" Deep roots are what you return to. See returning and the heavy root."
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 **The end of chapter 59**
 

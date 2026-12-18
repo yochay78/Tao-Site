@@ -4,11 +4,14 @@ import { getCollection } from 'astro:content';
 import { glossarySetLd } from '../../../data/glossary-ld';
 const byOrder = (a: any, b: any) => a.data.order - b.data.order || a.data.term.localeCompare(b.data.term, 'he');
 const g = (await getCollection('glossaryHe')).sort(byOrder);
+// Newest entries have the highest `order` (the daily routine numbers them upward).
+const recent = [...g].sort((a, b) => b.data.order - a.data.order).slice(0, 6);
 const ld = glossarySetLd('he', g.map(x => ({ id: x.id, term: x.data.term, short: x.data.short, updated: x.data.updated })));
 ---
 <Base lang="he" title="מילון הטאו: מושגי היסוד של הטאואיזם והטאו טה צ'ינג" description="הסברים פשוטים למושגים המרכזיים בטאואיזם ובטאו טה צ'ינג: טאו, טה, וו־ויי, הגוש שלא נפסל, יין ויאנג, לאו־דזה ועוד, עם קישור לפרקים שבהם הם מופיעים." jsonLd={ld} alt="/glossary/">
 <section dir="rtl"><div class="wrap"><div class="label">מילון</div><h1>מילון הטאו</h1>
 <p class="lede" style="max-width:44rem">המילים החשובות של הטאו טה צ'ינג, בהסבר פשוט. כל ערך נותן קודם תשובה קצרה, ואחר כך מראה איפה הרעיון מופיע ב־81 הפרקים.</p>
+<p class="sans" style="margin:0 0 28px"><strong>נוספו לאחרונה:</strong> {recent.map((x, i) => <>{i > 0 && ' · '}<a href={`/he/glossary/${x.id}/`}>{x.data.term}</a></>)}</p>
 <div class="grid">{g.map(x => <a class="card" href={`/he/glossary/${x.id}/`} style="text-decoration:none">{x.data.aka && <div class="label">{x.data.aka}</div>}<h3>{x.data.term}</h3><p>{x.data.short}</p></a>)}</div>
 <p class="sans" style="margin-top:28px"><a href="/he/tao/">לכל 81 הפרקים</a> · <a href="/he/journal/">יומן הטאו</a></p>
 </div></section>
