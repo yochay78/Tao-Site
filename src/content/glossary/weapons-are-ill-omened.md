@@ -6,7 +6,7 @@ description: "What does \"weapons are tools of ill omen\" mean in the Tao Te Chi
 short: "\"Weapons are tools of ill omen\" (bu xiang zhi qi) is the core line of chapter 31: force is never noble. The wise person uses it \"only when he must,\" wins \"without delight,\" and treats even a victory as a funeral."
 order: 55
 chapters: [31, 30, 46, 57, 68]
-related: ["the-one-who-grieves-wins", "not-contending", "knowing-when-to-stop", "compassion", "returning", "softness"]
+related: ["the-one-who-grieves-wins", "not-contending", "knowing-when-to-stop", "compassion", "returning", "softness", "the-master-executioner"]
 journal: ["tao-te-ching-on-war", "tao-te-ching-on-anger"]
 faq:
   - q: "What does \"weapons are tools of ill omen\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "No. Chapter 31 allows weapons \"only when he must,\" and chapter 30 lets a good commander achieve his aim. What it forbids is delight in force: \"To delight in winning is to delight in killing.\""
   - q: "How does this apply to daily life?"
     a: "Harsh words, threats and pressure are small weapons. Use them rarely, only to protect what matters, and never enjoy it. As chapter 31 says, \"calm and quiet are best.\""
-updated: 2026-12-14
+updated: 2026-12-19
 ---
 **The opening line of chapter 31**
 

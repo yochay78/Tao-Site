@@ -7,7 +7,7 @@ short: "The left half of the tally (zuo qi) is the image of chapter 79: the sage
 order: 51
 chapters: [79, 63, 49, 81, 27]
 related: ["repay-hatred-with-virtue", "dark-virtue", "not-contending", "trust", "compassion", "te"]
-journal: ["tao-te-ching-on-forgiveness", "tao-te-ching-on-anger", "tao-te-ching-on-love"]
+journal: ["tao-te-ching-on-trust", "tao-te-ching-on-forgiveness", "tao-te-ching-on-anger", "tao-te-ching-on-love"]
 faq:
   - q: "What does \"keeps the left half of the tally\" mean?"
     a: "It comes from chapter 79: \"So the Nameless keeps the left half of the tally and does not demand payment from others.\" The sage holds the record of a debt but never presses for it. He knows what happened and chooses not to collect."
@@ -17,7 +17,7 @@ faq:
     a: "It opens: \"After a great quarrel, some bitterness always remains. How can that be called good?\" Its answer is not to forget, but to stop collecting: \"One with virtue tends to the tally. One without virtue tends to the collecting.\""
   - q: "Does not demanding payment mean being a pushover?"
     a: "No. The sage still keeps the tally. He sees clearly what is owed. He simply does not make his peace depend on getting it back. That is very different from pretending nothing happened."
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 **An image from chapter 79**
 

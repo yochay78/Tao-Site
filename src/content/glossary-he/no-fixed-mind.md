@@ -7,7 +7,7 @@ short: "בלי לב קבוע (無常心 וּ צְ'אנְג שִׁין) היא ה
 order: 38
 chapters: [49, 16, 27, 63]
 related: ["the-nameless", "trust", "compassion", "emptiness", "not-knowing", "deep-sameness", "repay-hatred-with-virtue"]
-journal: ["tao-te-ching-on-decision-making", "tao-te-ching-on-leadership", "tao-te-ching-on-anger", "tao-te-ching-on-forgiveness"]
+journal: ["tao-te-ching-on-trust", "tao-te-ching-on-decision-making", "tao-te-ching-on-leadership", "tao-te-ching-on-anger", "tao-te-ching-on-forgiveness"]
 faq:
   - q: "מה פירוש ״לחסר השם אין לב משלו״?"
     a: "זו השורה הראשונה של פרק 49: ״לחסר השם אין לב משלו. הוא לוקח את לב העם כלבו.״ אין הכוונה שלחכם אין מחשבות. הכוונה שהוא לא נאחז במערכת קבועה של דעות ודרישות, ולכן הוא יכול להקשיב ולהגיב למה שאנשים באמת צריכים."
@@ -17,7 +17,7 @@ faq:
     a: "לא. זה קרוב יותר ללב פתוח ולא עמוס, כמו הריקות שהטאו טה צ'ינג משבח בכל מקום. פרק 16 אומר: ״כשאתה יודע קביעות, אתה פתוח. פתוח, אתה צודק.״ פתיחות כאן היא כוח, לא חוסר אופי."
   - q: "מה הביטוי הסיני ל״בלי לב קבוע״?"
     a: "הנוסח המקובל הוא 無常心 (וּ צְ'אנְג שִׁין), מילולית ״בלי לב קבוע.״ בכמה כתבי יד עתיקים יותר השורה מנוסחת קצת אחרת, והחוקרים חלוקים על הניואנס המדויק, אבל כל הקריאות מצביעות על חכם שאינו נעול בנקודת המבט שלו."
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 **השורה**
 

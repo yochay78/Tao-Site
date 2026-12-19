@@ -6,7 +6,7 @@ description: "What does \"followers of life\" mean in the Tao Te Ching? Chapters
 short: "\"Followers of life\" (sheng zhi tu) is the Tao Te Ching's name for what stays soft and open. Chapter 76 says \"the hard and stiff are followers of death. The soft and weak are followers of life,\" and chapter 50 warns against those who \"live too hard.\""
 order: 57
 chapters: [50, 76, 55, 75, 16]
-related: ["softness", "the-infant", "deep-roots", "bend-and-be-whole", "water", "returning"]
+related: ["softness", "the-infant", "deep-roots", "bend-and-be-whole", "water", "returning", "the-master-executioner"]
 journal: ["tao-te-ching-on-aging", "tao-te-ching-on-grief", "why-the-weakest-wins"]
 faq:
   - q: "What does \"followers of life\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Most readers do not take it literally. Chapter 16 says plainly: \"The body dies and there is no danger.\" Chapter 50 describes someone with nothing hard or grasping in him, so danger finds nothing to catch on."
   - q: "What does \"live too hard\" mean?"
     a: "Clinging to life, forcing it, chasing more of it. Chapter 75 says the same about rulers who \"chase after life,\" and ends: \"Only the one who does not strive for life is wiser than one who prizes life.\""
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 **Soft in life, stiff in death**
 

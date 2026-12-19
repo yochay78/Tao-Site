@@ -6,7 +6,7 @@ description: "What does \"govern a large country as you cook a small fish\" mean
 short: "\"Govern a large country as you cook a small fish\" is the opening line of chapter 60. A small fish falls apart if you keep stirring and flipping it, so the line is read as a warning against meddling: set things up well, then leave them alone."
 order: 53
 chapters: [60, 57, 17, 59, 64]
-related: ["wu-wei", "restraint", "trust", "small-country", "heavy-root", "teaching-without-words"]
+related: ["wu-wei", "restraint", "trust", "small-country", "heavy-root", "teaching-without-words", "not-fearing-authority"]
 journal: ["tao-te-ching-on-work", "tao-te-ching-on-leadership", "letting-go-of-control-tao", "tao-te-ching-on-parenting"]
 faq:
   - q: "What does \"govern a large country as you cook a small fish\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Notice where you keep \"flipping the fish\": re-checking finished work, changing the plan every day, correcting your partner or your children over every detail. Prepare well, then give things time. Many problems come from too much handling, not too little."
   - q: "Does cooking a small fish mean doing nothing?"
     a: "No. You still cook. You choose the heat, you watch, you act at the right moment. What you avoid is the nervous extra stirring. This is wu wei: action without forcing."
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 **The line**
 

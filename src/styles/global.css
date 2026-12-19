@@ -159,3 +159,6 @@ html[dir=rtl] .slide .tl,.taoview[dir=rtl] .slide .tl{font-family:'Frank Ruhl Li
 @media (max-width:640px){.chlist{columns:1}}
 /* Quoted chapter verses (*line* on consecutive lines in journal/glossary markdown) keep their line breaks */
 p:has(> em:first-child + em){white-space:pre-line}
+/* Journal index: "Browse by theme" */
+.topics{margin:36px 0 44px}.topics dl{margin:18px 0 0}.topics dl>div{padding:14px 0;border-top:1px solid var(--line)}.topics dt{font-weight:600;margin-bottom:4px}.topics dd{margin:0;line-height:2}.topics dd a{white-space:nowrap}
+@media(min-width:760px){.topics dl>div{display:grid;grid-template-columns:220px 1fr;gap:20px}.topics dt{margin:0;line-height:2}}
