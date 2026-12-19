@@ -495,4 +495,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-trust/
 - https://silentpower.me/glossary/not-fearing-authority/ + /he/glossary/not-fearing-authority/
 - https://silentpower.me/glossary/the-master-executioner/ + /he/glossary/the-master-executioner/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-19 10:00 Asia/Jerusalem (post 475492340); EN on "The Dao" 17:00 (post 475492350).
 **Idea for tomorrow:** new topic idea: the Tao Te Ching on sleep / rest at night (ch 16, 26, 15) — check overlap with burnout and silence; or on friendship, or on speech and gossip (ch 23, 5, 56, 81; check overlap with those-who-know-do-not-speak). Terms: useful/useless (11), the empty bowl (4), the net of heaven (73). Consider the same "by theme" grouping for /glossary/ (66 terms in one flat list). Run the quote check against src/data before publishing.
