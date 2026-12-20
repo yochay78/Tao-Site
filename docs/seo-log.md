@@ -521,3 +521,9 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - New post-build step `scripts/sitemap-alias.mjs` (runs in `npm run build`): writes `dist/sitemap.xml`, one plain `<urlset>` (loc + lastmod, standard namespace only) merged from the @astrojs/sitemap output. It fails the build if the sitemap looks wrong (too few URLs, URL outside SITE_URL, bad lastmod, over limits), so Render keeps the last good deploy.
 - robots.txt now points to `/sitemap.xml`. `/sitemap-index.xml` and `/sitemap-0.xml` still exist.
 - Search Console: submit `sitemap.xml`; remove `sitemap-0.xml?v=20261213`.
+
+## 2026-12-20 — GA4 bot filter + key event
+**Problem:** GA4 week of Dec 13–19: 118 of 238 sessions were "Direct" with 3s engagement, many from Singapore / Hong Kong / Brazil with 0% engagement — automated traffic inflating reports.
+**Changed:**
+- Base.astro: GA4 loader now skips headless/automated browsers (navigator.webdriver, HeadlessChrome, Puppeteer/Playwright/Selenium, Lighthouse, crawler/spider/"bot/" UAs). gtag() becomes a no-op for them, so tracked clicks never error. Tested against real UAs: iPhone Safari, Chrome, Facebook/Instagram/TikTok in-app browsers all still counted.
+- GA4 admin: `free_click` (Gumroad free-book button) marked as a key event.
