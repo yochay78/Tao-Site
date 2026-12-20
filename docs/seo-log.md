@@ -512,3 +512,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-winter/
 - https://silentpower.me/glossary/i-ching/ + /he/glossary/i-ching/
 - https://silentpower.me/glossary/net-of-heaven/ + /he/glossary/net-of-heaven/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-20 10:00 Asia/Jerusalem (post 476631114); EN on "The Dao" 17:00 (post 476631124).
+**Idea for tomorrow:** New Year without resolutions (ch 48 "every day something is let go" idea, 64, 29; check the exact wording in src/data and the overlap with starting-over-tao and journey-of-a-thousand-miles), or friendship. Terms: useful/useless (11), the empty bowl (4), the bellows (5), the Tao Te Ching itself (Guodian, Mawangdui).
