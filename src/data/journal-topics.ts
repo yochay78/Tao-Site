@@ -8,6 +8,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['why-the-weakest-wins', 'Why the soft overcomes the hard', 'למה הרך מנצח את הקשה'],
     ['those-who-know-do-not-speak', 'Those who know do not speak', 'היודעים אינם מדברים'],
     ['tao-te-ching-on-nature', 'Nature', 'טבע'],
+    ['tao-te-ching-on-winter', 'Winter and the solstice', 'חורף והיום הקצר'],
   ] },
   { en: 'A quieter mind', he: 'ראש שקט יותר', items: [
     ['how-to-stop-overthinking', 'Overthinking', 'מחשבות יתר'],

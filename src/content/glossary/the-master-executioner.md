@@ -6,7 +6,7 @@ description: "Who is the master executioner in the Tao Te Ching? Chapter 74 on t
 short: "The master executioner is an image from chapter 74 of the Tao Te Ching. It is usually understood as nature, or heaven, which alone decides when life ends. Whoever kills in its place is like an amateur carving in the master carpenter's place: he is likely to hurt his own hands."
 order: 66
 chapters: [74, 75, 73, 31, 30]
-related: ["not-fearing-authority", "weapons-are-ill-omened", "heaven", "compassion", "followers-of-life"]
+related: ["not-fearing-authority", "weapons-are-ill-omened", "heaven", "compassion", "followers-of-life", "net-of-heaven"]
 journal: ["tao-te-ching-on-war", "tao-te-ching-on-trust"]
 faq:
   - q: "Who is the master executioner in Tao Te Ching chapter 74?"
@@ -17,7 +17,7 @@ faq:
     a: "It is often read that way, and it clearly doubts that killing can create order. Scholars debate how far it goes, because the middle lines can be read in more than one way. The warning to those who kill in the master executioner's place is clear."
   - q: "What does \"If people do not fear death, why threaten them with death?\" mean?"
     a: "It means that threats fail when life has become too hard. Chapter 75 adds the reason: people \"make light of death because those above chase after life.\" Fix the pressure from above, and the threat is not needed."
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 **The question**
 

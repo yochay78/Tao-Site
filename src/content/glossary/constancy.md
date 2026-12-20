@@ -6,7 +6,7 @@ description: "What does chang, \"constancy\" or \"the constant,\" mean in the Ta
 short: "Constancy (常, chang) is the Tao Te Ching's word for what lasts beneath all change: the steady pattern of things rising and returning to their root. Chapter 16 says: \"Returning to the root is stillness… Returning to fate is constancy. To know constancy is clarity.\""
 order: 39
 chapters: [16, 55, 52, 1]
-related: ["returning", "clarity", "emptiness", "tao", "no-fixed-mind", "the-mother"]
+related: ["returning", "clarity", "emptiness", "tao", "no-fixed-mind", "the-mother", "net-of-heaven"]
 journal: ["tao-te-ching-on-change", "silence-and-stillness-tao"]
 faq:
   - q: "What does \"constancy\" mean in the Tao Te Ching?"
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 16 says: \"Not to know it is to stumble into disaster.\" If you think every change is permanent, you panic in hard times and cling in good times. Seeing the pattern of rising and returning keeps you steady."
   - q: "How is constancy different from \"no fixed mind\" in chapter 49?"
     a: "Chapter 49 uses the same character in a negative way: the sage has no fixed (constant) mind of his own. The sage does not hold rigid opinions, yet he follows the deeper constancy of the Tao. Steady at the root, flexible on the surface."
-updated: 2026-12-06
+updated: 2026-12-20
 ---
 **What lasts beneath change**
 

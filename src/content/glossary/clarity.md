@@ -7,7 +7,7 @@ short: "Clarity (明, ming) in the Tao Te Ching is a quiet inner light: seeing t
 order: 40
 chapters: [16, 33, 52, 55, 27, 36]
 related: ["constancy", "emptiness", "beginning-small", "not-knowing", "the-mystery", "softness", "self-mastery", "muddy-water", "heavy-root"]
-journal: ["knowing-yourself-tao", "tao-te-ching-on-change", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline"]
+journal: ["knowing-yourself-tao", "tao-te-ching-on-change", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "tao-te-ching-on-winter"]
 faq:
   - q: "What does \"ming\" mean in the Tao Te Ching?"
     a: "Ming (明) means bright, clear, illuminated. In the Tao Te Ching it is not cleverness but insight: seeing clearly what is really there. Chapter 16 says \"To know constancy is clarity,\" and chapter 52 \"Seeing the small is called clarity.\""
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 36 describes how things reverse: \"What is to be weakened must first be made strong… This is called the subtle light.\" It is the insight that sees a turn coming while it is still small, before it is obvious."
   - q: "How do you get clarity, according to the Tao Te Ching?"
     a: "Through stillness rather than effort. Chapter 16 opens \"Reach the utmost emptiness. Hold fast to stillness,\" and only then reaches clarity. Chapter 52 adds: \"Use the light, and return to the brightness within.\" A calm mind sees more."
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 **A quiet kind of light**
 
