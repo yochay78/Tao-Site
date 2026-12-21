@@ -7,7 +7,7 @@ short: "Standing on tiptoe (企者不立, qi zhe bu li) is the Tao Te Ching's im
 order: 45
 chapters: [24, 22, 9, 2]
 related: ["bend-and-be-whole", "stepping-back", "knowing-when-to-stop", "not-contending", "wu-wei", "staying-low"]
-journal: ["tao-te-ching-on-success"]
+journal: ["tao-te-ching-on-success", "tao-te-ching-on-new-year"]
 faq:
   - q: "What does \"he who stands on tiptoe cannot stand firm\" mean?"
     a: "It is the first line of chapter 24. Standing on tiptoe makes you taller for a moment, but you cannot stay there and you are easy to knock over. Lao Tzu uses it as a picture of effort that strains to look bigger than it is."
@@ -17,7 +17,7 @@ faq:
     a: "They mirror each other. Chapter 22 says \"Not showing himself, he shines. Not asserting, he is clear. Not boasting, he is credited.\" Chapter 24 says the reverse: \"He who shows himself is not clear. He who asserts himself is not credited.\""
   - q: "Does chapter 24 mean you should not try hard?"
     a: "No. It is not against effort but against strain and display. You can work fully with your feet on the ground. What chapter 24 questions is the extra push to look taller, faster and more impressive than the work itself."
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 **The image**
 

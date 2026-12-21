@@ -52,5 +52,6 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['tao-te-ching-on-self-discipline', 'Self-discipline', 'משמעת עצמית'],
     ['tao-te-ching-on-humility', 'Humility', 'ענווה'],
     ['journey-of-a-thousand-miles', 'The first step', 'הצעד הראשון'],
+    ['tao-te-ching-on-new-year', 'New Year\'s resolutions', 'החלטות לשנה החדשה'],
   ] },
 ];

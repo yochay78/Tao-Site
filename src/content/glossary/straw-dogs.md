@@ -6,7 +6,7 @@ description: "What are \"straw dogs\" in the Tao Te Ching? What chapter 5 means 
 short: "Straw dogs (芻狗, chu gou) were ritual figures made of straw in ancient China, honored during a ceremony and thrown away after it. Chapter 5 of the Tao Te Ching says heaven and earth \"treat the myriad things like straw dogs\": nature plays no favorites and holds on to nothing."
 order: 21
 chapters: [5]
-related: ["heaven", "the-nameless", "emptiness", "ziran", "myriad-things"]
+related: ["heaven", "the-nameless", "emptiness", "ziran", "myriad-things", "the-bellows"]
 journal: ["tao-te-ching-on-grief"]
 faq:
   - q: "What does \"treat the myriad things like straw dogs\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "No. \"Not sentimental\" is not the same as cruel. The sun shines on everyone, and rain falls on every field. The chapter describes an impartial nature that does not play favorites. For a person, it points to fairness and to not clinging, not to coldness."
   - q: "How does the sage treat people like straw dogs?"
     a: "Chapter 5 says the Nameless (the sage) \"treats people like straw dogs.\" A common reading: the sage serves everyone without favoritism, does not try to own or control people, and lets them go their own way when the time comes."
-updated: 2026-11-28
+updated: 2026-12-21
 ---
 **A shocking line**
 

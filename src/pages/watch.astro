@@ -2,9 +2,12 @@
 import Base from '../layouts/Base.astro';
 import VideoCard from '../components/VideoCard.astro';
 import { videos, site } from '../data/site';
+// ItemList of the videos (links to YouTube). No VideoObject: upload dates are not stored here.
+const listLd = { '@context':'https://schema.org','@type':'ItemList', name: 'Silent Power videos on the Tao Te Ching', itemListElement: videos.map((v, i) => ({ '@type':'ListItem', position: i + 1, name: v.title, url: `https://www.youtube.com/watch?v=${v.id}` })) };
 ---
-<Base title="Watch" description="Selected Silent Power videos on the Tao Te Ching.">
-<section><div class="wrap"><div class="label">Watch</div><h1>Videos</h1>
+<Base title="Tao Te Ching Videos: Lao Tzu and Wu Wei Explained" description="Watch Silent Power videos on the Tao Te Ching: Lao Tzu, wu wei, silence and staying unshakable, plus the complete Tao Te Ching audiobook for sleep and meditation." jsonLd={listLd}>
+<section><div class="wrap"><div class="label">Watch</div><h1>Tao Te Ching videos</h1>
+<p class="lede">Short videos on Lao Tzu, wu wei and the quiet power of the Tao, and the full Tao Te Ching read aloud.</p>
 <div class="grid">{videos.map(v=><VideoCard {...v}/>)}</div>
 <p style="margin-top:32px"><a class="btn ghost" href={site.youtubeChannel} rel="noopener">All videos on YouTube</a></p>
 <p class="note">Videos load from YouTube only when you press play.</p></div></section>

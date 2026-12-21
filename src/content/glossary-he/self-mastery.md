@@ -7,7 +7,7 @@ short: "שליטה עצמית (自勝, דזה שנג) בטאו טה צ'ינג ה
 order: 41
 chapters: [33, 24, 52, 64]
 related: ["restraint", "clarity", "softness", "wu-wei", "beginning-small", "knowing-when-to-stop", "favor-and-disgrace"]
-journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-self-discipline", "knowing-yourself-tao"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-self-discipline", "knowing-yourself-tao", "tao-te-ching-on-new-year"]
 faq:
   - q: "מה פירוש ״לשלוט בעצמך דרוש כוח אמיתי״?"
     a: "זה מפרק 33: ״לשלוט באחרים דרוש כוח. לשלוט בעצמך דרוש כוח אמיתי.״ לשלוט באנשים אחרים צריך רק כוח. לנהל את הכעס, ההרגלים והרצונות שלך קשה יותר, ולכן זה הכוח העמוק יותר."
@@ -17,7 +17,7 @@ faq:
     a: "וו־ויי פירושו לא להכריח. פרק 24 מזהיר: ״מי שעומד על קצות האצבעות אינו עומד איתן.״ השליטה העצמית של הטאו היא מהסוג שלא צריך לעמוד על קצות האצבעות: יציבה, טבעית ונמשכת."
   - q: "איפה מתחילה שליטה עצמית לפי לאו דזה?"
     a: "בהיכרות עצמית. בפרק 33 השורה ״מי שמכיר את עצמו מואר״ באה רגע לפני ״לשלוט בעצמך דרוש כוח אמיתי.״ אי אפשר לכוון הרגל שאף פעם לא באמת הסתכלת עליו."
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 **הניצחון הקשה יותר**
 
