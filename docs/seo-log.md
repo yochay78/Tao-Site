@@ -553,4 +553,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-friendship/
 - https://silentpower.me/glossary/when-the-tao-is-lost/ + /he/glossary/when-the-tao-is-lost/
 - https://silentpower.me/glossary/useful-and-useless/ + /he/glossary/useful-and-useless/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-22 10:00 Asia/Jerusalem (post 479811449); EN on "The Dao" 17:00 (post 479811652).
 **Idea for tomorrow:** the Tao Te Ching on sleep / rest at night (16, 26, 15; check overlap with burnout, silence, winter), or on speech and gossip (23, 5, 56, 81; check overlap with those-who-know-do-not-speak). Terms: the empty bowl (4), the valley spirit never dies (6), great vessel slow to finish (41), the Tao Te Ching itself (Guodian, Mawangdui). Consider a "Start here" block for beginners on /faq/ and /he/faq/ too.
