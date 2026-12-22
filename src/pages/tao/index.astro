@@ -15,7 +15,7 @@ const ld = [
 <section><div class="wrap">
   <div class="label">Tao Te Ching</div>
   <h1 style="font-size:clamp(2.2rem,6vw,4rem)">Chapter by chapter.</h1>
-  <p class="lede">Eighty-one short chapters. Each one with the full text, a plain explanation, a short video and the questions people ask most. Key ideas are explained in the <a href="/glossary/">Taoism glossary</a>, and the <a href="/journal/">journal</a> applies them to everyday life.</p>
+  <p class="lede">Eighty-one short chapters. Each one with the full text, a plain explanation, a short video and the questions people ask most. Key ideas are explained in the <a href="/glossary/">Taoism glossary</a>, and the <a href="/journal/">journal</a> applies them to everyday life. New to the book? Start with <a href="/journal/tao-te-ching-for-beginners/">the beginner's guide</a>.</p>
   <ol class="chlist prose" style="margin-top:24px;list-style:none;padding:0">{list.map(([k, v]) => <li><a href={`/tao/${k}/`}>Chapter {k}: {v.title}</a></li>)}</ol>
   <h2 style="margin-top:40px;font-size:1.3rem">Jump to a chapter</h2>
   <div class="taogrid">{Array.from({length: TOTAL}, (_, i) => i + 1).map(n => have.has(n) ? <a href={`/tao/${n}/`}>{n}</a> : <span class="off">{n}</span>)}</div>

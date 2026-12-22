@@ -31,6 +31,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
   { en: 'Other people', he: 'אנחנו ואחרים', items: [
     ['tao-te-ching-on-trust', 'Trust', 'אמון'],
     ['tao-te-ching-on-love', 'Love', 'אהבה'],
+    ['tao-te-ching-on-friendship', 'Friendship', 'חברות'],
     ['tao-te-ching-on-forgiveness', 'Forgiveness', 'סליחה'],
     ['tao-te-ching-on-parenting', 'Parenting', 'הורות'],
     ['tao-te-ching-on-generosity', 'Generosity', 'נדיבות'],

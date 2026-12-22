@@ -6,7 +6,7 @@ description: "What is the difference between Taoism and Confucianism? Confuciani
 short: "Taoism and Confucianism are the two great native philosophies of China. Confucianism teaches that people become good through cultivating virtue, duty and ritual. The Tao Te Ching answers that these rules appear only after something deeper is lost: \"When the great Tao is lost there is kindness and duty\" (chapter 18)."
 order: 26
 chapters: [18, 19, 38]
-related: ["tao", "te", "lao-tzu", "zhuangzi", "pu", "not-knowing"]
+related: ["tao", "te", "lao-tzu", "zhuangzi", "pu", "not-knowing", "when-the-tao-is-lost"]
 journal: ["tao-te-ching-for-beginners", "simple-living-tao"]
 faq:
   - q: "What is the main difference between Taoism and Confucianism?"
@@ -17,7 +17,7 @@ faq:
     a: "Tradition says so. The historian Sima Qian, writing around 100 BCE, tells of Confucius visiting Lao Tzu to ask about ritual. Whether the meeting really happened, and when the Tao Te Ching was written, is debated by scholars."
   - q: "Can you follow both Taoism and Confucianism?"
     a: "Many people in Chinese history did. Traditional Chinese scholars are often described as Confucian in public life and Taoist in private. The two are often seen as balancing each other: one about order and duty, the other about freedom and naturalness."
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 **Two answers to one question**
 

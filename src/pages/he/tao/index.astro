@@ -15,7 +15,7 @@ const ld = list.length ? [
 <section dir="rtl"><div class="wrap">
   <div class="label">טאו טה צ'ינג</div>
   <h1 style="font-size:clamp(2.2rem,6vw,4rem)">פרק אחרי פרק.</h1>
-  <p class="lede">שמונים ואחד פרקים קצרים. לכל פרק: הטקסט המלא, הסבר פשוט, סרטון קצר ותשובות לשאלות הנפוצות. המושגים המרכזיים מוסברים ב<a href="/he/glossary/">מילון הטאואיזם</a>, וה<a href="/he/journal/">יומן</a> מביא אותם לחיי היומיום.</p>
+  <p class="lede">שמונים ואחד פרקים קצרים. לכל פרק: הטקסט המלא, הסבר פשוט, סרטון קצר ותשובות לשאלות הנפוצות. המושגים המרכזיים מוסברים ב<a href="/he/glossary/">מילון הטאואיזם</a>, וה<a href="/he/journal/">יומן</a> מביא אותם לחיי היומיום. חדשים בספר? כדאי להתחיל ב<a href="/he/journal/tao-te-ching-for-beginners/">מדריך למתחילים</a>.</p>
   {list.length > 0 && <ol class="chlist prose" style="margin-top:24px;list-style:none;padding:0">{list.map(([k, v]) => <li><a href={`/he/tao/${k}/`}>פרק {k}: {v.title}</a></li>)}</ol>}
   <h2 style="margin-top:40px;font-size:1.3rem">קפיצה לפרק</h2>
   <div class="taogrid">{Array.from({length: TOTAL}, (_, i) => i + 1).map(n => have.has(n) ? <a href={`/he/tao/${n}/`}>{n}</a> : <span class="off">{n}</span>)}</div>
