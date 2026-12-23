@@ -567,4 +567,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-sleep/
 - https://silentpower.me/glossary/stillness/ + /he/glossary/stillness/
 - https://silentpower.me/glossary/butterfly-dream/ + /he/glossary/butterfly-dream/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-23 10:00 Asia/Jerusalem (post 481754096); EN on "The Dao" 17:00 (post 481754337).
 **Idea for tomorrow:** speech and gossip (23 "to speak little is natural", 5 "words wear out", 56, 81; check overlap with those-who-know-do-not-speak), or the Tao Te Ching on gratitude / Christmas-season giving without show (check overlap with generosity). Terms: the empty bowl (4), the valley spirit never dies (6), Cook Ding (Zhuangzi). Consider a short "Start here" block on /about/ too.
