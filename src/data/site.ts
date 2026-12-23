@@ -5,6 +5,9 @@ export const site = {
   instagram: 'https://www.instagram.com/dao.deching',
   facebook: 'https://www.facebook.com/profile.php?id=61575425264786',
   tiktok: 'https://www.tiktok.com/@yod.mem',
+  // Yod Mem's own Hebrew poetry site (same author). Person identity only, not the Silent Power organization.
+  authorSite: 'https://yodmem.com/',
+  authorPage: 'https://yodmem.com/yod-mem.html',
   gumroadProfile: 'https://yochay4.gumroad.com',
   // Gumroad follow form (official embed): posts the email straight to Gumroad.
   gumroadFollow: { action: 'https://gumroad.com/follow_from_embed_form', sellerId: '2563885526218' },
