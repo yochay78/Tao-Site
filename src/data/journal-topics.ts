@@ -17,6 +17,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['patience-tao', 'Patience', 'סבלנות'],
     ['tao-te-ching-on-decision-making', 'Making decisions', 'קבלת החלטות'],
     ['tao-te-ching-on-happiness', 'Happiness', 'אושר'],
+    ['tao-te-ching-on-sleep', 'Sleep and restless nights', 'שינה ולילות בלי מנוחה'],
   ] },
   { en: 'Hard times', he: 'זמנים קשים', items: [
     ['tao-te-ching-on-fear', 'Fear and courage', 'פחד ואומץ'],

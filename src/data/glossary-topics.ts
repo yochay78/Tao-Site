@@ -3,10 +3,10 @@
 // A slug missing here still shows in the full list below the block.
 export const glossaryTopics: { en: string; he: string; items: string[] }[] = [
   { en: 'The basics', he: 'היסודות', items: ['tao', 'te', 'wu-wei', 'ziran', 'yin-and-yang', 'pu', 'qi', 'three-treasures', 'emptiness', 'useful-and-useless'] },
-  { en: 'People, books and schools', he: 'אנשים, ספרים ואסכולות', items: ['lao-tzu', 'zhuangzi', 'the-nameless', 'i-ching', 'confucianism'] },
+  { en: 'People, books and schools', he: 'אנשים, ספרים ואסכולות', items: ['lao-tzu', 'zhuangzi', 'the-nameless', 'i-ching', 'confucianism', 'butterfly-dream'] },
   { en: 'How the Tao moves', he: 'איך הטאו נע', items: ['returning', 'when-the-tao-is-lost', 'the-one', 'the-mother', 'the-mystery', 'heaven', 'net-of-heaven', 'myriad-things', 'constancy', 'the-great-image', 'fortune-and-misfortune', 'dark-virtue'] },
   { en: 'Images from the book', he: 'דימויים מהספר', items: ['water', 'the-valley', 'the-infant', 'muddy-water', 'straw-dogs', 'the-bellows', 'heavy-root', 'deep-roots', 'the-whirlwind', 'the-great-road', 'standing-on-tiptoe', 'left-half-of-the-tally'] },
-  { en: 'Living quietly', he: 'לחיות בשקט', items: ['contentment', 'knowing-when-to-stop', 'restraint', 'free-of-desire', 'dropping-every-day', 'rare-treasures', 'favor-and-disgrace', 'not-knowing', 'clarity', 'self-mastery', 'cultivate-virtue', 'standing-alone', 'beginning-small', 'stepping-back', 'followers-of-life'] },
+  { en: 'Living quietly', he: 'לחיות בשקט', items: ['stillness', 'contentment', 'knowing-when-to-stop', 'restraint', 'free-of-desire', 'dropping-every-day', 'rare-treasures', 'favor-and-disgrace', 'not-knowing', 'clarity', 'self-mastery', 'cultivate-virtue', 'standing-alone', 'beginning-small', 'stepping-back', 'followers-of-life'] },
   { en: 'With other people', he: 'עם אנשים אחרים', items: ['compassion', 'trust', 'sincere-words', 'softness', 'bend-and-be-whole', 'not-contending', 'staying-low', 'knowing-the-masculine', 'no-fixed-mind', 'deep-sameness', 'repay-hatred-with-virtue', 'teaching-without-words'] },
   { en: 'Leading, power and war', he: 'הנהגה, כוח ומלחמה', items: ['cooking-a-small-fish', 'small-country', 'not-fearing-authority', 'the-master-executioner', 'weapons-are-ill-omened', 'the-one-who-grieves-wins'] },
 ];

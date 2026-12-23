@@ -6,8 +6,8 @@ description: "What does \"the heavy is the root of the light, the still is the m
 short: "\"The heavy is the root of the light. The still is the master of the restless.\" These are the opening lines of chapter 26. They say that steadiness and calm are the base that everything quick and busy depends on. Lose them, and you lose your root."
 order: 54
 chapters: [26, 16, 45, 15, 59]
-related: ["clarity", "self-mastery", "restraint", "muddy-water", "returning", "cooking-a-small-fish", "deep-roots"]
-journal: ["tao-te-ching-on-work", "silence-and-stillness-tao", "how-to-stop-overthinking", "tao-te-ching-on-burnout"]
+related: ["clarity", "self-mastery", "restraint", "muddy-water", "returning", "cooking-a-small-fish", "deep-roots", "stillness"]
+journal: ["tao-te-ching-on-work", "silence-and-stillness-tao", "how-to-stop-overthinking", "tao-te-ching-on-burnout", "tao-te-ching-on-sleep"]
 faq:
   - q: "What does \"the heavy is the root of the light\" mean?"
     a: "It means the steady, grounded part of you is the base for the quick and lively part. A tree can move its leaves because its roots stay put. Chapter 26 adds: \"The still is the master of the restless.\" Calm is not the opposite of activity. It is what holds activity in place."
@@ -17,7 +17,7 @@ faq:
     a: "It is the warning at the end of chapter 26. A ruler who treats himself lightly, acting rashly and chasing every excitement, loses his footing. In daily life: when you rush and react, you lose your center and with it your ability to choose well."
   - q: "How do I stay grounded according to the Tao Te Ching?"
     a: "Slow down before acting, keep your essentials close, and come back to stillness often. Chapter 16 says, \"Returning to the root is stillness.\" Chapter 45 says, \"Stillness overcomes heat. Calm and quiet set the world right.\""
-updated: 2026-12-15
+updated: 2026-12-23
 ---
 **The opening lines**
 
