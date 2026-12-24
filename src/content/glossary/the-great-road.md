@@ -6,7 +6,7 @@ description: "What does \"the great Tao is smooth, yet people love the side path
 short: "The great Tao (da dao) is the plain, simple road of life. Chapter 53 says it \"is smooth, yet people love the side paths\": we leave what is simple for show, excess and owning \"more than we can count,\" which the chapter calls \"thievery and boasting.\""
 order: 59
 chapters: [53, 34, 18, 9, 44]
-related: ["tao", "rare-treasures", "contentment", "pu", "standing-on-tiptoe", "knowing-when-to-stop"]
+related: ["tao", "rare-treasures", "contentment", "pu", "standing-on-tiptoe", "knowing-when-to-stop", "the-tao-flows-everywhere"]
 journal: ["tao-te-ching-on-money", "simple-living-tao", "knowing-when-enough-is-enough"]
 faq:
   - q: "What does \"the great Tao is smooth, yet people love the side paths\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "No. \"Great Tao\" (da dao) is the same Tao, named with respect. Chapter 34 says \"The great Tao flows everywhere,\" and chapter 18 says \"When the great Tao is lost there is kindness and duty,\" meaning rules appear when the natural road is forgotten."
   - q: "How can I apply chapter 53 in daily life?"
     a: "Notice where you keep a clean front while the basics are neglected: sleep, health, savings, relationships. Choose the plain road before the impressive one. Read what the Tao Te Ching says about money."
-updated: 2026-12-16
+updated: 2026-12-24
 ---
 **The road and the side paths**
 

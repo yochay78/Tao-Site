@@ -48,6 +48,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['tao-te-ching-on-desire', 'Desire', 'תשוקה'],
     ['knowing-when-enough-is-enough', 'Knowing when enough is enough', 'לדעת שדי הוא די'],
     ['simple-living-tao', 'Simple living', 'חיים פשוטים'],
+    ['tao-te-ching-on-gratitude', 'Gratitude', 'הכרת תודה'],
   ] },
   { en: 'Knowing yourself', he: 'להכיר את עצמך', items: [
     ['knowing-yourself-tao', 'Self-knowledge', 'ידיעה עצמית'],
