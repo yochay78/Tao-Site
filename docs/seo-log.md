@@ -581,3 +581,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-gratitude/
 - https://silentpower.me/glossary/honoring-the-tao/ + /he/glossary/honoring-the-tao/
 - https://silentpower.me/glossary/the-tao-flows-everywhere/ + /he/glossary/the-tao-flows-everywhere/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-24 10:00 Asia/Jerusalem (post 483672604); EN on "The Dao" 17:00 (post 483672874). (Both brands already had other reels/posts at 18:00–18:30 today, scheduled by Yochay; not touched.)
+**Idea for tomorrow:** speech and gossip (23 "to speak little is natural", 5, 56, 81; check overlap with those-who-know-do-not-speak and sincere-words), or the Tao Te Ching on rest between the years / slowing down at year's end (check overlap with winter, burnout, new-year). Terms: the empty bowl (4), the valley spirit never dies (6), Cook Ding (Zhuangzi), the Tao Te Ching itself (Guodian, Mawangdui). /about/ now links the hubs; next consider an "About the translation" note on /tao/ (how the site's rendering was made) for E-E-A-T.
