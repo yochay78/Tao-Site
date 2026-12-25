@@ -7,7 +7,7 @@ short: "Bend and be whole (曲則全, qu ze quan) is the opening teaching of cha
 order: 46
 chapters: [22, 24, 76, 78, 7]
 related: ["softness", "standing-on-tiptoe", "not-contending", "the-one", "emptiness", "water"]
-journal: ["tao-te-ching-on-success"]
+journal: ["tao-te-ching-on-success", "tao-te-ching-on-perfectionism"]
 faq:
   - q: "What does \"bend and be whole\" mean?"
     a: "It is the first line of chapter 22: \"Bend, and you will be whole.\" A tree that bends in the wind survives the storm; a rigid one snaps. Lao Tzu applies this to people: the one who can yield keeps their integrity, while the one who must always win often breaks."
@@ -17,7 +17,7 @@ faq:
     a: "It says the sage succeeds without self-display: \"Not showing himself, he shines. Not asserting, he is clear. Not boasting, he is credited. Not claiming, he endures. Because he does not compete, no one can compete with him.\""
   - q: "Does bending mean giving in to everyone?"
     a: "No. Bending is not losing yourself; it is how you stay whole. A reed bends and stays rooted. It means letting go of rigid pride and the need to win every point, not giving up your values."
-updated: 2026-12-09
+updated: 2026-12-25
 ---
 **The old saying**
 

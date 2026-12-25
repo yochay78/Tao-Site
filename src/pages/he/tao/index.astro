@@ -17,6 +17,8 @@ const ld = list.length ? [
   <h1 style="font-size:clamp(2.2rem,6vw,4rem)">פרק אחרי פרק.</h1>
   <p class="lede">שמונים ואחד פרקים קצרים. לכל פרק: הטקסט המלא, הסבר פשוט, סרטון קצר ותשובות לשאלות הנפוצות. המושגים המרכזיים מוסברים ב<a href="/he/glossary/">מילון הטאואיזם</a>, וה<a href="/he/journal/">יומן</a> מביא אותם לחיי היומיום. חדשים בספר? כדאי להתחיל ב<a href="/he/journal/tao-te-ching-for-beginners/">מדריך למתחילים</a>.</p>
   {list.length > 0 && <ol class="chlist prose" style="margin-top:24px;list-style:none;padding:0">{list.map(([k, v]) => <li><a href={`/he/tao/${k}/`}>פרק {k}: {v.title}</a></li>)}</ol>}
+  <h2 style="margin-top:40px;font-size:1.3rem">על התרגום הזה</h2>
+  <p class="prose" style="max-width:42rem">הנוסח העברי של 81 הפרקים באתר הוא התרגום של Silent Power עצמו, פשוט ומהודק, כתוב כך שיהיה קל לקרוא אותו בקול. זה לא תרגום מילולי מחקרי. מילים סיניות מרכזיות, כמו <a href="/he/glossary/te/">טה</a>, <a href="/he/glossary/wu-wei/">וו־ויי</a> ו<a href="/he/glossary/ziran/">דזה־ראן</a>, מוסברות במילון, וכל ציטוט מהפרקים ביומן ובמילון לקוח מהתרגום הזה. מתלבטים איזה תרגום לקרוא? ראו את <a href="/he/faq/">השאלות הנפוצות</a>.</p>
   <h2 style="margin-top:40px;font-size:1.3rem">קפיצה לפרק</h2>
   <div class="taogrid">{Array.from({length: TOTAL}, (_, i) => i + 1).map(n => have.has(n) ? <a href={`/he/tao/${n}/`}>{n}</a> : <span class="off">{n}</span>)}</div>
 </div></section>

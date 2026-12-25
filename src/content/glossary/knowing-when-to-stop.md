@@ -7,7 +7,7 @@ short: "Knowing when to stop (知止, zhi zhi) is the Tao Te Ching's teaching th
 order: 24
 chapters: [9, 32, 44, 46]
 related: ["wu-wei", "three-treasures", "pu", "heaven", "softness", "small-country", "stepping-back", "restraint", "contentment", "the-whirlwind"]
-journal: ["tao-te-ching-on-money", "tao-te-ching-on-aging", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline", "tao-te-ching-on-happiness", "tao-te-ching-on-success", "tao-te-ching-on-war"]
+journal: ["tao-te-ching-on-money", "tao-te-ching-on-aging", "knowing-when-enough-is-enough", "simple-living-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-self-discipline", "tao-te-ching-on-happiness", "tao-te-ching-on-success", "tao-te-ching-on-war", "tao-te-ching-on-perfectionism"]
 faq:
   - q: "What does \"know when to stop\" mean in the Tao Te Ching?"
     a: "It means sensing the natural limit of a thing and not pushing past it. Chapter 44 says \"Know when to stop and you are not in danger. So you can last long.\" Chapter 32 says the same: \"Knowing when to stop, you avoid danger.\""
@@ -17,7 +17,7 @@ faq:
     a: "It closes chapter 9: \"When the work is done, step back. Such is the way of heaven.\" Seasons do not hold on to their moment. When something is finished, the Tao Te Ching advises letting it go instead of clinging to it or to the credit for it."
   - q: "Is knowing when to stop the same as knowing what is enough?"
     a: "They are close twins. Chapter 44 puts them side by side: knowing what is enough protects you from shame, and knowing when to stop protects you from danger. Chapter 46 adds: \"to know that enough is enough is always enough.\""
-updated: 2026-12-18
+updated: 2026-12-25
 ---
 **A teaching about limits**
 

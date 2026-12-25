@@ -6,7 +6,7 @@ description: "What is the great image (da xiang) in the Tao Te Ching? Chapters 3
 short: "The great image (大象, da xiang) is a name for the Tao as something you can hold to but never picture. Chapter 35 says \"Hold the great image, and the world comes,\" and chapter 41 says \"The great image has no form.\""
 order: 62
 chapters: [35, 41, 14, 21]
-related: ["tao", "the-mystery", "emptiness", "free-of-desire", "the-one"]
+related: ["tao", "the-mystery", "emptiness", "free-of-desire", "the-one", "the-great-vessel"]
 journal: ["tao-te-ching-on-desire", "silence-and-stillness-tao", "those-who-know-do-not-speak"]
 faq:
   - q: "What does \"Hold the great image, and the world comes\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 35 says \"Music and food make a passing guest stop. The Tao, spoken, is plain and without taste.\" Pleasures grab attention and pass. The Tao does not excite, but \"Use it, and it cannot be used up.\""
   - q: "Is the great image a picture or a symbol?"
     a: "No. Chapter 14 calls the Tao \"the shape of no shape, the image of no image.\" The word \"image\" points to something real you can lean on, while saying it has no form you could draw. Chapter 21 adds: \"Elusive and shadowy, yet within it are images.\""
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 **An image with no form**
 

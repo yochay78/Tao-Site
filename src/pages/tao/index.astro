@@ -17,6 +17,8 @@ const ld = [
   <h1 style="font-size:clamp(2.2rem,6vw,4rem)">Chapter by chapter.</h1>
   <p class="lede">Eighty-one short chapters. Each one with the full text, a plain explanation, a short video and the questions people ask most. Key ideas are explained in the <a href="/glossary/">Taoism glossary</a>, and the <a href="/journal/">journal</a> applies them to everyday life. New to the book? Start with <a href="/journal/tao-te-ching-for-beginners/">the beginner's guide</a>.</p>
   <ol class="chlist prose" style="margin-top:24px;list-style:none;padding:0">{list.map(([k, v]) => <li><a href={`/tao/${k}/`}>Chapter {k}: {v.title}</a></li>)}</ol>
+  <h2 style="margin-top:40px;font-size:1.3rem">About this rendering</h2>
+  <p class="prose" style="max-width:42rem">The English text of the 81 chapters on this site is Silent Power's own spare rendering, written to be plain and easy to read aloud. It is not a word-for-word scholarly translation. Key Chinese words, like <a href="/glossary/te/">te</a>, <a href="/glossary/wu-wei/">wu wei</a> and <a href="/glossary/ziran/">ziran</a>, are explained in the glossary, and every chapter quote in the journal and glossary comes from this rendering. Wondering which translation to read? See <a href="/faq/">the FAQ</a>.</p>
   <h2 style="margin-top:40px;font-size:1.3rem">Jump to a chapter</h2>
   <div class="taogrid">{Array.from({length: TOTAL}, (_, i) => i + 1).map(n => have.has(n) ? <a href={`/tao/${n}/`}>{n}</a> : <span class="off">{n}</span>)}</div>
 </div></section>
