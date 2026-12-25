@@ -596,4 +596,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-perfectionism/
 - https://silentpower.me/glossary/great-completion/ + /he/glossary/great-completion/
 - https://silentpower.me/glossary/the-great-vessel/ + /he/glossary/the-great-vessel/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-25 10:00 Asia/Jerusalem (post 485160821); EN on "The Dao" 17:00 (post 485160944). (Yochay's own ch-45 reel on "The Dao" at 10:00 and a HE reel at 18:00 were already scheduled; not touched.)
 **Idea for tomorrow:** speech and gossip (23 "to speak little is natural", 5, 56, 81; check overlap with those-who-know-do-not-speak and sincere-words), or the Tao Te Ching on rest between the years (check overlap with winter, burnout, new-year). Terms: the empty bowl (4), the valley spirit never dies (6), Cook Ding (Zhuangzi), the Tao Te Ching itself (Guodian, Mawangdui). Consider a "Which translation?" line on /he/tao/ intro and in llms-base.txt.
