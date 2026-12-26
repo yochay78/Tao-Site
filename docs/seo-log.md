@@ -611,3 +611,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-speech/
 - https://silentpower.me/glossary/great-eloquence/ + /he/glossary/great-eloquence/
 - https://silentpower.me/glossary/tao-te-ching/ + /he/glossary/tao-te-ching/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-26 10:00 Asia/Jerusalem (post 486359766); EN on "The Dao" 17:00 (post 486359958). (Yochay's own posts at 08:00 / 18:00 / 18:30 on both brands were already scheduled; not touched.)
+**Idea for tomorrow:** the Tao Te Ching on rest between the years / slowing down at year's end (check overlap with winter, burnout, new-year), or on acceptance ("accepting what is": ch 13, 22, 29, 58, 78; check overlap with letting-go-of-control and fortune-and-misfortune). Terms: Cook Ding (Zhuangzi ch 3), true person (zhenren, Zhuangzi), the empty bowl (4; check overlap with emptiness). Consider linking /glossary/tao-te-ching/ from the home page and /faq/ "What is the Tao Te Ching?" answer (EN + HE).
