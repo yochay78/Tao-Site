@@ -6,8 +6,8 @@ description: "What does \"true words are not beautiful, beautiful words are not 
 short: "Sincere words (xin yan) are the plain, trustworthy words of chapter 81: \"True words are not beautiful. Beautiful words are not true.\" The Tao Te Ching trusts simple, honest speech over polish, flattery and argument."
 order: 50
 chapters: [81, 8, 17, 56, 2]
-related: ["trust", "teaching-without-words", "not-contending", "pu", "favor-and-disgrace", "not-knowing"]
-journal: ["tao-te-ching-on-trust", "tao-te-ching-on-what-others-think", "those-who-know-do-not-speak", "tao-te-ching-on-generosity", "tao-te-ching-on-friendship"]
+related: ["trust", "teaching-without-words", "not-contending", "pu", "favor-and-disgrace", "not-knowing", "great-eloquence"]
+journal: ["tao-te-ching-on-trust", "tao-te-ching-on-what-others-think", "those-who-know-do-not-speak", "tao-te-ching-on-generosity", "tao-te-ching-on-friendship", "tao-te-ching-on-speech"]
 faq:
   - q: "What does \"true words are not beautiful\" mean?"
     a: "It is the first line of chapter 81, the last chapter of the Tao Te Ching: \"True words are not beautiful. Beautiful words are not true.\" Honest words are often plain and sometimes uncomfortable; words made to please are often hollow. The line asks you to trust substance over polish."
@@ -17,7 +17,7 @@ faq:
     a: "Not exactly. The point is that beauty is not proof of truth. Flattery, sales talk and clever arguments can sound lovely and still mislead. The Tao Te Ching itself is short and plain, and that is part of its strength."
   - q: "How does chapter 81 connect to arguing?"
     a: "The next lines say: \"The good do not argue. Those who argue are not good.\" Sincere words are said once and plainly. They do not need to win a debate. This links to not-contending, the book's teaching of not competing."
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 **The last chapter begins with words**
 

@@ -6,8 +6,8 @@ description: "What does \"great completion seems lacking\" (often rendered \"gre
 short: "Great completion seems lacking (da cheng ruo que, 大成若缺) is the first line of Tao Te Ching chapter 45: \"Great completion seems lacking, yet its use never wears out.\" It means that real wholeness does not look perfect from outside; like an empty bowl, it seems to be missing something, and that is why it keeps being useful."
 order: 77
 chapters: [45, 41, 22, 4, 15]
-related: ["the-great-vessel", "emptiness", "bend-and-be-whole", "standing-on-tiptoe", "knowing-when-to-stop", "the-great-image", "useful-and-useless"]
-journal: ["tao-te-ching-on-perfectionism"]
+related: ["the-great-vessel", "emptiness", "bend-and-be-whole", "standing-on-tiptoe", "knowing-when-to-stop", "the-great-image", "useful-and-useless", "great-eloquence"]
+journal: ["tao-te-ching-on-perfectionism", "tao-te-ching-on-speech"]
 faq:
   - q: "What does \"great completion seems lacking\" mean?"
     a: "It is the first line of chapter 45. The deepest kind of completeness does not look finished or flawless from outside. It seems to lack something, \"yet its use never wears out.\" What looks perfect is often closed and brittle; what looks a little lacking still has room to be used."
@@ -17,7 +17,7 @@ faq:
     a: "The chapter continues in the same pattern: \"Great fullness seems empty,\" \"Great straightness seems bent. Great skill seems clumsy. Great eloquence seems stammering.\" It ends with \"Calm and quiet set the world right.\""
   - q: "What does it teach about perfectionism?"
     a: "That chasing a flawless surface misses the point. Real quality often looks plain, worn or unfinished, and it lasts. Chapter 9 adds the warning: \"Fill a cup to the brim and it is better to stop.\" We wrote about this in the article on perfectionism."
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 **The line**
 

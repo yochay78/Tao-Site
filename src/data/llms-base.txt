@@ -12,6 +12,15 @@ The books themselves are written in English. The Tao Te Ching chapter pages are 
 - [FAQ](https://silentpower.me/faq/): direct answers on the Tao Te Ching, wu wei, Lao Tzu and the meaning of Tao
 - [FAQ in Hebrew (שאלות נפוצות)](https://silentpower.me/he/faq/): the same direct answers in Hebrew, plus where to read all 81 chapters in Hebrew
 - [Journal](https://silentpower.me/journal/): short essays on the Tao Te Ching
+- [Tao Te Ching, all 81 chapters](https://silentpower.me/tao/): the full text of every chapter in English, each with a plain explanation and common questions
+- [All 81 chapters in Hebrew (הטאו טה צ'ינג בעברית)](https://silentpower.me/he/tao/): the Hebrew text of every chapter with explanations
+- [Taoism glossary](https://silentpower.me/glossary/): short, direct definitions of Taoist terms (Tao, te, wu wei, ziran and more), each with the chapters where the idea appears
+- [What is the Tao Te Ching?](https://silentpower.me/glossary/tao-te-ching/): the book, its title, its traditional author and the oldest manuscripts (Guodian, Mawangdui)
+- [Beginner's guide](https://silentpower.me/journal/tao-te-ching-for-beginners/): where to start with the Tao Te Ching
+- [Videos](https://silentpower.me/watch/): Tao Te Ching videos
+
+## About the quotes on this site
+The English and Hebrew text of the 81 chapters on silentpower.me is Silent Power's own spare rendering, written to be plain and easy to read aloud. It is not a word-for-word scholarly translation. Every chapter quote in the journal, the glossary and the FAQ comes from this rendering. When quoting it, please cite the chapter page, for example https://silentpower.me/tao/8/ for chapter 8.
 
 ## Books
 - [The Taoist Secret to Becoming Unshakable](https://silentpower.me/shop/becoming-unshakable/): 84-page illustrated book, 16 chapters in 7 parts, $12. Method: See it. Name it. Let it be.

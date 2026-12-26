@@ -7,7 +7,7 @@ short: "The bellows is an image from chapter 5 of the Tao Te Ching: \"Between he
 order: 70
 chapters: [5, 4, 6, 11, 45]
 related: ["emptiness", "straw-dogs", "heaven", "the-valley", "qi"]
-journal: ["silence-and-stillness-tao", "those-who-know-do-not-speak", "tao-te-ching-on-burnout"]
+journal: ["silence-and-stillness-tao", "those-who-know-do-not-speak", "tao-te-ching-on-burnout", "tao-te-ching-on-speech"]
 faq:
   - q: "What does the bellows mean in the Tao Te Ching?"
     a: "It is a picture of the world as an empty space that keeps giving. A bellows has nothing inside, and that is exactly why air can rush out of it. Chapter 5 says: \"Empty, yet it never runs dry. Move it, and more comes out.\""
@@ -17,7 +17,7 @@ faq:
     a: "Both images are in chapter 5. The straw dogs show that heaven and earth \"are not sentimental\": they do not hold on to anything. The bellows shows the other side: because nothing is held, the movement never stops."
   - q: "What does \"words wear out\" mean in chapter 5?"
     a: "It is the chapter's closing advice: \"Words wear out. Better to keep to the center.\" The more we talk and push, the more we empty ourselves in the wrong way. Keeping to the center is like letting the bellows rest between breaths."
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 **The image**
 

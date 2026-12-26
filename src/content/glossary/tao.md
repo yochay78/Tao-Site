@@ -6,7 +6,7 @@ description: "What is the Tao? A plain definition of the central idea of Taoism 
 short: "The Tao is the nameless source and natural flow of everything. The Tao Te Ching says it cannot be fully put into words: \"The Tao that can be spoken is not the lasting Tao.\""
 order: 1
 chapters: [1, 25, 32, 42, 51]
-related: ["te", "wu-wei", "ziran", "pu"]
+related: ["te", "wu-wei", "ziran", "pu", "tao-te-ching"]
 journal: ["tao-te-ching-for-beginners", "those-who-know-do-not-speak"]
 faq:
   - q: "What does the word Tao mean?"
@@ -17,7 +17,7 @@ faq:
     a: "The Tao Te Ching does not describe the Tao as a person or a god who judges. It describes something formless that gives birth to all things, nurtures them and does not possess them (chapter 51)."
   - q: "How do you follow the Tao in daily life?"
     a: "By forcing less and noticing more: acting in step with how things already move (wu wei), keeping things simple, and returning to stillness. Chapter 25 ends: the Tao follows what is so of itself."
-updated: 2026-11-20
+updated: 2026-12-26
 ---
 **A word for what has no name**
 
