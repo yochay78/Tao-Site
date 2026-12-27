@@ -26,6 +26,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['tao-te-ching-on-loneliness', 'Loneliness', 'בדידות'],
     ['tao-te-ching-on-burnout', 'Burnout', 'שחיקה'],
     ['tao-te-ching-on-change', 'Change', 'שינוי'],
+    ['tao-te-ching-on-acceptance', 'Acceptance', 'קבלה'],
     ['starting-over-tao', 'Starting over', 'להתחיל מחדש'],
     ['tao-te-ching-on-aging', 'Aging', 'הזדקנות'],
   ] },

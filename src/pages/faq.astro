@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { site } from '../data/site';
 const faqs = [
-  { q: 'What is the Tao Te Ching?', a: 'The Tao Te Ching is an ancient Chinese text of 81 short chapters, traditionally attributed to Lao Tzu (Laozi), on the Tao (literally "path") and te (its power in action). It is the founding text of Taoism, and one of the most translated books in the world.', more: 'It does not argue, it points. It speaks in images of water, valleys and empty bowls, and it often says the opposite of what we expect: the soft overcomes the hard, and doing less gets more done.', link: ['/tao/', 'Read all 81 chapters'] },
+  { q: 'What is the Tao Te Ching?', a: 'The Tao Te Ching is an ancient Chinese text of 81 short chapters, traditionally attributed to Lao Tzu (Laozi), on the Tao (literally "path") and te (its power in action). It is the founding text of Taoism, and one of the most translated books in the world.', more: 'It does not argue, it points. It speaks in images of water, valleys and empty bowls, and it often says the opposite of what we expect: the soft overcomes the hard, and doing less gets more done.', link: ['/tao/', 'Read all 81 chapters'], link2: ['/glossary/tao-te-ching/', 'The book itself: title, author, oldest manuscripts'] },
   { q: 'What is wu wei?', a: 'Wu wei means effortless action: acting in accordance with the natural flow of things instead of forcing them. It does not mean doing nothing.', more: 'Think of the river that wears down stone without trying. Wu wei is the opposite of passivity and the opposite of struggle. You still act, but you stop pushing against reality.', link: ['/glossary/wu-wei/', 'Wu wei in the Taoism glossary'] },
   { q: 'Who was Lao Tzu?', a: 'Lao Tzu (Laozi, "the Old Master") is the traditional author of the Tao Te Ching, said to have lived in China around the 6th century BCE. Whether he was one man, or a name given to a body of wisdom, is debated by scholars.', more: 'The text matters more than the biography. Even the legend says he wrote it only because a gatekeeper asked him to, as he left the world behind.', link: ['/glossary/lao-tzu/', 'Lao Tzu in the Taoism glossary'] },
   { q: 'What does "Tao" mean?', a: 'Tao (Dao) literally means "path": the underlying process by which everything arises and moves. The first line of the book says "The Tao that can be spoken is not the lasting Tao," so it points at something words cannot hold.', more: 'It is not a god to be pleased. It is closer to the way a seed becomes a tree: nobody forces it.', link: ['/glossary/tao/', 'The Tao in the Taoism glossary'] },
@@ -25,7 +25,7 @@ const ld = [
 <h2 style="font-size:1.5rem;margin-top:2rem">{f.q}</h2>
 <p><strong>{f.a}</strong></p>
 {f.more && <p>{f.more}</p>}
-{f.link && <p><a href={f.link[0]}>{f.link[1]} →</a></p>}
+{f.link && <p><a href={f.link[0]}>{f.link[1]} →</a>{f.link2 && <> · <a href={f.link2[0]}>{f.link2[1]} →</a></>}</p>}
 </>)}
 <p style="margin-top:2rem"><a class="btn" href="/free/" data-track="faq_cta">Get the free book →</a> <a class="btn ghost" href={site.youtubeChannel} rel="noopener">Watch on YouTube</a></p>
 </div></section></Base>

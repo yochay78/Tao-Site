@@ -6,7 +6,7 @@ description: "Who was Zhuangzi (Chuang Tzu)? A short guide to the second classic
 short: "Zhuangzi (Chuang Tzu) was a Chinese thinker of the 4th century BCE, and also the name of the book linked to him. Together with the Tao Te Ching it is one of the two founding texts of Taoist philosophy, full of humor, stories and paradox."
 order: 8
 chapters: []
-related: ["lao-tzu", "wu-wei", "tao", "useful-and-useless", "butterfly-dream"]
+related: ["lao-tzu", "wu-wei", "tao", "useful-and-useless", "butterfly-dream", "cook-ding"]
 journal: ["stop-trying-to-be-so-effortful", "tao-te-ching-on-friendship", "tao-te-ching-on-sleep"]
 faq:
   - q: "What is the difference between the Zhuangzi and the Tao Te Ching?"
@@ -15,7 +15,7 @@ faq:
     a: "In a famous passage, Zhuangzi dreams he is a butterfly. When he wakes, he wonders whether he is Zhuangzi who dreamed of being a butterfly, or a butterfly now dreaming it is Zhuangzi."
   - q: "What is the story of the cook and the ox?"
     a: "A cook named Ding carves an ox so skillfully that his knife stays sharp for years, because he cuts through the natural spaces between the joints instead of hacking at bone. It is a classic picture of wu wei."
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 **The second great voice of Taoism**
 

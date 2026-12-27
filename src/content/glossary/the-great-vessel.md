@@ -6,7 +6,7 @@ description: "What does \"the great vessel is slow to finish\" (da qi wan cheng)
 short: "The great vessel is slow to finish (da qi wan cheng, 大器晚成) is a line from Tao Te Ching chapter 41. It means that what is truly great takes a long time to be completed, and may look unfinished for a long while. In Chinese it later became a common saying for people who bloom late."
 order: 78
 chapters: [41, 45, 63, 64, 15]
-related: ["great-completion", "the-great-image", "beginning-small", "the-valley", "pu", "standing-on-tiptoe"]
+related: ["great-completion", "the-great-image", "beginning-small", "the-valley", "pu", "standing-on-tiptoe", "the-sacred-vessel"]
 journal: ["tao-te-ching-on-perfectionism", "patience-tao"]
 faq:
   - q: "What does \"the great vessel is slow to finish\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Scholars note that one of the old silk manuscripts found at Mawangdui has a slightly different character in this line, which some read as \"the great vessel is never finished.\" Either way, the point is the same: greatness is not quick or complete."
   - q: "How does this help with impatience or perfectionism?"
     a: "It gives permission to be unfinished. A life, a craft or a relationship is a great vessel still being shaped. Chapter 63 adds: \"The greatest things begin as small.\" We wrote about this in the articles on patience and perfectionism."
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 **The line**
 

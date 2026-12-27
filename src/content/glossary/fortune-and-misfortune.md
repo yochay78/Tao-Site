@@ -7,7 +7,7 @@ short: "Fortune and misfortune (禍福, huo fu) in the Tao Te Ching are not oppo
 order: 43
 chapters: [58, 2, 13, 22]
 related: ["yin-and-yang", "returning", "no-fixed-mind", "contentment", "constancy", "softness", "favor-and-disgrace"]
-journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-happiness", "tao-te-ching-on-change", "tao-te-ching-on-grief"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-happiness", "tao-te-ching-on-change", "tao-te-ching-on-grief", "tao-te-ching-on-acceptance"]
 faq:
   - q: "What does \"Disaster is where happiness leans\" mean?"
     a: "It is from chapter 58. Good and bad fortune are bound together: inside a misfortune something good may already be growing, and inside good luck something hard may be hiding. The chapter adds: \"Who knows where it ends? There is no fixed rule.\""
@@ -17,7 +17,7 @@ faq:
     a: "Not exactly. Chapter 58 does not promise that every loss is a hidden gift. It says we rarely know the end of the story, so judging each event as final good or final bad is too early."
   - q: "How does this connect to the rest of the Tao Te Ching?"
     a: "Chapter 2 says opposites \"lean on each other\" (\"High and low lean on each other\"). Chapter 13 warns that \"Favor and disgrace both bring fear.\" Chapter 22 shows the turn in action: \"Bend, and you will be whole.\""
-updated: 2026-12-11
+updated: 2026-12-27
 ---
 **Two words that belong together**
 
