@@ -625,4 +625,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-acceptance/
 - https://silentpower.me/glossary/the-sacred-vessel/ + /he/glossary/the-sacred-vessel/
 - https://silentpower.me/glossary/cook-ding/ + /he/glossary/cook-ding/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-27 10:00 Asia/Jerusalem (post 487721923); EN on "The Dao" 17:00 (post 487722085). (Yochay's own reels at 10:00 / 18:00 on "The Dao" and 18:00 on "דרך הטאו" were already scheduled; not touched.)
 **Idea for tomorrow:** the Tao Te Ching on rest between the years / slowing down at year's end (check overlap with winter, burnout, new-year, sleep), or on resilience ("bouncing back": ch 76, 78, 22, 43; check overlap with why-the-weakest-wins). Terms: true person (zhenren), the empty bowl (4), become one with loss (23). Consider adding "Acceptance" to the beginner's guide's further-reading list.
