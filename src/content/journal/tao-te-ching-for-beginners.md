@@ -2,7 +2,7 @@
 title: "The Tao Te Ching for Beginners: Where to Start"
 description: "A short, plain guide to the Tao Te Ching: what it is, why it feels strange at first, and a gentle way to begin reading it."
 date: 2026-10-24
-chapter: "Tao Te Ching, a first reading"
+chapter: "Tao Te Ching, a first reading: chapters 1, 8, 11, 16 and 33"
 cta: stop-pushing
 faq:
   - q: "What is the Tao Te Ching?"
@@ -30,10 +30,24 @@ Three ideas carry most of the book:
 - **Wu wei**: acting in harmony with that movement instead of against it. Not laziness. Less friction.
 - **Softness as strength**: what yields tends to last, and what insists tends to break.
 
+(You can read more about each one in the glossary: [the Tao](/glossary/tao/), [wu wei](/glossary/wu-wei/) and [softness](/glossary/softness/).)
+
 **How to begin**
 
 Do not start at chapter 1 and push through. Read one chapter slowly, then put the book down. Notice what you resist and what you recognize. Read the same chapter again the next day. It will have changed, because you have.
 
-Pick a translation in plain language, and do not worry about getting it right. There is no exam. The book only asks that you pay attention.
+Pick a translation in plain language, and do not worry about getting it right. There is no exam. The book only asks that you pay attention. All 81 chapters are on this site [in English](/tao/), one by one.
+
+**Five chapters to start with**
+
+- [Chapter 1](/tao/1/): "The Tao that can be spoken is not the lasting Tao." The book's famous opening, on what words cannot hold.
+- [Chapter 8](/tao/8/): "The highest good is like water." The clearest picture of how the book wants us to live.
+- [Chapter 11](/tao/11/): "Something gives the form and Nothing gives the use." Why empty space matters.
+- [Chapter 16](/tao/16/): "Returning to the root is stillness." A chapter to read on a restless day.
+- [Chapter 33](/tao/33/): "Knowing yourself is light." Short, practical, and easy to carry around.
+
+**Where to go next**
+
+When a chapter speaks to you, the journal reads the book through everyday questions: [overthinking](/journal/how-to-stop-overthinking/), [acceptance](/journal/tao-te-ching-on-acceptance/), [purpose and the meaning of life](/journal/tao-te-ching-on-purpose/). And if a word puzzles you, the [Taoism glossary](/glossary/) explains it simply.
 
 If you want a first step that takes ten minutes, start with the short free book below.

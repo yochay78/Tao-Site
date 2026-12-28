@@ -7,7 +7,7 @@ short: "\"The usefulness of the useless\" (wu yong zhi yong) is a Taoist idea th
 order: 72
 chapters: [11, 4, 45, 5, 22]
 related: ["emptiness", "the-bellows", "zhuangzi", "pu", "wu-wei"]
-journal: ["tao-te-ching-on-friendship", "silence-and-stillness-tao", "tao-te-ching-on-work"]
+journal: ["tao-te-ching-on-friendship", "silence-and-stillness-tao", "tao-te-ching-on-work", "tao-te-ching-on-purpose"]
 faq:
   - q: "What does \"the usefulness of the useless\" mean?"
     a: "It means that things we dismiss as useless often hold something essential. The empty middle of a wheel, the hollow of a pot, a quiet hour with no task: they look like nothing, yet they make everything else work. The phrase itself comes from the Zhuangzi."
@@ -17,7 +17,7 @@ faq:
     a: "The Zhuangzi tells of a huge tree that a carpenter refused to cut because its wood was good for nothing. That night the tree came to him in a dream and said its uselessness was exactly what had let it grow so old. The chapter ends with the line that everyone knows the use of the useful, but no one knows the use of the useless."
   - q: "Does this mean it is good to be lazy?"
     a: "No. It means that not everything has to be measured by output. Rest, play and empty space have their own use. The idea frees you from proving your worth every minute, not from caring about anything."
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 **The empty middle**
 

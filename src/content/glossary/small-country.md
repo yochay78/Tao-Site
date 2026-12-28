@@ -7,7 +7,7 @@ short: "\"Small country, few people\" (小國寡民, xiao guo gua min) is the op
 order: 28
 chapters: [80, 46, 44, 19, 3]
 related: ["knowing-when-to-stop", "pu", "three-treasures", "wu-wei", "staying-low"]
-journal: ["simple-living-tao", "knowing-when-enough-is-enough"]
+journal: ["simple-living-tao", "knowing-when-enough-is-enough", "tao-te-ching-on-purpose"]
 faq:
   - q: "What does \"small country, few people\" mean in the Tao Te Ching?"
     a: "It is how chapter 80 begins: \"Let the country be small and the people few.\" It describes a simple, content community where people do not need more than they have. Most readers take it less as a political plan and more as a picture of a life that knows when it has enough."
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 80 says: \"Let them find their food sweet, their clothes lovely, their homes peaceful, their customs a joy.\" Nothing in that list is luxurious. The sweetness comes from contentment, the same idea as chapter 46: \"To know that enough is enough is always enough.\""
   - q: "Why do the people in chapter 80 never visit their neighbors?"
     a: "The chapter ends: neighboring countries are within sight and earshot, \"and people grow old and die without ever visiting one another.\" It is not about being unfriendly. It describes people so at home where they are that they feel no restless need to be somewhere else."
-updated: 2026-11-30
+updated: 2026-12-28
 ---
 **A picture, not a program**
 

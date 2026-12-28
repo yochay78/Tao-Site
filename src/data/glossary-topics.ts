@@ -3,7 +3,7 @@
 // A slug missing here still shows in the full list below the block.
 export const glossaryTopics: { en: string; he: string; items: string[] }[] = [
   { en: 'The basics', he: 'היסודות', items: ['tao', 'te', 'wu-wei', 'ziran', 'yin-and-yang', 'pu', 'qi', 'three-treasures', 'emptiness', 'useful-and-useless'] },
-  { en: 'People, books and schools', he: 'אנשים, ספרים ואסכולות', items: ['tao-te-ching', 'lao-tzu', 'zhuangzi', 'the-nameless', 'i-ching', 'confucianism', 'butterfly-dream', 'cook-ding'] },
+  { en: 'People, books and schools', he: 'אנשים, ספרים ואסכולות', items: ['tao-te-ching', 'lao-tzu', 'zhuangzi', 'the-nameless', 'i-ching', 'confucianism', 'butterfly-dream', 'cook-ding', 'zhenren', 'frog-in-the-well'] },
   { en: 'How the Tao moves', he: 'איך הטאו נע', items: ['returning', 'when-the-tao-is-lost', 'the-tao-flows-everywhere', 'honoring-the-tao', 'the-one', 'the-mother', 'the-mystery', 'heaven', 'net-of-heaven', 'myriad-things', 'constancy', 'the-great-image', 'fortune-and-misfortune', 'dark-virtue'] },
   { en: 'Images from the book', he: 'דימויים מהספר', items: ['water', 'the-great-vessel', 'the-sacred-vessel', 'the-valley', 'the-infant', 'muddy-water', 'straw-dogs', 'the-bellows', 'heavy-root', 'deep-roots', 'the-whirlwind', 'the-great-road', 'standing-on-tiptoe', 'left-half-of-the-tally'] },
   { en: 'Living quietly', he: 'לחיות בשקט', items: ['stillness', 'great-completion', 'contentment', 'knowing-when-to-stop', 'restraint', 'free-of-desire', 'dropping-every-day', 'rare-treasures', 'favor-and-disgrace', 'not-knowing', 'clarity', 'self-mastery', 'cultivate-virtue', 'standing-alone', 'beginning-small', 'stepping-back', 'followers-of-life'] },

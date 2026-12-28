@@ -58,6 +58,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['tao-te-ching-on-perfectionism', 'Perfectionism', 'פרפקציוניזם'],
     ['tao-te-ching-on-humility', 'Humility', 'ענווה'],
     ['journey-of-a-thousand-miles', 'The first step', 'הצעד הראשון'],
+    ['tao-te-ching-on-purpose', 'Purpose and meaning', 'תכלית ומשמעות'],
     ['tao-te-ching-on-new-year', 'New Year\'s resolutions', 'החלטות לשנה החדשה'],
   ] },
 ];

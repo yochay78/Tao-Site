@@ -7,7 +7,7 @@ short: "Honoring the Tao (zun dao gui de, 尊道貴德) is chapter 51's phrase \
 order: 75
 chapters: [51, 62, 34, 21, 39]
 related: ["tao", "te", "dark-virtue", "the-mother", "the-tao-flows-everywhere", "contentment", "ziran"]
-journal: ["tao-te-ching-on-gratitude", "tao-te-ching-on-generosity", "tao-te-ching-on-parenting"]
+journal: ["tao-te-ching-on-gratitude", "tao-te-ching-on-generosity", "tao-te-ching-on-parenting", "tao-te-ching-on-purpose"]
 faq:
   - q: "What does \"all things honor the Tao and prize virtue\" mean?"
     a: "It is from chapter 51. The Tao gives birth to all things and virtue (te) nurtures them, so all things honor the Tao and prize virtue. It means every living thing quietly depends on and respects the source of its life, the way a plant turns toward light."
@@ -17,7 +17,7 @@ faq:
     a: "No. The same chapter says the Tao \"gives birth and does not possess. Acts and does not depend. Leads and does not rule.\" Chapter 34 says it \"does its work and claims no name.\" The Tao asks for nothing. The honor comes from the side of those who receive."
   - q: "How is this connected to gratitude?"
     a: "Honoring the Tao is the Tao Te Ching's closest idea to gratitude: seeing how much you receive that you did not make, and respecting it without being told to. We wrote about this in the article on gratitude."
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 **The phrase**
 
