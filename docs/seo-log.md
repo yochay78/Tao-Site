@@ -640,3 +640,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-purpose/
 - https://silentpower.me/glossary/zhenren/ + /he/glossary/zhenren/
 - https://silentpower.me/glossary/frog-in-the-well/ + /he/glossary/frog-in-the-well/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-28 10:00 Asia/Jerusalem (post 489324999); EN on "The Dao" 17:00 (post 489325265). (Yochay's own reels at 08:00 / 18:00 on "The Dao" and 18:00 on "דרך הטאו" were already scheduled; not touched.)
+**Idea for tomorrow:** the Tao Te Ching on rest between the years / slowing down at year's end (check overlap with winter, burnout, new-year, sleep), or on resilience (76, 78, 43; check overlap with why-the-weakest-wins and acceptance), or on regret / the past (check overlap with forgiveness, acceptance). Terms: the valley spirit never dies (6; check overlap with the-valley), become one with loss (23), the empty bowl (4). Consider a "Start here" chapter list on /tao/ and /he/tao/ like today's beginner's-guide block.
