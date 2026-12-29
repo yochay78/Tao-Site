@@ -653,3 +653,5 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-meditation/
 - https://silentpower.me/glossary/the-dark-mirror/ + /he/glossary/the-dark-mirror/
 - https://silentpower.me/glossary/sitting-and-forgetting/ + /he/glossary/sitting-and-forgetting/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-29 10:00 Asia/Jerusalem (post 491435033); EN on "The Dao" 17:00 (post 491435292). (No other posts were scheduled on either brand today.)
+**Idea for tomorrow:** the Tao Te Ching on breathing / the breath (ch 10, 6, 55, 5 bellows; check overlap with today's meditation and qi), or on resilience (76, 78, 43; check overlap with why-the-weakest-wins and acceptance), or on regret / the past (check overlap with forgiveness, acceptance). Terms: closing the openings (sai qi dui, ch 52/56), the valley spirit never dies (6; check overlap with the-valley), become one with loss (23). Consider adding "Meditation" to the beginner's guide "Where to go next" list.
