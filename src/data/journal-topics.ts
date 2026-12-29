@@ -13,6 +13,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
   { en: 'A quieter mind', he: 'ראש שקט יותר', items: [
     ['how-to-stop-overthinking', 'Overthinking', 'מחשבות יתר'],
     ['silence-and-stillness-tao', 'Silence and stillness', 'שקט ודממה'],
+    ['tao-te-ching-on-meditation', 'Meditation', 'מדיטציה'],
     ['letting-go-of-control-tao', 'Letting go of control', 'לשחרר שליטה'],
     ['patience-tao', 'Patience', 'סבלנות'],
     ['tao-te-ching-on-decision-making', 'Making decisions', 'קבלת החלטות'],

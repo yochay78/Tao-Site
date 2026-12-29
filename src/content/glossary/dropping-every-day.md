@@ -6,7 +6,7 @@ description: "What does \"in pursuit of the Tao, every day something is dropped\
 short: "\"Every day something is dropped\" is a line from chapter 48 of the Tao Te Ching. It contrasts two paths: learning, where every day something is added, and the Tao, where every day something is let go, \"less and less\" until you act without extra force."
 order: 69
 chapters: [48, 37, 64, 19, 33]
-related: ["wu-wei", "not-knowing", "pu", "free-of-desire", "emptiness"]
+related: ["wu-wei", "not-knowing", "pu", "free-of-desire", "emptiness", "sitting-and-forgetting"]
 journal: ["tao-te-ching-on-new-year", "simple-living-tao", "stop-trying-to-be-so-effortful"]
 faq:
   - q: "What does \"every day something is dropped\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "The chapter does not give a list. It goes \"less and less until you reach doing nothing,\" which is wu wei, acting without forcing. Other chapters name similar things to let go of, such as desire (ch 37) and cleverness (ch 19)."
   - q: "What does \"when nothing is done, nothing is left undone\" mean?"
     a: "It is the next line of chapter 48. When the extra effort is gone, the things that truly need doing still get done, often more easily. Chapter 37 says the same of the Tao: it \"does nothing, and yet nothing is left undone.\""
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 **Two directions**
 

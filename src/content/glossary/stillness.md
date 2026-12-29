@@ -6,8 +6,8 @@ description: "What does stillness (jing) mean in the Tao Te Ching? \"Hold fast t
 short: "Stillness (jing, 靜) is the Tao Te Ching's word for the calm that is left when things stop being stirred. Chapter 16 says \"Returning to the root is stillness,\" and chapter 26 says \"The still is the master of the restless\": stillness is not weakness or doing nothing, but the root that steadies all movement."
 order: 73
 chapters: [16, 26, 45, 37, 15, 57, 61]
-related: ["returning", "heavy-root", "muddy-water", "emptiness", "clarity", "constancy", "wu-wei"]
-journal: ["tao-te-ching-on-sleep", "silence-and-stillness-tao", "how-to-stop-overthinking", "tao-te-ching-on-winter"]
+related: ["returning", "heavy-root", "muddy-water", "emptiness", "clarity", "constancy", "wu-wei", "the-dark-mirror"]
+journal: ["tao-te-ching-on-sleep", "silence-and-stillness-tao", "how-to-stop-overthinking", "tao-te-ching-on-winter", "tao-te-ching-on-meditation"]
 faq:
   - q: "What does stillness mean in the Tao Te Ching?"
     a: "It means the calm that remains when nothing is being stirred, in the mind or in the world. Chapter 16 says: \"Returning to the root is stillness.\" It is not a technique you add, but what is left when things go back to where they came from."
@@ -17,7 +17,7 @@ faq:
     a: "No. The Tao Te Ching links stillness with acting well. Chapter 45 says \"Stillness overcomes heat. Calm and quiet set the world right,\" and chapter 57 has the sage say \"I love stillness, and people set themselves right.\" Stillness is the place good action comes from, much like wu wei."
   - q: "How can I practice stillness in daily life?"
     a: "Start small: a few slow breaths before answering, a pause between tasks, or reading one short chapter before sleep. Chapter 15 asks, \"Who can wait in the mud until the water clears?\" Practice is mostly that: not stirring, and letting things settle by themselves."
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 **The word**
 

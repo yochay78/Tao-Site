@@ -16,6 +16,15 @@ const ld = [
   <div class="label">Tao Te Ching</div>
   <h1 style="font-size:clamp(2.2rem,6vw,4rem)">Chapter by chapter.</h1>
   <p class="lede">Eighty-one short chapters. Each one with the full text, a plain explanation, a short video and the questions people ask most. Key ideas are explained in the <a href="/glossary/">Taoism glossary</a>, and the <a href="/journal/">journal</a> applies them to everyday life. New to the book? Start with <a href="/journal/tao-te-ching-for-beginners/">the beginner's guide</a>.</p>
+  <h2 style="margin-top:32px;font-size:1.3rem">Start here: five chapters</h2>
+  <ul class="prose" style="max-width:42rem">
+    <li><a href="/tao/1/">Chapter 1</a>: "The Tao that can be spoken is not the lasting Tao." The famous opening, on what words cannot hold.</li>
+    <li><a href="/tao/8/">Chapter 8</a>: "The highest good is like water." How the book wants us to live.</li>
+    <li><a href="/tao/11/">Chapter 11</a>: "Something gives the form and Nothing gives the use." Why empty space matters.</li>
+    <li><a href="/tao/16/">Chapter 16</a>: "Returning to the root is stillness." For a restless day.</li>
+    <li><a href="/tao/33/">Chapter 33</a>: "Knowing yourself is light." Short and practical.</li>
+  </ul>
+  <h2 style="margin-top:32px;font-size:1.3rem">All 81 chapters</h2>
   <ol class="chlist prose" style="margin-top:24px;list-style:none;padding:0">{list.map(([k, v]) => <li><a href={`/tao/${k}/`}>Chapter {k}: {v.title}</a></li>)}</ol>
   <h2 style="margin-top:40px;font-size:1.3rem">About this rendering</h2>
   <p class="prose" style="max-width:42rem">The English text of the 81 chapters on this site is Silent Power's own spare rendering, written to be plain and easy to read aloud. It is not a word-for-word scholarly translation. Key Chinese words, like <a href="/glossary/te/">te</a>, <a href="/glossary/wu-wei/">wu wei</a> and <a href="/glossary/ziran/">ziran</a>, are explained in the glossary, and every chapter quote in the journal and glossary comes from this rendering. Wondering which translation to read? See <a href="/faq/">the FAQ</a>. For the book itself, its title and its oldest manuscripts, see <a href="/glossary/tao-te-ching/">What is the Tao Te Ching?</a></p>

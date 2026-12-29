@@ -7,7 +7,7 @@ short: "Deep sameness (玄同 xuan tong) is the Tao Te Ching's name for the stat
 order: 35
 chapters: [56, 4, 22, 49]
 related: ["the-mystery", "staying-low", "not-contending", "the-nameless", "standing-alone", "softness"]
-journal: ["tao-te-ching-on-loneliness", "those-who-know-do-not-speak", "tao-te-ching-on-humility"]
+journal: ["tao-te-ching-on-loneliness", "those-who-know-do-not-speak", "tao-te-ching-on-humility", "tao-te-ching-on-meditation"]
 faq:
   - q: "What does \"join the dust\" mean in the Tao Te Ching?"
     a: "It comes from chapter 56: \"Soften the glare, join the dust. This is called deep sameness.\" It means blending with ordinary life and ordinary people instead of standing above them or needing to shine. Chapter 4 uses the same words for the Tao itself."
@@ -17,7 +17,7 @@ faq:
     a: "Chapter 56 says of the one in deep sameness: he \"cannot be drawn close, nor kept away. Cannot be helped, nor harmed. Cannot be honored, nor disgraced.\" Having no sharp edge and no need to stand out, he is not moved by flattery or rejection. That is why \"he is honored by the world.\""
   - q: "Does deep sameness mean losing your individuality?"
     a: "No. It means losing the glare, not the person. Chapter 22 says \"Not showing himself, he shines.\" You stay yourself, but without the constant need to be separate, special, or above others."
-updated: 2026-12-04
+updated: 2026-12-29
 ---
 **The line**
 
