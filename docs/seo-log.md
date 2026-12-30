@@ -666,5 +666,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-regret/
 - https://silentpower.me/glossary/leaving-no-tracks/ + /he/glossary/leaving-no-tracks/
 - https://silentpower.me/glossary/closing-the-openings/ + /he/glossary/closing-the-openings/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2026-12-30 10:00 Asia/Jerusalem (post 493477826); EN on "The Dao" 17:00 (post 493478102). (Yochay's own reels/posts at 18:00 on "דרך הטאו" and 18:00 / 18:30 on "The Dao" were already scheduled; not touched.)
 **Idea for tomorrow:** New Year's Eve: the Tao Te Ching on endings and beginnings is covered (new-year, starting-over) — instead consider breathing / the breath (ch 10, 6, 55, 5; check overlap with meditation and qi), or resilience (76, 78, 43; check overlap with why-the-weakest-wins and acceptance). Terms: the valley spirit never dies (6; check overlap with the-valley), embracing the one (10/22), the empty bowl (4). Technical: now that articles have H2 ids, consider a small "On this page" list at the top of long articles, and add "Meditation" + "Regret" to the beginner's guide "Where to go next".
 
