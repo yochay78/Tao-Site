@@ -56,6 +56,7 @@ nav a:hover,nav a[aria-current]{color:var(--ink)}
 .video-card iframe{width:100%;aspect-ratio:16/9;border:0}
 .prose p,.prose li{max-width:65ch}
 .prose h2{margin-top:1.6em}
+.prose h2.sub{font-size:1.5rem;font-weight:600;line-height:1.25;margin:1.6em 0 .4em}
 footer.site{border-top:1px solid var(--line);padding:48px 0;font-size:.9rem;color:var(--ink-soft)}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
 footer a{margin-right:16px}

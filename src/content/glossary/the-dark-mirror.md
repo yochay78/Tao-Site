@@ -6,7 +6,7 @@ description: "What is the dark mirror in the Tao Te Ching? Chapter 10: \"Can you
 short: "The dark mirror is an image from chapter 10 of the Tao Te Ching: \"Can you clean the dark mirror until nothing stains it?\" It pictures the mind at its deepest and quietest: when nothing clouds it, it shows things as they are."
 order: 85
 chapters: [10, 16, 52, 56]
-related: ["clarity", "stillness", "the-mystery", "emptiness", "the-infant", "sitting-and-forgetting", "muddy-water"]
+related: ["clarity", "stillness", "the-mystery", "emptiness", "the-infant", "sitting-and-forgetting", "muddy-water", "closing-the-openings"]
 journal: ["tao-te-ching-on-meditation", "silence-and-stillness-tao", "how-to-stop-overthinking"]
 faq:
   - q: "What does \"clean the dark mirror\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "The traditional text has 玄覽 (xuan lan), often read as \"dark vision.\" The silk manuscripts found at Mawangdui have a character that many scholars read as \"mirror\" (鑒). Both readings point to the same idea: the mind seeing clearly when it is still."
   - q: "How is the dark mirror related to meditation?"
     a: "Chapter 10 sets it among other practice-like questions: holding body and soul as one, and breathing \"soft as a newborn child.\" Later Taoist meditation took this image to heart. The Zhuangzi says the perfect person uses the mind like a mirror, responding to things without holding on to them."
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 **An image from chapter 10**
 

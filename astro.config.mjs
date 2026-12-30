@@ -71,12 +71,47 @@ function addLastmod(item) {
   return item;
 }
 
+// ── Subheadings ─────────────────────────────────────────────────
+// Journal + glossary articles write subheadings as a line of bold text (**Heading**).
+// Render those lines as real <h2> elements (with an id) so search engines and AI readers
+// see the article's outline. Only a paragraph that is nothing but one bold run is changed.
+function rehypeBoldHeadings() {
+  const textOf = (n) => n.type === 'text' ? n.value : (n.children || []).map(textOf).join('');
+  return (tree, file) => {
+    const fp = String(file?.path || file?.history?.[0] || '').replace(/\\/g, '/');
+    if (!/src\/content\/(journal|journal-he|glossary|glossary-he)\//.test(fp)) return;
+    const used = new Set();
+    const walk = (node) => {
+      for (const child of node.children || []) {
+        if (child.type === 'element' && child.tagName === 'p') {
+          const kids = (child.children || []).filter(k => !(k.type === 'text' && !k.value.trim()));
+          const only = kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'strong' ? kids[0] : null;
+          if (only && (only.children || []).every(k => k.type === 'text')) {
+            const text = textOf(only).trim();
+            let id = text.toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '') || 'section';
+            let u = id, i = 2;
+            while (used.has(u)) u = `${id}-${i++}`;
+            used.add(u);
+            child.tagName = 'h2';
+            child.properties = { id: u, className: ['sub'] };
+            child.children = [{ type: 'text', value: text }];
+            continue;
+          }
+        }
+        if (child.children) walk(child);
+      }
+    };
+    walk(tree);
+  };
+}
+
 // Canonical domain is configurable: set SITE_URL in Render when a custom domain is connected.
 const site = process.env.SITE_URL || 'https://silent-power.onrender.com';
 export default defineConfig({
   site,
   // No i18n option: a plain sitemap (loc + lastmod only). Google could not read the version
   // with xhtml:link alternates; language alternates are still declared in each page's <head>.
+  markdown: { rehypePlugins: [rehypeBoldHeadings] },
   integrations: [sitemap({ filter: taoFilter, serialize: addLastmod })],
   redirects: {
     ...shortRedirects,

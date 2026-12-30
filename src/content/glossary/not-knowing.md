@@ -7,7 +7,7 @@ short: "Not-knowing is the Tao Te Ching's idea that the deepest understanding be
 order: 25
 chapters: [71, 48, 20, 64, 47]
 related: ["emptiness", "pu", "the-nameless", "tao", "confucianism", "no-fixed-mind", "teaching-without-words", "dropping-every-day", "frog-in-the-well"]
-journal: ["knowing-yourself-tao", "those-who-know-do-not-speak", "how-to-stop-overthinking", "tao-te-ching-on-decision-making", "tao-te-ching-on-purpose"]
+journal: ["knowing-yourself-tao", "those-who-know-do-not-speak", "how-to-stop-overthinking", "tao-te-ching-on-decision-making", "tao-te-ching-on-purpose", "tao-te-ching-on-regret"]
 faq:
   - q: "What does \"to know that you do not know is highest\" mean?"
     a: "It is the first line of chapter 71. It means that seeing the edge of your own knowledge is wiser than any amount of facts. The chapter goes on: \"Not to know that you do not know is sickness.\" The danger is not ignorance, but ignorance that thinks it already knows."
@@ -17,7 +17,7 @@ faq:
     a: "They are often compared, and the spirit is close: both begin with honesty about one's limits. But they come from different worlds. Socrates used not-knowing to start questioning. The Tao Te Ching uses it to quiet the mind and return to what is simple, like the uncarved block."
   - q: "How do you practice not-knowing?"
     a: "Notice how often you are sure, about people, about what will happen, about what something means. Try saying \"I don't know yet\" and waiting. Chapter 64 says the sage \"learns not to learn, and returns to what others have passed.\" Often the answer is in what you overlooked because you were sure."
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 **The highest knowing**
 

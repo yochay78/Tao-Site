@@ -6,7 +6,7 @@ description: "מה זה וו־ויי? הגדרה פשוטה לרעיון הטא�
 short: "וו־ויי פירושו ״אי עשייה״ או ״פעולה בלי מאמץ״: לפעול בלי לכפות, לעשות את מה שהרגע מבקש ואז לעצור. פרק 37 אומר שהטאו אינו עושה דבר, ובכל זאת שום דבר לא נשאר בלי להיעשות."
 order: 3
 chapters: [2, 37, 48, 63, 64]
-related: ["tao", "ziran", "te", "beginning-small", "self-mastery", "teaching-without-words", "cooking-a-small-fish", "dropping-every-day", "cook-ding"]
+related: ["tao", "ziran", "te", "beginning-small", "self-mastery", "teaching-without-words", "cooking-a-small-fish", "dropping-every-day", "cook-ding", "leaving-no-tracks"]
 journal: ["stop-trying-to-be-so-effortful", "tao-te-ching-on-leadership", "journey-of-a-thousand-miles", "simple-living-tao", "patience-tao", "tao-te-ching-on-burnout", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "letting-go-of-control-tao", "tao-te-ching-on-work", "tao-te-ching-on-new-year"]
 faq:
   - q: "מה הפירוש המילולי של וו־ויי?"
@@ -17,7 +17,7 @@ faq:
     a: "פרק 63 נותן אחת: לעשות את הגדול כשהוא עוד קטן, ולתכנן את הקשה כשהוא עוד קל. לטפל בבעיה מוקדם ובעדינות, לפני שהיא צריכה כוח, זה וו־ויי."
   - q: "איך מתרגלים וו־ויי?"
     a: "כשאתה שם לב שאתה דוחף, שאל מה היה קורה אם היית דוחף בחצי כוח. שים לב איזה מאמץ באמת מזיז משהו, ושחרר את השאר."
-updated: 2026-12-27
+updated: 2026-12-30
 ---
 **לא לעשות, או לא לכפות?**
 

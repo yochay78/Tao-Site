@@ -6,7 +6,7 @@ description: "What is the story of Cook Ding? The famous Taoist story from the Z
 short: "Cook Ding is the cook in a famous story from the Zhuangzi, chapter 3. He carves an ox so smoothly that it looks like a dance, and his knife stays sharp for nineteen years, because he never cuts against bone: he follows the natural gaps. It is the classic picture of wu wei, acting with the grain of things."
 order: 82
 chapters: []
-related: ["zhuangzi", "wu-wei", "the-sacred-vessel", "butterfly-dream", "useful-and-useless", "softness"]
+related: ["zhuangzi", "wu-wei", "the-sacred-vessel", "butterfly-dream", "useful-and-useless", "softness", "leaving-no-tracks"]
 journal: ["tao-te-ching-on-acceptance", "stop-trying-to-be-so-effortful", "tao-te-ching-on-work"]
 faq:
   - q: "What is the story of Cook Ding?"
@@ -17,7 +17,7 @@ faq:
     a: "No. The story is in the Zhuangzi, chapter 3, the chapter often titled \"The Secret of Caring for Life\" or \"Nourishing the Lord of Life.\" The Tao Te Ching has no stories. But the idea is close to its chapter 27, \"A good walker leaves no track,\" and chapter 45, \"Great skill seems clumsy.\""
   - q: "What does Cook Ding do when he reaches a hard place?"
     a: "This is the quiet heart of the story. When he comes to a tangled spot, he sees the difficulty, becomes careful, looks closely, slows down and moves the knife only slightly, until the part falls away. Even the master does not rush the hard places."
-updated: 2026-12-27
+updated: 2026-12-30
 ---
 **The story**
 
