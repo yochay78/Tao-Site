@@ -6,7 +6,7 @@ description: "מה פירוש ״כשהמלאכה נגמרה, נסוגים״ בט
 short: "הנסיגה (功遂身退 גוֹנְג סוּי שֶׁן טוּי) היא התורה של הטאו טה צ'ינג שכאשר משימה הושלמה, מרפים ממנה במקום להישאר לשמור עליה או לקחת עליה קרדיט. פרק 9: ״כשהמלאכה נגמרה, נסוגים. זו דרך השמים.״"
 order: 33
 chapters: [9, 2, 7, 17, 77]
-related: ["knowing-when-to-stop", "wu-wei", "staying-low", "the-nameless", "heaven", "emptiness", "standing-on-tiptoe"]
+related: ["knowing-when-to-stop", "wu-wei", "staying-low", "the-nameless", "heaven", "emptiness", "standing-on-tiptoe", "heaven-and-earth-endure"]
 journal: ["tao-te-ching-on-money", "tao-te-ching-on-burnout", "tao-te-ching-on-leadership", "tao-te-ching-on-humility", "tao-te-ching-on-success", "tao-te-ching-on-work", "tao-te-ching-on-regret"]
 faq:
   - q: "מה פירוש ״כשהמלאכה נגמרה, נסוגים״?"
@@ -17,7 +17,7 @@ faq:
     a: "לא בהכרח. יש קוראים שמבינים את פרק 9 כעצה לעזוב תפקיד רם בזמן הנכון, ופרשנויות מסורתיות רבות קוראות אותו כך. אבל זה נכון לכל משימה: לסיים את מה שעליך לעשות, ואז להרפות ממנו, במקום למלא את הכוס מעבר לשפה."
   - q: "למה מי שנסוג לא מפסיד דבר?"
     a: "פרק 2 נותן את הפרדוקס: ״ומפני שאינו נשאר, היא לא עוזבת אותו.״ פרק 7 מוסיף: ״מרפים מהעצמי, והעצמי נשאר.״ את מה שאינך אוחז בו אי אפשר לקחת ממך."
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 **השורה**
 

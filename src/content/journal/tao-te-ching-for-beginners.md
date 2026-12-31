@@ -48,6 +48,6 @@ Pick a translation in plain language, and do not worry about getting it right. T
 
 **Where to go next**
 
-When a chapter speaks to you, the journal reads the book through everyday questions: [overthinking](/journal/how-to-stop-overthinking/), [acceptance](/journal/tao-te-ching-on-acceptance/), [purpose and the meaning of life](/journal/tao-te-ching-on-purpose/). And if a word puzzles you, the [Taoism glossary](/glossary/) explains it simply.
+When a chapter speaks to you, the journal reads the book through everyday questions: [overthinking](/journal/how-to-stop-overthinking/), [acceptance](/journal/tao-te-ching-on-acceptance/), [purpose and the meaning of life](/journal/tao-te-ching-on-purpose/), [meditation](/journal/tao-te-ching-on-meditation/), [regret](/journal/tao-te-ching-on-regret/), [resilience in hard times](/journal/tao-te-ching-on-resilience/). And if a word puzzles you, the [Taoism glossary](/glossary/) explains it simply.
 
 If you want a first step that takes ten minutes, start with the short free book below.

@@ -6,7 +6,7 @@ description: "What does \"when the work is done, step back\" mean in the Tao Te 
 short: "Stepping back (功遂身退 gong sui shen tui) is the Tao Te Ching's teaching that when a task is complete, you let it go instead of staying to guard it or take credit. Chapter 9: \"When the work is done, step back. Such is the way of heaven.\""
 order: 33
 chapters: [9, 2, 7, 17, 77]
-related: ["knowing-when-to-stop", "wu-wei", "staying-low", "the-nameless", "heaven", "emptiness", "standing-on-tiptoe"]
+related: ["knowing-when-to-stop", "wu-wei", "staying-low", "the-nameless", "heaven", "emptiness", "standing-on-tiptoe", "heaven-and-earth-endure"]
 journal: ["tao-te-ching-on-money", "tao-te-ching-on-burnout", "tao-te-ching-on-leadership", "tao-te-ching-on-humility", "tao-te-ching-on-success", "tao-te-ching-on-work", "tao-te-ching-on-regret"]
 faq:
   - q: "What does \"when the work is done, step back\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "Not necessarily. Some readers take chapter 9 as advice to leave a high position at the right time, and many traditional commentaries read it that way. But it applies to every task: finish what is yours to do, then let go of it, instead of filling the cup past the brim."
   - q: "Why does the one who steps back not lose anything?"
     a: "Chapter 2 gives the paradox: \"Because he does not stay, it never leaves him.\" Chapter 7 adds: \"Let go of self, and the self remains.\" What you do not grasp cannot be taken from you."
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 **The line**
 

@@ -6,7 +6,7 @@ description: "מה פירוש ״האסון הוא המקום שהאושר נשע
 short: "מזל ואסון (禍福, חוּאוֹ פוּ) בטאו טה צ'ינג אינם הפכים אלא שותפים שהופכים זה לזה. פרק 58 אומר: ״האסון הוא המקום שהאושר נשען עליו. האושר הוא המקום שהאסון מסתתר בו. מי יודע איפה זה נגמר? אין כלל קבוע.״"
 order: 43
 chapters: [58, 2, 13, 22]
-related: ["yin-and-yang", "returning", "no-fixed-mind", "contentment", "constancy", "softness", "favor-and-disgrace"]
+related: ["yin-and-yang", "returning", "no-fixed-mind", "contentment", "constancy", "softness", "favor-and-disgrace", "become-one-with-loss"]
 journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-happiness", "tao-te-ching-on-change", "tao-te-ching-on-grief", "tao-te-ching-on-acceptance"]
 faq:
   - q: "מה פירוש ״האסון הוא המקום שהאושר נשען עליו״?"
@@ -17,7 +17,7 @@ faq:
     a: "לא בדיוק. פרק 58 לא מבטיח שכל אובדן הוא מתנה נסתרת. הוא אומר שבדרך כלל אנחנו לא יודעים איך הסיפור נגמר, ולכן מוקדם מדי לשפוט כל אירוע כטוב סופי או כרע סופי."
   - q: "איך זה מתחבר לשאר הטאו טה צ'ינג?"
     a: "פרק 2 אומר שההפכים נשענים זה על זה (״גבוה ונמוך נשענים זה על זה״). פרק 13 מזהיר ש״חסד ובוז שניהם מביאים פחד.״ ופרק 22 מראה את התפנית בפעולה: ״התכופף ותהיה שלם.״"
-updated: 2026-12-27
+updated: 2026-12-31
 ---
 **שתי מילים ששייכות זו לזו**
 

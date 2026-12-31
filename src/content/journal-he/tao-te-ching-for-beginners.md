@@ -48,6 +48,6 @@ faq:
 
 **לאן ממשיכים**
 
-כשפרק מדבר אליכם, היומן קורא את הספר דרך שאלות של כל יום: [מחשבות יתר](/he/journal/how-to-stop-overthinking/), [קבלה](/he/journal/tao-te-ching-on-acceptance/), [תכלית ומשמעות החיים](/he/journal/tao-te-ching-on-purpose/). ואם מילה מבלבלת אתכם, [מילון הטאו](/he/glossary/) מסביר אותה בפשטות.
+כשפרק מדבר אליכם, היומן קורא את הספר דרך שאלות של כל יום: [מחשבות יתר](/he/journal/how-to-stop-overthinking/), [קבלה](/he/journal/tao-te-ching-on-acceptance/), [תכלית ומשמעות החיים](/he/journal/tao-te-ching-on-purpose/), [מדיטציה](/he/journal/tao-te-ching-on-meditation/), [חרטה](/he/journal/tao-te-ching-on-regret/), [חוסן בתקופות קשות](/he/journal/tao-te-ching-on-resilience/). ואם מילה מבלבלת אתכם, [מילון הטאו](/he/glossary/) מסביר אותה בפשטות.
 
 אם אתם רוצים צעד ראשון שלוקח עשר דקות, התחילו עם הספר הקצר שלמטה.

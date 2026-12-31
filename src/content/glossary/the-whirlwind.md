@@ -6,8 +6,8 @@ description: "What does \"a whirlwind does not last the morning\" mean? Chapter 
 short: "\"A whirlwind does not last the morning\" is a line from chapter 23 of the Tao Te Ching. It means that anything extreme or forced burns out quickly: if even heaven and earth cannot keep a storm going, people cannot keep forcing for long."
 order: 63
 chapters: [23, 55, 30, 9, 29]
-related: ["ziran", "wu-wei", "knowing-when-to-stop", "heaven", "constancy"]
-journal: ["tao-te-ching-on-nature", "tao-te-ching-on-burnout", "tao-te-ching-on-grief", "tao-te-ching-on-speech"]
+related: ["ziran", "wu-wei", "knowing-when-to-stop", "heaven", "constancy", "become-one-with-loss"]
+journal: ["tao-te-ching-on-nature", "tao-te-ching-on-burnout", "tao-te-ching-on-grief", "tao-te-ching-on-speech", "tao-te-ching-on-resilience"]
 faq:
   - q: "What does \"a whirlwind does not last the morning\" mean?"
     a: "It means that violent, extreme states pass. Chapter 23 says: \"A whirlwind does not last the morning. A downpour does not last the day.\" Storms are real and strong, but they are short. The same is true of anger, panic and overwork."
@@ -17,7 +17,7 @@ faq:
     a: "The chapter begins with \"Few words are natural.\" A flood of words is like a downpour: loud and soon over. Quiet, simple speech is closer to ordinary weather, the kind that can go on."
   - q: "Is this the same as \"this too shall pass\"?"
     a: "It is close, but the two are different sayings. \"This too shall pass\" is often traced to Persian stories, not to Lao Tzu. Chapter 23 adds something of its own: do not only wait for the storm to end, notice when you are the one blowing."
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 **The line**
 

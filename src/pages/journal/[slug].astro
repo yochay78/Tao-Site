@@ -9,7 +9,9 @@ export async function getStaticPaths(){
   return (await getCollection('journal')).map(p=>({params:{slug:p.id},props:{p}}));
 }
 const { p } = Astro.props;
-const { Content } = await render(p);
+const { Content, headings } = await render(p);
+// "On this page" list from the article's H2 subheadings (made by rehypeBoldHeadings); only for longer articles.
+const toc = headings.filter(h => h.depth === 2 && h.slug);
 const d = p.data;
 const prods = (await getCollection('products')).filter(x=>x.data.language==='en');
 const map: Record<string,string> = { still:'mind-wont-slow-down', unshakable:'becoming-unshakable', root:'the-root' };
@@ -31,6 +33,7 @@ const dateLabel = d.date.toLocaleDateString('en-US', { year: 'numeric', month: '
 <article><section><div class="wrap narrow prose">
 <div class="label">{d.chapter}</div><h1 style="font-size:clamp(2rem,5vw,3.2rem)">{d.title}</h1>
 <p class="sans" style="opacity:.7;margin-top:-8px"><time datetime={d.date.toISOString().slice(0,10)}>{dateLabel}</time> · by <a href="/about/" rel="author">Yod Mem</a></p>
+{toc.length >= 3 && <nav class="toc sans" aria-label="On this page"><details><summary>On this page</summary><ol>{toc.map(h => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}{d.faq?.length ? <li><a href="#faq-h">Common questions</a></li> : null}</ol></details></nav>}
 <Content />
 {d.faq?.length && <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Common questions</h2>{d.faq.map(f => <><h3>{f.q}</h3><p>{f.a}</p></>)}</section>}
 {terms.length > 0 && <p class="sans">Key terms in this article: {terms.map((t,i) => <>{i>0 && ' · '}<a href={`/glossary/${t.id}/`}>{t.data.term}</a></>)}</p>}
