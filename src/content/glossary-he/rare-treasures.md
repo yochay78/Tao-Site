@@ -7,7 +7,7 @@ short: "״אוצרות נדירים״ (נאן דה ג'ה חואו, מילולי�
 order: 60
 chapters: [3, 12, 64, 9, 53]
 related: ["contentment", "the-great-road", "pu", "emptiness", "the-nameless", "knowing-when-to-stop", "free-of-desire"]
-journal: ["tao-te-ching-on-desire", "tao-te-ching-on-money", "simple-living-tao", "tao-te-ching-on-comparison"]
+journal: ["tao-te-ching-on-desire", "tao-te-ching-on-money", "simple-living-tao", "tao-te-ching-on-comparison", "tao-te-ching-on-the-body"]
 faq:
   - q: "מה פירוש ״אל תעריצו נדירות, והאנשים יפסיקו לגנוב״?"
     a: "זה מפרק 3: ״אל תעריצו נדירות, והאנשים יפסיקו לגנוב. אל תציגו את המתאווה, והלבבות יישארו שקטים.״ כשנותנים לדברים נדירים מחיר גבוה, אנשים מתחרים וגונבים בשבילם. כשלא סוגדים להם, הלחץ נעלם."
@@ -17,7 +17,7 @@ faq:
     a: "הבטן היא הצורך האמיתי: אוכל, מנוחה, חום. העין היא מה שמראים לך וגורמים לך לרצות. פרק 12 אומר שהחכם בוחר בבטן. זה מבחן פשוט להוצאות ולתשוקות."
   - q: "האם החכם לא רוצה כלום?"
     a: "פרק 64 אומר שחסר השם ״חומד לא לחמוד, אינו מעריך סחורות נדירות.״ זה לא חוק של עוני אלא חירות: לא להיגרר אחרי מה שנוצץ."
-updated: 2026-12-17
+updated: 2027-01-01
 ---
 **סחורות שקשה להשיג**
 

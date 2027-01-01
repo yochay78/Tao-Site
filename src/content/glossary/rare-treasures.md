@@ -7,7 +7,7 @@ short: "\"Rare treasures\" (nan de zhi huo, literally \"goods hard to obtain\") 
 order: 60
 chapters: [3, 12, 64, 9, 53]
 related: ["contentment", "the-great-road", "pu", "emptiness", "the-nameless", "knowing-when-to-stop", "free-of-desire"]
-journal: ["tao-te-ching-on-desire", "tao-te-ching-on-money", "simple-living-tao", "tao-te-ching-on-comparison"]
+journal: ["tao-te-ching-on-desire", "tao-te-ching-on-money", "simple-living-tao", "tao-te-ching-on-comparison", "tao-te-ching-on-the-body"]
 faq:
   - q: "What does \"Do not treasure rare things, and people stop stealing\" mean?"
     a: "It is from chapter 3: \"Do not treasure rare things, and people stop stealing. Do not show what is desired, and hearts stay calm.\" When rare things are given a high price, people compete and steal for them. When they are not worshipped, the pressure goes away."
@@ -17,7 +17,7 @@ faq:
     a: "The belly is real need: food, rest, warmth. The eye is what you are shown and made to want. Chapter 12 says the sage chooses the belly. It is a simple test for spending and desire."
   - q: "Does the sage want nothing at all?"
     a: "Chapter 64 says the Nameless \"desires not to desire, does not prize rare goods.\" It is not a rule of poverty but a freedom: not being pulled around by what glitters."
-updated: 2026-12-17
+updated: 2027-01-01
 ---
 **Goods that are hard to get**
 

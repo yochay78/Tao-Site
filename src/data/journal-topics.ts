@@ -58,6 +58,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
   { en: 'Knowing yourself', he: 'להכיר את עצמך', items: [
     ['knowing-yourself-tao', 'Self-knowledge', 'ידיעה עצמית'],
     ['tao-te-ching-on-self-discipline', 'Self-discipline', 'משמעת עצמית'],
+    ['tao-te-ching-on-the-body', 'The body and health', 'הגוף ובריאות'],
     ['tao-te-ching-on-perfectionism', 'Perfectionism', 'פרפקציוניזם'],
     ['tao-te-ching-on-humility', 'Humility', 'ענווה'],
     ['journey-of-a-thousand-miles', 'The first step', 'הצעד הראשון'],
@@ -65,3 +66,22 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['tao-te-ching-on-new-year', 'New Year\'s resolutions', 'החלטות לשנה החדשה'],
   ] },
 ];
+
+// "Theme" line at the end of each journal article: the article's theme (first theme that lists it),
+// its place in that theme, and the previous / next published article in the same theme (wraps around).
+export function themeNav(slug: string, lang: 'en' | 'he', published: Set<string>) {
+  for (const g of journalTopics) {
+    const items = g.items.filter(i => published.has(i[0]));
+    const i = items.findIndex(x => x[0] === slug);
+    if (i < 0 || items.length < 2) continue;
+    const pick = (x: (typeof items)[number]) => ({ id: x[0], label: lang === 'he' ? x[2] : x[1] });
+    return {
+      name: lang === 'he' ? g.he : g.en,
+      pos: i + 1,
+      total: items.length,
+      prev: pick(items[(i - 1 + items.length) % items.length]),
+      next: pick(items[(i + 1) % items.length]),
+    };
+  }
+  return undefined;
+}

@@ -6,8 +6,8 @@ description: "מה פירוש ״חסד ובוז שניהם מביאים פחד״
 short: "חסד ובוז (צ'ונג רו) הם השם שפרק 13 נותן לשבח ולגנאי. הטקסט אומר ״חסד ובוז שניהם מביאים פחד״: ״זוכים בו ורועדים. מאבדים אותו ורועדים.״ מי שהשקט שלו תלוי באישור חי בפחד לאבד אותו."
 order: 49
 chapters: [13, 44, 56, 9, 17]
-related: ["fortune-and-misfortune", "contentment", "self-mastery", "standing-on-tiptoe", "deep-sameness", "sincere-words"]
-journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-fear", "tao-te-ching-on-comparison", "tao-te-ching-on-happiness"]
+related: ["fortune-and-misfortune", "contentment", "self-mastery", "standing-on-tiptoe", "deep-sameness", "sincere-words", "having-a-body"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-fear", "tao-te-ching-on-comparison", "tao-te-ching-on-happiness", "tao-te-ching-on-the-body"]
 faq:
   - q: "מה פירוש ״חסד ובוז שניהם מביאים פחד״?"
     a: "זו השורה הראשונה של פרק 13. שבח (חסד) וגנאי (בוז) נראים כמו הפכים, אבל שניהם מעוררים חרדה כשהשקט שלך תלוי בהם. הפרק מסביר: ״החסד מרים אותך, ומי שהורם כבר נופל. זוכים בו ורועדים. מאבדים אותו ורועדים.״"
@@ -17,7 +17,7 @@ faq:
     a: "להעריך את העצמי יותר מהמוניטין. פרק 44 שואל: ״תהילה או עצמך, מה יקר יותר?״ פרק 56 מתאר את מי ששרוי בשלום עם הטאו: ״אי אפשר לכבד אותו, ולא לבזות אותו. לכן העולם מכבד אותו.״"
   - q: "האם צ'ונג רו זהה למזל ואסון?"
     a: "הם קרובים. מזל ואסון (חואו פו, פרק 58) עוסק באירועים שהופכים זה לזה. חסד ובוז (צ'ונג רו, פרק 13) עוסק באיך שאחרים רואים אותך. שניהם מלמדים אותו שיעור: אל תבנה את השקט שלך על משהו שיכול להתהפך."
-updated: 2026-12-11
+updated: 2027-01-01
 ---
 **שבח וגנאי כמלכודת אחת**
 

@@ -6,8 +6,8 @@ description: "What does \"favor and disgrace both bring fear\" mean in the Tao T
 short: "Favor and disgrace (chong ru) is chapter 13's name for praise and blame. The text says \"Favor and disgrace both bring fear\": \"Win it and you tremble. Lose it and you tremble.\" Anyone whose peace depends on approval lives in fear of losing it."
 order: 49
 chapters: [13, 44, 56, 9, 17]
-related: ["fortune-and-misfortune", "contentment", "self-mastery", "standing-on-tiptoe", "deep-sameness", "sincere-words"]
-journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-fear", "tao-te-ching-on-comparison", "tao-te-ching-on-happiness"]
+related: ["fortune-and-misfortune", "contentment", "self-mastery", "standing-on-tiptoe", "deep-sameness", "sincere-words", "having-a-body"]
+journal: ["tao-te-ching-on-what-others-think", "tao-te-ching-on-fear", "tao-te-ching-on-comparison", "tao-te-ching-on-happiness", "tao-te-ching-on-the-body"]
 faq:
   - q: "What does \"favor and disgrace both bring fear\" mean?"
     a: "It is the first line of chapter 13. Praise (favor) and blame (disgrace) seem like opposites, but both make you anxious when your peace depends on them. The chapter explains: \"Favor lifts you up, and being lifted is already a fall. Win it and you tremble. Lose it and you tremble.\""
@@ -17,7 +17,7 @@ faq:
     a: "To value the self over the reputation. Chapter 44 asks: \"Fame or your own self, which is dearer?\" Chapter 56 describes the one at peace with the Tao: \"Cannot be honored, nor disgraced. So he is honored by the world.\""
   - q: "Is chong ru the same as fortune and misfortune?"
     a: "They are close. Fortune and misfortune (huo fu, chapter 58) is about events that turn into each other. Favor and disgrace (chong ru, chapter 13) is about how other people see you. Both teach the same lesson: do not build your peace on something that can turn."
-updated: 2026-12-11
+updated: 2027-01-01
 ---
 **Praise and blame as one trap**
 
