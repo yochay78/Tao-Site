@@ -710,3 +710,6 @@ Read this first every run. Append one entry per day at the end. Avoid repeating 
 - https://silentpower.me/he/journal/tao-te-ching-on-learning/
 - https://silentpower.me/glossary/knowing-without-going/ + /he/glossary/knowing-without-going/
 - https://silentpower.me/glossary/give-up-sageliness/ + /he/glossary/give-up-sageliness/
+**Facebook (Metricool):** full article, link in first comment — HE on "דרך הטאו" 2027-01-02 10:00 Asia/Jerusalem (post 498895280); EN on "The Dao" 17:00 (post 498895561). (Yochay's own ch-48 reel at 10:00 on "The Dao" (Facebook) plus Instagram 16:00 / TikTok 22:00 were already scheduled; not touched.)
+**Note:** a temp helper file scripts/_ch.tmp.ts slipped into today's first commit and was removed in the follow-up commit.
+**Idea for tomorrow:** the Tao Te Ching on envy / jealousy (ch 3 "do not prize the gifted", 22, 24, 33; check overlap with comparison), or on kindness (49, 8, 67, 27; check overlap with love, forgiveness, generosity), or on habits / daily practice (check overlap with self-discipline, journey-of-a-thousand-miles). Terms: the empty bowl (4; check overlap with emptiness), the soft overcomes the hard (78; check overlap with softness), the fool's mind (20; check overlap with not-knowing). Technical: "Learning" could join the beginner's guide "Where to go next"; consider an "On this page" list on long glossary entries.
