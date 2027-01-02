@@ -7,7 +7,7 @@ short: "בהירות (明, מִינְג) בטאו טה צ'ינג היא אור �
 order: 40
 chapters: [16, 33, 52, 55, 27, 36]
 related: ["constancy", "emptiness", "beginning-small", "not-knowing", "the-mystery", "softness", "self-mastery", "muddy-water", "heavy-root", "the-dark-mirror"]
-journal: ["knowing-yourself-tao", "tao-te-ching-on-change", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "tao-te-ching-on-winter", "tao-te-ching-on-meditation"]
+journal: ["knowing-yourself-tao", "tao-te-ching-on-change", "tao-te-ching-on-decision-making", "tao-te-ching-on-self-discipline", "tao-te-ching-on-winter", "tao-te-ching-on-meditation", "tao-te-ching-on-learning"]
 faq:
   - q: "מה פירוש ״מִינְג״ בטאו טה צ'ינג?"
     a: "מִינְג (明) פירושו בהיר, צלול, מואר. בטאו טה צ'ינג זו לא פיקחות אלא תובנה: לראות בבהירות מה באמת נמצא שם. פרק 16 אומר ״לדעת קביעות זו בהירות,״ ופרק 52 ״לראות את הקטן נקרא צלילות.״"
@@ -17,7 +17,7 @@ faq:
     a: "פרק 36 מתאר איך דברים מתהפכים: ״מה שמיועד להיחלש חייב קודם להתחזק… זה נקרא האור העדין.״ זו התובנה שרואה תפנית מתקרבת כשהיא עוד קטנה, לפני שהיא גלויה."
   - q: "איך מגיעים לבהירות לפי הטאו טה צ'ינג?"
     a: "דרך דממה ולא דרך מאמץ. פרק 16 נפתח ב״הגע אל הריקות העליונה. אחוז בדממה,״ ורק אחר כך מגיע לבהירות. פרק 52 מוסיף: ״השתמש באור, ושוב אל הבהירות שבפנים.״ ראש שקט רואה יותר."
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 **אור מסוג שקט**
 

@@ -7,7 +7,7 @@ short: "מילים כנות (שין יֶן) הן המילים הפשוטות ו�
 order: 50
 chapters: [81, 8, 17, 56, 2]
 related: ["trust", "teaching-without-words", "not-contending", "pu", "favor-and-disgrace", "not-knowing", "great-eloquence"]
-journal: ["tao-te-ching-on-trust", "tao-te-ching-on-what-others-think", "those-who-know-do-not-speak", "tao-te-ching-on-generosity", "tao-te-ching-on-friendship", "tao-te-ching-on-speech"]
+journal: ["tao-te-ching-on-trust", "tao-te-ching-on-what-others-think", "those-who-know-do-not-speak", "tao-te-ching-on-generosity", "tao-te-ching-on-friendship", "tao-te-ching-on-speech", "tao-te-ching-on-learning"]
 faq:
   - q: "מה פירוש ״מילים אמיתיות אינן יפות״?"
     a: "זו השורה הראשונה של פרק 81, הפרק האחרון בטאו טה צ'ינג: ״מילים אמיתיות אינן יפות. מילים יפות אינן אמיתיות.״ מילים כנות הן לרוב פשוטות ולפעמים לא נוחות; מילים שנועדו לרצות הן לרוב חלולות. השורה מבקשת לסמוך על התוכן יותר מאשר על הליטוש."
@@ -17,7 +17,7 @@ faq:
     a: "לא בדיוק. הכוונה היא שיופי אינו הוכחה לאמת. חנופה, שפת מכירות וטיעונים מתוחכמים יכולים להישמע נהדר ועדיין להטעות. הטאו טה צ'ינג עצמו קצר ופשוט, וזה חלק מהכוח שלו."
   - q: "איך פרק 81 קשור לוויכוחים?"
     a: "השורות הבאות אומרות: ״הטובים אינם מתווכחים. המתווכחים אינם טובים.״ מילים כנות נאמרות פעם אחת ובפשטות. הן לא צריכות לנצח בוויכוח. זה מתחבר לאי התחרות, התורה של הספר על ויתור על תחרות."
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 **הפרק האחרון נפתח במילים**
 

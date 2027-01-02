@@ -6,7 +6,7 @@ description: "What does \"close the openings, shut the doors\" mean in the Tao T
 short: "\"Close the openings, shut the doors\" is a line from chapters 52 and 56 of the Tao Te Ching. It means taking in less through the senses and the busy mind, so that your energy is not poured out and \"to the end of your life you are not worn out.\""
 order: 88
 chapters: [52, 56, 12, 47, 10]
-related: ["the-dark-mirror", "deep-sameness", "stillness", "rare-treasures", "the-mother", "clarity", "sitting-and-forgetting"]
+related: ["the-dark-mirror", "deep-sameness", "stillness", "rare-treasures", "the-mother", "clarity", "sitting-and-forgetting", "knowing-without-going"]
 journal: ["tao-te-ching-on-meditation", "tao-te-ching-on-burnout", "silence-and-stillness-tao"]
 faq:
   - q: "What does \"close the openings, shut the doors\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "The Chinese word is 兌 (dui). Traditional commentators often read it as the senses, especially the eyes and mouth, and the \"doors\" as the gates through which desire goes out. Scholars differ on the details, but the idea is clear: fewer things coming in, less of you leaking out."
   - q: "Is closing the openings a meditation practice?"
     a: "It reads like one, and later Taoist practice took it that way. But it also works in daily life: less news, fewer screens, fewer affairs piled on. Chapter 12 explains why: \"The five colors blind the eye. The five sounds deafen the ear.\""
-updated: 2026-12-30
+updated: 2027-01-02
 ---
 **A line that appears twice**
 

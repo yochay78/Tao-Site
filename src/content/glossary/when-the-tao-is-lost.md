@@ -6,7 +6,7 @@ description: "What does \"when the Tao is lost\" mean in the Tao Te Ching? The d
 short: "\"When the Tao is lost\" is a theme of chapters 38 and 18 of the Tao Te Ching: when natural goodness fades, people replace it step by step with virtue, then kindness, then duty, and finally ritual. Chapter 38 calls ritual \"the thin edge of loyalty and trust, and the start of disorder.\""
 order: 71
 chapters: [38, 18, 19, 17, 3]
-related: ["te", "confucianism", "pu", "dark-virtue", "trust"]
+related: ["te", "confucianism", "pu", "dark-virtue", "trust", "give-up-sageliness"]
 journal: ["tao-te-ching-on-friendship", "tao-te-ching-on-trust", "stop-trying-to-be-so-effortful"]
 faq:
   - q: "What does \"when the Tao is lost, there is virtue\" mean?"
@@ -17,7 +17,7 @@ faq:
     a: "It says: \"When the country falls into darkness there are loyal ministers.\" Loyalty stands out only against disloyalty. In a healthy family or country no one needs to be praised for devotion, because it is normal."
   - q: "Is this a criticism of Confucius?"
     a: "Many scholars read it that way, because kindness (ren), duty (yi) and ritual (li) are central Confucian values. But the text names no one, and the dating of the two traditions is debated, so it is safer to say it questions any teaching that puts rules before the living source."
-updated: 2026-12-22
+updated: 2027-01-02
 ---
 **The ladder down**
 

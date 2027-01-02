@@ -59,6 +59,7 @@ export const journalTopics: { en: string; he: string; items: [slug: string, en: 
     ['knowing-yourself-tao', 'Self-knowledge', 'ידיעה עצמית'],
     ['tao-te-ching-on-self-discipline', 'Self-discipline', 'משמעת עצמית'],
     ['tao-te-ching-on-the-body', 'The body and health', 'הגוף ובריאות'],
+    ['tao-te-ching-on-learning', 'Learning and unlearning', 'ללמוד ולשכוח'],
     ['tao-te-ching-on-perfectionism', 'Perfectionism', 'פרפקציוניזם'],
     ['tao-te-ching-on-humility', 'Humility', 'ענווה'],
     ['journey-of-a-thousand-miles', 'The first step', 'הצעד הראשון'],
